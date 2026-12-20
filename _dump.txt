@@ -1,0 +1,5256 @@
+
+
+========== FILE: английский.docx ==========
+Раздел 1. Introduction into computing systems. Введение в компьютерные системы.Грамматика: The Simple Tenses. Простые времена.
+
+A very fast computer that runs powerful work programs.a) Laptop b) Desktop computer c) Supercomputer =d) Workstation
+
+A large computer that is built to process large amounts of information at a higher speed than other computers can handle.a) Laptop =b) Supercomputer c) Workstation d) Desktop computer
+
+A computer that is small enough for you to carry around and use anywhere.a) Desktop computer b) Supercomputer c) Workstation =d) Laptop
+
+A computer that is small enough to use at a desk, but too big to carry around.=a) Desktop computer b) Laptop c) Supercomputer d) Workstation
+
+Employees _________ laptops when they work outside of the office.a) usually uses b) usually using =c) usually use d) use usually
+
+A cell phone is a device that ________ and ________ calls.a) make / receive b) makes / receive =c) makes / receives d) make / receives
+
+Diplomats ________ English in their work as a rule.=a) use b) uses c) are using d) are use
+
+Professor Higgins _________ his reports in that hall.a) usually make =b) usually makes c) makes usually d) make usually
+
+Yesterday Jack _______ on some powerful programs.a) had worked b) works c) will work =d) worked
+
+Last week Mary ______ valuable software.=a) created b) creates c) create d) will create
+
+They _______ the abacus more than 2000 years ago.a) invent b) will invent =c) invented d) invents
+
+She _______ you a message by e-mail yesterday.=a) sent b) send c) sended d) sends
+
+The company _________ a mainframe next month.a) has b) have =c) will have d) had
+
+I don’t think the exam _______ very difficult.=a) will be b) will c) is d) was
+
+The students ________ that problem at the next meeting.a) discuss b) discussed c) discussing =d) will discuss
+
+They ________ a new computer in a week.a) buy =b) will buy c) bought d) buys
+
+Scientists ________ speeches at international conferences.a) often makes b) make often c) makes often =d) often make
+
+I ________ many mistakes in my control paper the day before yesterday.a) don’t make b) won’t make =c) didn’t make d) wasn’t make
+
+______ worry, everything ______ OK.a) Not, will be =b) Don’t, will be c) Don’t, will d) Not, will
+
+Computer operators _______ instructions in English as a rule.=a) read b) reads c) are read d) will read
+
+Раздел 2. What is a computer? Что такое компьютер? Networking. Работа в сети. Email. Электронная почта. Word processing. Текстовый редактор.Грамматика: The Continuous Tenses. Длительные времена.
+
+Extra circuit boards that are used to increase the functions of a computer.a) heat sink =b) expansion cards c) power supply d) motherboard
+
+A firm slotted board onto which computer circuitry is attached.=a) motherboard b) expansion cards c) power supply d) heat sink
+
+It delivers electricity to all parts of a computer.a) motherboard b) expansion cards =c) power supply d) heat sink
+
+It transfers heat away from nearby components of a computer.a) power supply b) motherboard c) expansion cards =d) heat sink
+
+The computer ___________ at the moment.=a) is functioning b) function c) are functioning d) functions
+
+Several of my colleagues __________ at home this week.a) is working =b) are working c) works d) work
+
+How _________ on?=a) are you getting b) you are getting c) you getting d) do you get
+
+It’s a fine day. It ________.a) doesn’t rain b) doesn’t raining =c) isn’t raining d) isn’t rain
+
+When I came into the office, the employees _________ data.a) are encoding =b) were encoding c) was encoding d) encode
+
+A software engineer _______ the program when we came in.=a) was repairing b) is repairing c) repaired d) were repairing
+
+We saw an accident while we _________ for the bus.a) was waiting b) waited =c) were waiting d) are waiting
+
+The doorbell rang while I _______ a shower.a) were having b) had c) am having =d) was having
+
+Tomorrow at 6 p.m. the programmer __________ a new program.a) will write b) writes =c) will be writing d) will writing
+
+This time next week I ____________ email.a) will answer b) am answering c) will be answer =d) will be answering
+
+This time next week I ________ on a beach or _______ in the sea.=a) will be lying, swimming b) will lie, swim c) will lying, swimming d) will be lying, swim
+
+Do you think _________ the same job in ten years’ time?a) are you still doing =b) will you still be doing c) you will still be doing d) you will still doing
+
+A system for computer network to receive IP addresses and other configuration information.a) LAN b) WLAN =c) DHCP d) CAT-5 cables
+
+A network that connects a small group of computers.=a) LAN b) WLAN c) DHCP d) CAT-5 cables
+
+The standard cables that connect computers to networks.a) LAN b) WLAN c) DHCP =d) CAT-5 cables
+
+A network that connects computers to a network without cables.a) LAN =b) WLAN c) DHCP d) CAT-5 cables
+
+A method that allows computer users to receive email from a server.=a) POP 3 b) domain name c) attachment d) SMTP
+
+A method that allows computer users to send emails to other users.a) POP 3 =b) SMTP c) attachment d) domain name
+
+A file that is sent with an email.a) domain name b) SMTP =c) attachment d) POP 3
+
+A set of words and letters that identify company or address on the Internet.a) SMTP b) attachment c) POP 3 =d) domain name
+
+When I _________ her, she _________ the phone.a) see / answered =b) saw / was answeringc) saw / answering d) saw / is answering
+
+He ________ coffee when she ________ him to modify the program.a) was drinking / was asking b) drank / was asking=c) was drinking / asked d) drank / asked
+
+Our computer engineers and system analysts __________ software programs now.=a) are designing b) were designing c) design d) designed
+
+At the moment Jack ___________ on updating the program.a) work =b) is working c) works d) are working
+
+The ability of one program or file to work with a different program.a) macro b) spell check c) layout =d) compatibility
+
+The way that items are arranged on a document.a) macro b) spell check =c) layout d) compatibility
+
+A function that reviews a document for spelling errors.a) macro =b) spell check c) layout d) compatibility
+
+A short keystroke that performs a predetermined action.=a) macro b) spell check c) layout d) compatibility
+
+A computer language that is used to construct web sites on the Internet.a) http b) URL =c) HTML d) meta tag
+
+Text that is used in the codes of a web page to provide information about the site to search engine.a) http b) URL c) HTML =d) meta tag
+
+A part of an Internet address that allows a computer to connect to the site.=a) http b) URL c) HTML d) meta tag
+
+The text and symbols that form a web address.a) http =b) URL c) HTML d) meta tag
+
+Раздел 3. Databases vs. Spreadsheets. Базы данных против электронных таблиц.Грамматика: The Perfect Tenses. Совершенные времена.
+
+He _________ a new laptop today.=a) has bought b) have bought c) bought d) buys
+
+He ________ in programming since his childhood.a) has been interesting b) was interested =c) has been interested d) was interesting
+
+Alice and Mike ________ to the seaside this summer.a) has gone =b) have gone c) went d) go
+
+I think it is the best vacation they ________.a) ever took b) ever have taken c) have taken ever =d) have ever taken
+
+We weren’t hungry. We ___________ lunch.a) just had b) have just had c) had had just =d) had just had
+
+They _________ their suitcases before I came.a) have packed =b) had packed c) packed d) were packed
+
+I _____________ to test a new program by 6 p.m.a) will finish b) will be finishing c) will have finish =d) will have finished
+
+The film________ by the time we get to the cinema.=a) will already have started b) will already start c) will already have start d) already start
+
+Jack ________ a desktop computer last month, but now he _______ it down.=a) bought / has broken b) has bought / broke c) bought / broke d) has bought / has broken
+
+Shakespeare ________ many plays. My sister is a writer. She _______ many books.a) has written / wrote =b) wrote / has written c) wrote / wrote d) has written / has written
+
+I _________ golf. (in my life)a) never played b) played never =c) have never played d) have never play
+
+I ________ golf when I was on holiday last summer.a) don’t play b) didn’t played c) haven’t played =d) didn’t play
+
+When Sarah _______ at the party, Paul ________ home.a) arrived / already went b) had arrived / already went=c) arrived / had already gone d) arrived / has already gone
+
+When I ______ into the office, everyone ________ to work.a) came / has already finished =b) came / had already finishedc) had come / already finished d) came / had already finish
+
+When we got home last night, we found that somebody _______ into the flat.a) broke b) has broken =c) had broken d) was broken
+
+Karen didn’t want to come to the cinema with us because she _______ the film.=a) had already seen b) already saw c) has already seen d) already seen
+
+I _________ for you for the last half hour.a) am looking b) have looked c) look =d) have been looking
+
+She ________ English since her childhood.a) is learning =b) has been learning c) learns d) has learning
+
+It ________ since lunchtime.a) is raining b) has raining =c) has been raining d) have been raining
+
+My hands are very dirty. I __________ the car.=a) have been repairing b) repair c) have repaired d) repaired
+
+The car is OK again now. I ________ it.a) repaired b) repair =c) have repaired d) have been repairing
+
+Ken gave up smoking two years ago. He _______ for 30 years.=a) had been smoking b) smokes c) smoked d) has been smoking
+
+I was very tired when I arrived home. I ________ hard all day.a) worked b) work =c) had been working d) am working
+
+How long _________ Jane?a) do you know =b) have you known c) have you been knowing d) you know
+
+A large group of data organized in a computer system. It allows you to search and find information easily.a) spreadsheet b) worksheet c) cell =d) database
+
+A computer program that organizes information and perform calculations.a) worksheet =b) spreadsheet c) cell d) database
+
+A single page of a spreadsheet.a) spreadsheet =b) worksheet c) cell d) database
+
+A unit of a spreadsheet that holds a piece of information.a) spreadsheet b) worksheet c) database =d) cell
+
+An icon that has been moved to a desktop to make opening a file or program easier.a) pointer =b) shortcut c) folder d) graphical user interface
+
+An operating system that uses icons to represent programs and files and allow users to access to them.a) pointer b) shortcut c) folder =d) graphical user interface
+
+It holds and organizes files and documents on a computer.a) pointer b) shortcut =c) folder d) graphical user interface
+
+A small arrow that lets a user choose what to do on a computer.=a) pointer b) shortcut c) folder d) graphical user interface
+
+To move files, folders or icons around on a desktop.=a) drag b) cycle c) query d) sort
+
+A search that locates all information of a specific type in a database.a) drag b) cycle =c) query d) sort
+
+To arrange the information in a database in a specific way.a) drag b) cycle c) query =d) sort
+
+To turn a device on a network off and then turn it on again or to unplug from its power source.a) drag =b) cycle c) query d) sort
+
+Раздел 4. Images and graphic design. Изображения и графический дизайн.Грамматика: Modal Verbs. Модальные глаголы. Passive Voice. Пассивный залог.
+
+It’s hard to see the details of this picture. Please_________ it so that it is bigger.a) contrast =b) resize c) graphic editing program d) crop
+
+I want to edit my pictures. I need a _____________.a) contrast b) resize =c) graphic editing program d) crop
+
+I don’t like the background of this picture. Let’s __________ it out.a) contrast b) resize c) graphic editing program =d) crop
+
+This picture is too dark. Make the __________ a little lighter.=a) contrast b) resize c) graphic editing program d) crop
+
+There is no doubt that computer operators ________ have basic computer skills.=a) should b) must c) cannot d) could
+
+A real professional ________ do without knowledge of English.a) should b) must =c) cannot d) could
+
+To get a good job a person _______ speak English well.=a) should b) must c) cannot d) could
+
+N. Lunacharsky ________ speak almost all European languages.a) should b) must c) cannot =d) could
+
+I’m so tired. I _______ for a week.a) could sleep b) could have slept =c) must sleep d) must have slept
+
+I was so tired yesterday. I ________ for a week.a) could sleep =b) could have slept c) must sleep d) must have slept
+
+I’m feeling sick. I ________ so much chocolate.a) shouldn’t eat b) should eat =c) shouldn’t have eaten d) should have eaten
+
+You look tired. You _______ to bed now.=a) should go b) should have gone c) may go d) can go
+
+We haven’t got much time. We ______ hurry.a) needn’t b) may c) mustn’t =d) must
+
+We’ve got plenty of time. We _______ hurry.=a) needn’t b) must c) need d) mustn’t
+
+She’s a really nice person. You _______ meet her.a) have to =b) must c) can d) may
+
+My eyesight isn’t very good. I _______ wear glasses for reading.a) can b) may =c) have to d) must
+
+Shortcuts _______ on the desktop, and you can click them to get to a program quickly.a) place b) is placed c) placed =d) are placed
+
+Databases and spreadsheets __________ by employees incorrectly.a) often use =b) are often used c) is often used d) often uses
+
+An attachment is a file that _______ with an email.=a) is sent b) is send c) sends d) sent
+
+RAM is memory that ___________.a) can be quickly access b) can quickly access =c) can be quickly accessed d) can quickly accessed
+
+A printer is a device that _______ by a computer to transfer ink onto paper.a) uses b) are used c) use =d) is used
+
+Layout is the way that items __________ on a document.a) arranged =b) are arranged c) is arranged d) arrange
+
+The battery _________ at the moment.=a) is being charged b) is charging c) is being charge d) is being charging
+
+The oil __________ now.a) is changing b) is being change =c) is being changed d) changes
+
+The balcony door ________ before the thunderstorm broke out.a) hadn’t closed b) didn’t close =c) hadn’t been closed d) hadn’t been close
+
+They had repaired the TV set but the player _______ by the New Year.a) hadn’t repaired =b) hadn’t been repaired c) wasn’t repaired d) didn’t repair
+
+The hardware devices attached to the computer _________ peripheral equipment.a) is called b) were called c) will be called =d) are called
+
+Software __________ into two categories: System Software and Application Software.=a) can be classified b) can classify c) can be classify d) can classified
+
+
+
+Раздел 5. Computer memory. Storage devices. Peripherals. Programming languages. Память компьютера. Устройства хранения. Периферийные устройства. Языки программирования. 
+
+Грамматика: Времена действительного залога.
+
+121) It is a group of disk drives that are connected and used as a single unit.
+
+a) USB flash drive   b) zip drive   c) array   d) floppy disk
+
+122) It is a flexible magnetic storage disk encased in a square plastic shell that is used to    transfer data.
+
+a) USB flash drive   b) zip drive   c) array   d) floppy disk
+
+123) It is a portable flash memory system that uses a USB interface to connect to a computer and transfer information. 
+
+a) USB flash drive   b) zip drive   c) array   d) floppy disk
+
+124) It is a removable disk storage system that is typically used to transfer data.
+
+a) USB flash drive   b) zip drive   c) array   d) floppy disk
+
+125) Using ________ blurs a photo’s detail.
+
+a) digital zoom   b) optical zoom   c) upload    d) freeze
+
+126) A thicker lens will increase your camera’s _________.
+
+a) digital zoom   b) optical zoom   c) upload    d) freeze
+
+127) Did you _________ the file yet? 
+
+a) digital zoom   b) optical zoom   c) upload    d) freeze
+
+128) Computers _________ when too many programs are open.
+
+a) digital zoom   b) optical zoom   c) upload    d) freeze
+
+          129) Every day Johnny ___ to a street corner and _____ for the school bus.
+
+a) walks…waits b) is walking…waits c) walks…is waiting d) is walking…is waiting
+
+130) Ann _____ like her friend’s dog; she thinks hers is better.
+
+a) does    b) don't   c) doesn't     d) isn't
+
+131) Kate is a vegetarian, she ______ meat.
+
+a) isn’t eating    b) hasn’t been eating   c) doesn’t eat   d) don’t eat
+
+132) _____ you believe that Nick will go to London next month?
+
+a) Are     b) Do   c) Is     d) Have
+
+133) My sister _____ some new clothes last week.
+
+a) had bought           b) bought       c) was buying         d) has bought
+
+134) When ______ from his business trip?
+
+a) has he returned                                    b) did he return
+
+c) was he returning                                  d) did he returned
+
+135) I _______ to Mr. Lloyds yesterday. 
+
+a) speak          b) spoke        c) speaks       d) will speak
+
+136) The room was empty. There _______ nobody.
+
+a) were     b) was     c) is      d) are
+
+137) Her son ______ a computer soon. His father has given money for it.
+
+a) have     b) will have       c) has        d) won't have  
+
+138) ______ people work better if they are given complete freedom and responsibility?
+
+a) Will     b) Were    c) Is     d) Do
+
+139) Who ___ Phil with his homework tomorrow?
+
+a) will help    b) helps   c) do help    d) has help
+
+140) Boris ______ a new CPU in two days.
+
+a) buy       b) buys      c) will buy      d) bought
+
+141) The computer has a ________ of 64 bits.
+
+a) bus speed b) MB c) bit size d) RAM
+
+142) The computer’s CPU has a__________ of 800 MHz.
+
+a) bus speed b) MB c) bit size d) RAM
+
+143) The computer comes with 900 _________ of RAM.
+
+a) bus speed b) MB c) bit size d) RAM
+
+144) Install additional ________ into the motherboard.
+
+a) bus speed b) MB c) bit size d) RAM
+
+145) It is a programming language that is used to program operating systems.
+
+a) Assembler    b) C     c) C++   d) Java
+
+146) It is a programming language that adds object-oriented programming capabilities to C.
+
+a) Assembler    b) C     c) C++   d) Java
+
+147) It is a low level programming language that translates between computer programs.
+
+a) Assembler    b) C     c) C++   d) Java
+
+148) It is an object-oriented programming language.
+
+a) Assembler    b) C     c) C++   d) Java
+
+Раздел 6. ISPs and Internet access. MP 3 player. Cell phones. GPS systems. Интернет провайдеры и доступ к интернету. МП 3 плеер. Сотовые телефоны. Системы навигации.
+
+Грамматика: The Infinitive. Инфинитив. Complex Object. Сложное дополнение. Complex Subject. Сложное подлежащее. Gerund. Герундий. Participle I and Participle II. Причастие I и Причастие II.
+
+149) This coffee shop has a(n) _________ so customers can go online.
+
+a) antivirus software b) ISP c) hotspot d) wireless router
+
+150) Contact your _______ to get in touch with tech support.
+
+a) antivirus software b) ISP c) hotspot d) wireless router
+
+151) You need a(n) _________ to get a Wi-Fi network.
+
+a) antivirus software b) ISP c) hotspot d) wireless router
+
+152) Using _________ protects your computer.
+
+a) antivirus software b) ISP c) hotspot d) wireless router
+
+153) A feature of some cell phones that lets you dial a number by voice instead of by hand.
+
+a) voice activation b) voicemail c) caller ID d) call waiting
+
+154) A feature that lets you listen to or leave an electronic spoken message on a cell phone.
+
+a) voice activation b) voicemail c) caller ID d) call waiting
+
+155) A feature of some cell phones that tells you the name and the number of person calling you.
+
+a) voice activation b) voicemail c) caller ID d) call waiting
+
+156) A feature of some cell phones which alerts you that someone is calling while you are on the line with someone else.
+
+a) voice activation b) voicemail c) caller ID d) call waiting
+
+157) Tom can ___ tennis well but he wasn't able ___ a game yesterday because he was ill.
+
+a) play, to play   b) to play, to play   c) play, play   d) to play, play
+
+158) It's high time for you __ working.
+
+ a) to start     b) start      c) starting      d) to be starting
+
+159) He promised _______ late.
+
+a) not be    b) not to be    c) not being    d) don’t be
+
+160) We asked how ______ to the station.
+
+a) get    b) getting     c) to get     d) will get
+
+161) We saw ______ out.
+
+a) them go   b) them to go   c) they go   d) they to go
+
+162) I’ve never seen ________.
+
+a) she dances b) she to dance c) her to dance d) her dance
+
+163) I didn’t hear ______ in.
+
+a) he comes b) he to come c) him come d) him to come
+
+164) Do you want ______ the router?
+
+a) me to check b) I to check c) me check d) I check
+
+165) Известно, что он хороший программист.
+
+a) He knows to be a good programmer.
+
+b) He is known to be a good programmer.
+
+c) He is a good programmer.
+
+d) It knows he to be a good programmer. 
+
+166) Говорят, что он закончил университет.
+
+a) He has graduated from the University.
+
+b) He says to graduate from the University.
+
+c) He is said to have graduated from the University.
+
+d) It says he graduated from the University.
+
+167) Ожидалось, что гости приедут утром.
+
+a) The guests were expected to arrive in the morning.
+
+b) They expected to arrive in the morning.
+
+c) The guests are expected to arrive in the morning.
+
+d) The guests expected will arrive in the morning.
+
+168) Казалось, что погода улучшилась.
+
+a) The weather is appeared has improved.
+
+b) The weather appeared to improve.
+
+c) The weather appeared to have improved.
+
+d) The weather appeared improve.
+
+169) Stop _________! You are too loud.
+
+a) to talk       b) talk          c) talking            d) into talking
+
+170) I think ______ should be forbidden in the workplace.
+
+a) to smoke    b) smoke    c) smoking          d) smoked
+
+171) We went _______ last holiday.
+
+a) to hike       b) hiking     c) for hiking        d) to hiking
+
+172) He enjoys ________ to music.
+
+a) to listen    b) listening   c) for listening    d) to listening
+
+173) All of Joe’s contacts are saved on his _________.
+
+a) barcode b) data plan c) email d) PDA
+
+174) To track the package you must scan its _________.
+
+a) barcode b) data plan c) email d) PDA
+
+175) A(n) ___________ allows users to browse the Internet on smartphones.
+
+a) barcode b) data plan c) email d) PDA
+
+176) Please send a(n) __________ with the receipt attached.
+
+a) barcode b) data plan c) email d) PDA
+
+177) An object’s location east or west of the Prime Meridian.
+
+a) latitude b) longitude c) navigation d) waypoints
+
+178) An object’s location north or south of the Equator.
+
+a) latitude b) longitude c) navigation d) waypoints
+
+179) Locations that you can mark or record in your GPS.
+
+a) latitude b) longitude c) navigation d) waypoints
+
+180) The act of creating a route to a destination.
+
+a) latitude b) longitude c) navigation d) waypoints
+
+Раздел 7. Entertainment, gaming and social networking. Развлечения, игры, социальные сети. 
+
+Грамматика: The Compound Sentence and the Complex Sentence. Сложносочиненное предложение и сложноподчиненное предложение.
+
+181) The ________ site helps you meet other professionals.
+
+a) feed   b) MMORPG   c) social networking   d) gaming
+
+182) Sarah enjoys ________ and spends all her money on games.
+
+a) feed   b) MMORPG   c) social networking   d) gaming
+
+183) Shadow of Doubt is a(n) ________ with many players.
+
+a) feed   b) MMORPG   c) social networking   d) gaming
+
+184) I receive updates about products through a news ___________.
+
+a) feed   b) MMORPG   c) social networking   d) gaming
+
+185) _________ he will never agree to this plan is absolutely clear.
+
+a) that b) what c) who d) whoever
+
+186) _________ is elected Prime Minister, lives at 10, Downing Street.
+
+a)  that b) what c) who d) whoever
+
+187) _________ her mother was, was the question.
+
+a) that b) what c) who d) whoever
+
+188) _________ was done could not be underdone.
+
+a) that b) what c) who d) whoever
+
+189) The decision is ________ we have been hoping for.
+
+a) that b) what c) whether d) whatever
+
+190) But his chief trouble was _________ he didn’t know any editor or writer.
+
+a) that b) what c) whether d) whatever
+
+191) Time will show _______ I’m right or wrong.
+
+a) that b) what c) whether d) whatever
+
+192) I’m always ready to listen to ________ you may say.
+
+a) that b) what c) whether d) whatever
+
+193) The man _______ wants to buy my house is your friend.
+
+a) who b) that c) where d) why
+
+194) The letter ________ arrived this morning was wrongly addressed.
+
+a) who b) that c) where d) why
+
+195) We visited the town ______ I was born.
+
+a) who b) that c) where d) why
+
+196) There must be a reason ________ you said that.
+
+a) who b) that c) where d) why
+
+197) I have drawn a diagram _______ my explanation will be clear.
+
+a) so that b) as if c) in the way d) as
+
+198) She acts _______ she owns the place.
+
+a) so that b) as if c) in the way d) as
+
+199) ______ I had no money with me, I didn’t pay him.
+
+a) so that b) as if c) in the way d) as
+
+200) They did it _______ I had never seen before.
+
+a) so that b) as if c) in the way d) as
+
+Раздел 8 Education and research. Electronic Publishing. Образование и исследования. Электронная издательская система.
+
+Грамматика: The Use of the Subjunctive Mood. Conditional Sentences. Использование сослагательного наклонения. Условные предложения.
+
+201) The scientific study of robots and their structure and movement.
+
+a) robotics   b) end-effector    c) manipulator    d) actuator 
+
+202) The hand or tool at the end of a robot’s manipulator.
+
+a) robotics   b) end-effector    c) manipulator    d) actuator 
+
+203) The arm of a robot.
+
+a) robotics   b) end-effector    c) manipulator    d) actuator 
+
+204) A piece of equipment that makes a robot move.
+
+a) robotics   b) end-effector    c) manipulator    d) actuator 
+
+205) Books or magazines produced by a publishing company.
+
+a) PDF reader   b) offline   c) system requirements    d) publications
+
+206) A program that opens text documents.
+
+a) PDF reader   b) offline   c) system requirements    d) publications
+
+207) Being available for use even when not connected to the Internet.
+
+a) PDF reader   b) offline   c) system requirements    d) publications
+
+208) The software or hardware that is needed to run a program.
+
+a) PDF reader   b) offline   c) system requirements    d) publications
+
+209) A library server program that allows remote users to access the library’s electronic materials.
+
+a) EZ proxy b) VPN c) subscription d) remote access
+
+210) A way to encrypt a connection using when you use remote access.
+
+a) EZ proxy b) VPN c) subscription d) remote access
+
+211) The agreement to use something, often requiring a fee.
+
+a) EZ proxy b) VPN c) subscription d) remote access
+
+212) The ability to use online library resources from outside the library.
+
+a) EZ proxy b) VPN c) subscription d) remote access
+
+213) The process of classifying objects by examining their visual appearance.
+
+a) pattern recognition b) computer vision c) algorithm d) consciousness
+
+214) The field and technology of making computers that have the ability to see.
+
+a) pattern recognition b) computer vision c) algorithm d) consciousness
+
+215) The state of being aware of oneself and one’s actions.
+
+a) pattern recognition b) computer vision c) algorithm d) consciousness
+
+216) A rule or set of rules that provides steps to take or questions to ask in order to solve a problem.
+
+a) pattern recognition b) computer vision c) algorithm d) consciousness
+
+217) If it _________ like rain, we _________at home.
+
+a) look / will stay b) looks / will stay c) will look / will stay d) will look / stay
+
+218) If I ________ you, I __________ there myself.
+
+a) was / will go b) were / will go c) were / would go d) were / went
+
+219) If it ________, I _________.
+
+a) were not raining / could go out b) was not raining / can go out
+
+c) were not raining / can go out d) is not raining / could go out
+
+220) If he _________ on Friday, he ________ to go with us.
+
+a) is working / isn’t able b) will be working / won’t be able 
+
+c) will be working / isn’t able d) is working / won’t be able 
+
+221) In case I ________ her at home, I ________ her a note.
+
+a) won’t find / will leave b) don’t find / will leave
+
+c) don’t find / leave d) won’t find / leave
+
+222) If you knew him better, you __________ so.
+
+a) won’t think b) don’t think c) wouldn’t think d) aren’t think
+
+223) If we don’t hurry, we ______ late.
+
+a) are b) were c) would be d) will be
+
+224) If his English were good, he __________ English books in the original.
+
+a) reads b) will read c) would read d) read
+
+225) If it hadn’t been so hot last summer, we __________ to the South.
+
+a) would have gone b) would go c) will go d) go
+
+226) If he had the money, he _______ a car.
+
+a) will buy b) would buy c) would have bought d) bought
+
+227) The view was wonderful. If I’d had a camera, I ____________some photographs.
+
+a) will take b) took c) would take d) would have taken
+
+228) If I had seen you, I ____________ hello.
+
+a) would have said b) will say c) would say d) say
+
+229) Do you ever wish you ________?
+
+a) can fly b) could fly c) could have fly d) fly
+
+230) It’s very crowded here. I wish there __________ so many people.
+
+a) wasn’t b) weren’t c) hadn’t been d) will be
+
+231) I feel sick. I wish I __________ so much cake. (I ate too much cake)
+
+a) hadn’t eaten b) didn’t eat c) won’t eat d) wouldn’t eat
+
+232) Do you wish you ________ science instead of languages. (you didn’t study science)
+
+a) studied b) will study c) would study d) had studied
+
+233) It ________ cheaper if we _______ by bus.
+
+a) is / will go b) will be / go c) is / go d) will be / will go
+
+234) If you _________ the exam you __________ a certificate.
+
+a) pass / will get b) will pass / will get c) will pass / get d) pass / get
+
+235) Jane likes living in a city. She ________ happy if she lived in the country.
+
+a) isn’t b) won’t be c) wouldn’t be d) wouldn’t have been
+
+236) What would you do if you _________ a lot of money?
+
+a) win b) won c) would win d) would have won
+
+237) Online banking offers _________ to monitor __________.
+
+a) PINs / identity theft b) account alerts / bill pay 
+
+c) electronic statements / account activity d) site key / lockout
+
+238) Online banks have a(n) _______ and a(n) _______ to secure transactions.
+
+a) SSL connection / site key b) PIN, electronic statements
+
+c) account alerts / bill pay d) lockout / account activity
+
+239) To protect members from fraud, online banks use ______ and ______.
+
+a) site keys / account activity b) lockouts / account alerts
+
+c) PINs / electronic funds transfer d) bill pay / identity theft
+
+240) Online banks protect you from ________ and __________.
+
+a) PINs / electronic funds transfer b) SSL connection / site key
+
+c) lockout / bill pay                        d) bank fraud / identity theft
+
+
+
+
+
+========== FILE: МДК 06.01.docx ==========
+СОГЛАСОВАНО
+
+Заместитель директора по НМР
+
+ГАПОУ КК КГТК 
+
+______________ Н.И. Тутынина 
+
+«___» _____________ 2026 г.
+
+	
+
+РАССМОТРЕНО
+
+на заседании П(Ц)К
+
+программирования и рекламы
+
+Председатель
+
+_______________ Л.А. Пятовская
+
+ «___» _____________ 2026 г.	
+
+
+
+УТВЕРЖДАЮ
+
+Заместитель директора по УР
+
+ГАПОУ КК КГТК 
+
+_____________ Г.А. Словцова 
+
+ «_____»_____________2026 г.
+
+
+
+ПЕРЕЧЕНЬ ТЕСТОВЫХ ЗАДАНИЙ ДЛЯ ПРОВЕДЕНИЯ 
+
+ПРОМЕЖУТОЧНОЙ АТТЕСТАЦИИ В ФОРМЕ  экзамена
+
+по МДК 06.01 Проектирование мультимедийных приложений
+
+для студентов 4 курса специальности 
+
+09.02.07 Информационные системы и программирование
+
+
+
+Тема 1 Основы проектирования
+
+1. Мультимедиа – это
+
+Программное обеспечение, предназначенное для создания, редактирования и манипулирования цифровыми изображениями. 
+
+Термин, описывающий широкий вид технологий, позволяющих объединить в себе различные форматы данных, такие как текст, изображения, аудио и видео.
+
+Тип компьютерной графики, где изображение представлено в виде сетки (матрицы) пикселей
+
+Способ представления графических объектов и изображений в компьютерной графике, основанный на математическом описании элементарных геометрических объектов (примитивов).
+
+2. Графический редактор –
+
+Термин, описывающий широкий вид технологий, позволяющих объединить в себе различные форматы данных, такие как текст, изображения, аудио и видео.
+
+Тип компьютерной графики, где изображение представлено в виде сетки (матрицы) пикселей.
+
+Программное обеспечение, предназначенное для создания, редактирования и манипулирования цифровыми изображениями. 
+
+Способ представления графических объектов и изображений в компьютерной графике, основанный на математическом описании элементарных геометрических объектов (примитивов).
+
+3. Растровая графика – это
+
+Тип компьютерной графики, где изображение представлено в виде сетки (матрицы) пикселей.
+
+Способ представления графических объектов и изображений в компьютерной графике, основанный на математическом описании элементарных геометрических объектов (примитивов).
+
+Программное обеспечение, предназначенное для создания, редактирования и манипулирования цифровыми изображениями. 
+
+Термин, описывающий широкий вид технологий, позволяющих объединить в себе различные форматы данных, такие как текст, изображения, аудио и видео.
+
+4. Векторная графика – это
+
+Тип компьютерной графики, где изображение представлено в виде сетки (матрицы) пикселей.
+
+Термин, описывающий широкий вид технологий, позволяющих объединить в себе различные форматы данных, такие как текст, изображения, аудио и видео.
+
+Способ представления графических объектов и изображений в компьютерной графике, основанный на математическом описании элементарных геометрических объектов (примитивов).
+
+Программное обеспечение, предназначенное для создания, редактирования и манипулирования цифровыми изображениями. 
+
+5. Графика бывает
+
+Растровая
+
+Векторная
+
+3D
+
+Все варианты ответа верны
+
+6. Выберите редактор для работы с 3D графикой
+
+Blender
+
+Krita
+
+Inkscape
+
+GIMP
+
+7. Преимуществом векторной графики является
+
+Маленькая цветовая палитра
+
+Масштабируется без потери качества
+
+Масштабируется с потерей качества
+
+Не поддерживается некоторыми браузерами
+
+8. Изображения в растровой графике состоит из
+
+Точек
+
+Пикселей
+
+Примитивы
+
+3D объектов
+
+9. Компьютерная презентация – это
+
+Программное обеспечение для создания графических изображений.
+
+Графический редактор для работы с векторной графикой.
+
+Последовательность слайдов, на каждом из которых размещаются текстовые данные, изображения, графики, диаграммы, видео- и аудиоэлементы. 
+
+Макет или прототип какого-то программного продукта.
+
+10. Мультимедиа включает в себя
+
+Текст, изображение, аудио и видео.
+
+Только аудио и видео.
+
+Только видео.
+
+Только изображение.
+
+11. Что из перечисленного относится к мультимедийным продуктам?
+
+Текстовый документ в формате .txt
+
+Электронная таблица с формулами
+
+Обучающий видеоролик со звуком и анимацией
+
+Код программы на языке Python
+
+12. Как называется объединение в одном продукте текста, графики, звука, видео и анимации?
+
+Кодирование
+
+Мультимедиа
+
+Компиляция
+
+Моделирование
+
+13. Какой тип графики позволяет масштабировать изображение без потери качества?
+
+Растровая
+
+Векторная
+
+Фрактальная
+
+Пиксельная
+
+
+
+14. Что такое частота кадров (FPS) в видео?
+
+Количество цветов в каждом кадре
+
+Разрешение видеоряда
+
+Количество кадров, сменяющихся за секунду
+
+Громкость звукового сопровождения
+
+15. Какой формат файла является стандартным для хранения сжатого аудио?
+
+ .docx
+
+ .exe
+
+ .mp3
+
+ .psd
+
+16. Что обозначает аббревиатура GIF?
+
+Формат сжатия звука без потерь
+
+Формат растровой графики, поддерживающий анимацию
+
+Программа для монтажа видео
+
+Тип векторного редактора
+
+17. Какой параметр определяет количество пикселей по ширине и высоте изображения (например, 1920x1080)?
+
+Глубина цвета
+
+Разрешение
+
+Битрейт
+
+Контрастность
+
+18. Что такое «сжатие с потерями» (lossy compression) применительно к мультимедиа?
+
+Способ сжатия, при котором данные восстанавливаются полностью
+
+Способ сжатия, при котором для уменьшения объема файла удаляется часть «незаметной» информации
+
+Архивирование файлов в ZIP-папку
+
+Шифрование данных паролем
+
+19. Какой из перечисленных форматов является контейнером для видеофайлов?
+
+.jpg
+
+.mp4
+
+.html
+
+.psd
+
+20. Интерактивность в мультимедиа — это:
+
+А) Высокое качество изображения
+
+Б) Возможность взаимодействия пользователя с контентом
+
+В) Фоновое музыкальное сопровождение
+
+Г) Наличие текстовых подсказок
+
+21. Что такое «пиксель» в цифровом изображении? 
+
+Вес файла в килобайтах 
+
+Название компьютерной программы 
+
+Самый маленький элемент (точка) изображения 
+
+Скорость передачи видео
+
+22. Какое главное преимущество векторной графики перед растровой? 
+
+Она занимает больше места на диске 
+
+Она лучше подходит для фотографий 
+
+Её можно увеличивать до любых размеров без потери четкости 
+
+Она всегда черно-белая
+
+23. В каком формате лучше всего сохранить логотип, чтобы у него был прозрачный фон? 
+
+JPEG 
+
+PNG 
+
+MP3 
+
+BMP
+
+24. Что происходит с аудиофайлом при сжатии в формат MP3? 
+
+Он становится длиннее по времени 
+
+Уменьшается размер файла за счет удаления части звуковых данных
+
+Улучшается качество звука до студийного 
+
+Файл превращается в текстовый документ
+
+25. Какая цветовая модель используется для отображения цветов на экранах мониторов и смартфонов? 
+
+CMYK 
+
+Плетение 
+
+RGB (Красный, Зеленый, Синий) 
+
+Градация серого
+
+26. Как называется последовательность неподвижных картинок, создающая иллюзию движения? 
+
+Текст 
+
+Слайд-шоу 
+
+Анимация (кадры) 
+
+Аудиозапись
+
+27. Какой формат файлов обычно используется для видеороликов в интернете? 
+
+GIF 
+
+MP4 
+
+WAV 
+
+PNG
+
+28. Что означает термин «мультимедиа»? 
+
+Объединение разных типов данных (текст, звук, видео) в одной системе 
+
+Программа для чистки компьютера от пыли 
+
+Устройство для печати на бумаге 
+
+Способ хранения файлов только на дискетах
+
+29. Какая модель сжатия называется «без потерь» (lossless)? 
+
+Та, что сильно портит качество картинки 
+
+Та, что позволяет полностью восстановить данные после сжатия 
+
+Та, что удаляет только цвета 
+
+Та, что работает только с текстом
+
+30. Для чего в мультимедийных проектах используется «раскадровка» (storyboard)? 
+
+Для настройки громкости звука 
+
+Для визуального планирования сцен и сюжета 
+
+Для проверки компьютера на вирусы 
+
+Для печати готовых фотографий
+
+31. Что из перечисленного НЕ относится к основным компонентам мультимедиа?
+
+a) Текст
+
+b) Изображение
+
+c) Тактильная обратная связь
+
+d) Анимация
+
+32. Какой параметр определяет количество кадров, отображаемых за одну секунду в анимации или видео?
+
+a) Разрешение
+
+b) Битрейт
+
+c) Частота кадров (FPS)
+
+d) Глубина цвета
+
+33. Какая цветовая модель используется преимущественно для цифровых экранов?
+
+a) CMYK
+
+b) RGB
+
+c) HSL
+
+d) Grayscale
+
+34. Что означает термин «растровая графика»?
+
+a) Изображение, состоящее из математических формул
+
+b) Изображение, состоящее из пикселей
+
+c) Изображение, созданное только в 3D
+
+d) Изображение, не поддерживающее прозрачность
+
+
+
+35. Какой формат файла в Krita является нативным и поддерживает слои, анимацию и метаданные?
+
+a) .PNG
+
+b) .JPG
+
+c). KRA
+
+d) .PSD
+
+36. Что такое «альфа-канал» в контексте мультимедиа?
+
+a) Канал для хранения звуковой дорожки
+
+b) Канал, отвечающий за прозрачность пикселей
+
+c) Первый цветовой канал в RGB
+
+d) Канал для сжатия видео
+
+37. Какой инструмент в Krita предназначен для создания покадровой анимации?
+
+a) Brush Tool
+
+b) Animation Timeline
+
+c) Transform Tool
+
+d) Color Selector
+
+38. Что такое «битрейт» в аудио- и видеофайлах?
+
+a) Количество цветов в изображении
+
+b) Скорость передачи данных в единицу времени
+
+c) Разрешение экрана
+
+d) Длительность медиафайла
+
+39. Какой режим наложения слоёв в Krita позволяет сделать белые участки слоя прозрачными?
+
+a) Multiply
+
+b) Screen
+
+c) Overlay
+
+d) Dissolve
+
+40. Что означает аббревиатура DPI в графическом дизайне?
+
+a) Digital Pixel Index
+
+b) Dots Per Inch (точек на дюйм)
+
+c) Display Performance Indicator
+
+d) Dynamic Pixel Interpolation
+
+41. Какая функция Krita позволяет автоматически создавать промежуточные кадры между ключевыми?
+
+a) Onion Skin
+
+b) Tweening
+
+c) Frame Duplication
+
+d) Keyframe Interpolation 
+
+42. Какой тип сжатия изображений НЕ приводит к потере качества?
+
+a) JPEG
+
+b) MP3
+
+c) PNG
+
+d) MPEG
+
+43. Что такое «лассо» в графических редакторах?
+
+a) Инструмент для рисования кривых
+
+b) Инструмент для выделения произвольной области
+
+c) Эффект размытия
+
+d) Тип кисти
+
+44. Какой параметр НЕ влияет на размер файла растрового изображения?
+
+a) Разрешение в пикселях
+
+b) Глубина цвета
+
+c) Формат сжатия
+
+d) Цветовой профиль монитора пользователя45. Как в Krita называется функция, позволяющая видеть полупрозрачные предыдущие/следующие кадры анимации?
+
+a) Ghosting
+
+b) Onion Skin
+
+c) Frame Preview
+
+d) Motion Blur
+
+46. Какая цветовая модель лучше подходит для подготовки макета к печати? 
+
+a) RGB
+
+b) HSV
+
+c) CMYK
+
+d) LAB
+
+47. Что такое «векторная графика»?
+
+a) Изображение из пикселей
+
+b) Изображение, описанное математическими примитивами
+
+c) Чёрно-белое изображение
+
+d) Анимированный GIF
+
+48. Какой формат экспорта анимации в Krita поддерживает прозрачность и сжатие без потерь?
+
+a) AVI
+
+b) MP4
+
+c) WebM
+
+d) APNG
+
+49. Что такое «маска слоя» в Krita?
+
+a) Фильтр для размытия
+
+b) Невидимый слой с эффектами
+
+c) Черно-белое изображение, управляющее прозрачностью слоя
+
+d) Копия слоя с инверсией цветов
+
+50. Какой параметр определяет плавность воспроизведения анимации в наибольшей степени?
+
+a) Разрешение кадра
+
+b) Частота кадров (FPS)
+
+c) Количество слоёв
+
+d) Цветовая глубина
+
+51. Что такое «глубина цвета» (color depth)?
+
+a) Количество цветов в палитре программы
+
+b) Количество бит, используемых для кодирования цвета одного пикселя
+
+c) Яркость изображения
+
+d) Контрастность между светлыми и тёмными участками
+
+52. Какой инструмент в Krita позволяет рисовать симметричные узоры относительно оси?
+
+a) Mirror Tool
+
+b) Symmetry Painting
+
+c) Reflection Brush
+
+d) Pattern Stamp
+
+53. Что такое «хромакей» в мультимедиа-производстве?
+
+a) Метод сжатия видео
+
+b) Технология замены однотонного фона на другойc) Эффект объёмного звука
+
+d) Способ анимации текста
+
+54. Какой тип слоя в Krita позволяет применять неразрушающие эффекты и коррекции?
+
+a) Paint Layer
+
+b) Filter Layer
+
+c) Group Layer
+
+d) Vector Layer
+
+55. Что означает термин «лёрпинг» (lerping) в анимации?
+
+a) Удаление лишних кадров
+
+b) Линейная интерполяция между двумя значениямиc) Добавление звуковых эффектов
+
+d) Экспорт в формат GIF
+
+56. Какой формат аудио НЕ поддерживает сжатие с потерями?
+
+a) MP3
+
+b) AAC
+
+c) WAV
+
+d) OGG
+
+57. Как в Krita называется функция, позволяющая группировать несколько слоёв для одновременного перемещения или трансформации?
+
+a) Merge Layers
+
+b) Layer Group
+
+c) Smart Object
+
+d) Layer Stack
+
+58. Что такое «рендеринг» в контексте мультимедиа?
+
+a) Процесс импорта медиафайлов
+
+b) Процесс генерации финального изображения/видео из исходных данных
+
+c) Сжатие файла для веб-публикации
+
+d) Добавление субтитров к видео
+
+59. Какой инструмент Krita предназначен для работы с векторными фигурами?
+
+a) Freehand Brush
+
+b) Path Tool
+
+c) Smudge Tool
+
+d) Gradient Tool
+
+60. Что такое «битрейт аудио» и в чём он измеряется?
+
+a) Частота дискретизации, в Гц
+
+b) Количество бит в секунду (kbps)
+
+c) Длительность трека, в секундах
+
+d) Количество каналов, в шт.
+
+61. Что такое мультимедиа? 
+
+Объединение в одном документе звуковой, музыкальной и видеоинформации с целью имитации воздействия реального мира на органы чувств.  
+
+Программа для обработки текста. 
+
+Система программирования видео и изображений.
+
+Программа компиляции кода. 
+
+62. Какой из следующих инструментов используется для создания прототипов интерфейсов? 
+
+Figma. 
+
+Photoshop. 
+
+Microsoft Word. 
+
+Krita
+
+63. Что такое адаптивный дизайн? 
+
+Дизайн, который используется только на мобильных устройствах. 
+
+Дизайн, который не изменяется. 
+
+Дизайн, который меняется в зависимости от устройства. 
+
+64. Какой из следующих принципов дизайна относится к расположению элементов на странице? 
+
+Шрифт. 
+
+Цвет. 
+
+Близость. 
+
+Размер
+
+65. Что такое интерактивность в интерфейсе?
+
+Возможность взаимодействия пользователя с элементами интерфейса. 
+
+Статичное отображение информации.
+
+Автоматическое выполнение действий без участия пользователя.
+
+66. Какие технологии используются для создания интерактивного мультимедийного контента? 
+
+HTML5, CSS3, JavaScript. 
+
+Adobe Photoshop, Microsoft Word.
+
+Excel, PowerPoint. 
+
+
+
+67. Что такое юзабилити-тестирование? 
+
+Тестирование на соответствие стандартам безопасности. 
+
+Тестирование удобства использования интерфейса. 
+
+Тестирование производительности системы.
+
+68. Какой метод исследования пользователей предполагает наблюдение за их поведением? 
+
+Анкета. 
+
+Юзабилити-тестирование. 
+
+Интервью. 
+
+69. Что такое геймификация в дизайне интерфейсов? 
+
+Упрощение интерфейса. 
+
+Процесс создания игр. 
+
+Использование игровых элементов для повышения вовлечённости пользователей. 
+
+70. Какие принципы эргономики важно учитывать при создании мультимедийных продуктов? 
+
+а) Контраст, иерархия, повторение. 
+
+b) Доступность, простота, обратная связь.  
+
+c) Скорость загрузки, цветовая палитра, шрифты.
+
+71. Что такое мультимедиа?
+
+Только текстовая информация
+
+Объединение текста, звука, графики, анимации и видео
+
+Только аудиофайлы
+
+Компьютерные игры без звука
+
+72. Какое устройство относится к аппаратным средствам мультимедиа?
+
+Графический планшет
+
+Операционная система Windows
+
+Текстовый редактор Word
+
+Антивирус
+
+73. В какой сфере мультимедиа используют для интерактивных досок и виртуальных лабораторий?
+
+строительстве
+
+В образовании
+
+В банковском деле
+
+В сельском хозяйстве
+
+74. Что означает термин «ключевой кадр» (keyframe) в анимации?
+
+Первый кадр видео
+
+Последний кадр видео
+
+Кадр, в котором задаются важные параметры объекта (положение, размер, цвет)
+
+Самый яркий кадр
+
+75. Как называется процесс автоматического создания промежуточных кадров между двумя ключевыми?
+
+Рендеринг
+
+Твининг (интерполяция)
+
+Композитинг
+
+Морфинг
+
+76. Какой формат файла является видео-контейнером и может содержать видео, аудио и субтитры?
+
+.jpg
+
+.mp3
+
+.mkv
+
+.doc
+
+77. Какая программа предназначена для профессионального видеомонтажа?
+
+Krita
+
+Microsoft Paint
+
+Adobe Premiere Pro
+
+Audacity
+
+78. Что такое «анимация»?
+
+Неподвижное изображение
+
+Создание иллюзии движения путем смены кадров
+
+Запись звука
+
+Печать документов
+
+79. Технология «захвата движения» (Motion Capture) чаще всего используется в:
+
+Текстовых редакторах
+
+Киноиндустрии и компьютерных играх
+
+Бухгалтерских программах
+
+Калькуляторах
+
+80. Что из перечисленного относится к программным средствам мультимедиа?
+
+Монитор и колонки
+
+Audacity, Krita, Adobe After Effects
+
+Клавиатура и мышь
+
+Процессор и видеокарта
+
+81. В какой сфере применяют виртуальную реальность (VR)?
+
+Для варки кофе
+
+Для тренировки пилотов и в играх
+
+Для печати документов
+
+Для уборки помещений
+
+82. Что такое «композитинг» в видеопроизводстве?
+
+Написание сценария
+
+Наложение визуальных эффектов, титров и слоев поверх видео
+
+Запись звука на микрофон
+
+Сжатие видеофайла
+
+83. Какая программа используется для многодорожечной записи и редактирования звука?
+
+Adobe Photoshop
+
+Audacity
+
+CorelDRAW
+
+Blender
+
+84. Что такое «интерактивность» в мультимедиа?
+
+Возможность пользователя взаимодействовать с контентом
+
+Просмотр видео без управления
+
+Только чтение текста
+
+Автоматическое воспроизведение
+
+85. Что означает аббревиатура CAD в промышленности?
+
+Computer Audio Design
+
+Computer-Aided Design (системы автоматизированного проектирования)
+
+Central Animation Display
+
+Codec Analysis Device
+
+86. Какой этап создания видео включает рендеринг?
+
+Съемка материала
+
+Написание сценария
+
+Экспорт готового проекта в итоговый файл
+
+Наложение звука
+
+87. Какое из перечисленного НЕ является обязательным компонентом мультимедиа?
+
+Текст
+
+Графика
+
+Тактильная обратная связь
+
+Звук
+
+88. Где чаще всего применяют мультимедиа в медицине?
+
+Для приготовления лекарств
+
+Для визуализации МРТ и 3D-моделирования органов
+
+Для уборки палат
+
+Для выписки рецептов
+
+
+
+89. Что такое «временная шкала» в программах для мультимедиа?
+
+Календарь
+
+Область для расположения объектов во времени (кадры, секунды)
+
+Инструмент для рисования
+
+Меню настроек
+
+90. Что включает в себя мультимедиа как совокупность технологий?
+
+Только текст и изображения
+
+Сочетание текста, звука, графики, анимации, видео и интерактивного взаимодействия
+
+Только программирование
+
+Только базы данных
+
+91. Что из перечисленного является первым этапом построения мультимедийного проекта?
+
+Выбор инструментов разработки
+
+Оценка эффективности
+
+Формулирование концепции и целей
+
+Создание графических макетов
+
+92. Какой принцип построения мультимедийного проекта подразумевает единый стиль всех элементов?
+
+Принцип модульности
+
+Принцип целостности и согласованности
+
+Принцип избыточности
+
+Принцип линейности
+
+93. Какой графический компонент отвечает за навигацию между разделами проекта?
+
+Иконка приложения
+
+Фоновое изображение
+
+Меню (панель навигации)
+
+Сплаш-экран
+
+94. Что из перечисленного относится к графическим компонентам пользовательского интерфейса?
+
+База данных
+
+Алгоритм аутентификации
+
+Кнопка вызова действия
+
+Логический оператор if-else
+
+95. Какой инструмент лучше всего подходит для создания векторных графических компонентов интерфейса?
+
+Adobe Illustrator
+
+Adobe Photoshop
+
+Microsoft Excel
+
+Notepad
+
+96. Какой этап проектирования мультимедийных приложений по лекции включает формирование концепции, облика и архитектуры продукта?
+
+Реализация
+
+Тестирование
+
+Подготовка к распространению
+
+Концептуальное проектирование
+
+97. Какой сетевой компонент обеспечивает передачу данных между пользователями в мультимедийном проекте?
+
+Видеокарта
+
+Сервер и протокол передачи данных
+
+Локальный кэш браузера
+
+Звуковой драйвер
+
+98. Какой этап разработки мультимедийного проекта включает первичную и полную интеграцию всех элементов?
+
+Концепция
+
+Публикация  
+
+Разработка
+
+Подготовка прототипа
+
+99. Какой критерий оценки качества мультимедийного продукта относится к «структуре и навигации»?
+
+Яркость и контрастность
+
+Частота кадров
+
+Чистота звука
+
+Продуманность пользовательских сценариев и удобство размещения материала
+
+100. Какой метод исследования конечного пользователя дает глубинную качественную информацию на малой выборке?
+
+Массовый опрос
+
+Глубинное интервью
+
+Парсинг логов сервера
+
+Анализ метрик без контакта
+
+101. Какой критерий оценки документирования концепта означает наличие всех ключевых разделов?
+
+Полнота
+
+Красота оформления
+
+Минимальное количество страниц
+
+Отсутствие орфографических ошибок
+
+102. Какой критерий сегментации целевой аудитории не используется в мультимедийных проектах?
+
+Возраст
+
+Цвет глаз
+
+Уровень технической грамотности
+
+Типичное время использования устройства
+
+103. Что относится к методам проектирования программных проектов?
+
+Только каскадная модель
+
+Исключительно тестирование
+
+Только написание кода
+
+Структурное, объектно-ориентированное и компонентное проектирование
+
+104. Какой способ монетизации чаще всего используется в образовательных мультимедийных платформах с регулярным обновлением контента?
+
+Только донаты
+
+Подписка
+
+Pay-per-download
+
+Краудфандинг
+
+105. Какой инструмент для документирования концепта позволяет создать интерактивный прототип интерфейса?
+
+Figma
+
+Google Docs
+
+Microsoft Word
+
+Блокнот
+
+106. Что означает принцип «пригодность для восприятия и понимания»?
+
+Информация должна быть максимально сложной
+
+Интерфейс должен быть нечитаемым
+
+Передаваемая информация должна легко восприниматься и пониматься, даже при использовании нескольких форм медиа
+
+Только звук без визуала
+
+107. Что из перечисленного является критерием оценки «визуализация» мультимедийного проекта?
+
+Актуальность темы
+
+Единство визуального образа и содержания, легкость узнаваемости
+
+Скорость загрузки кода
+
+Количество страниц документации
+
+108. Какой принцип пользовательского интерфейса описывает «последовательное раскрытие» (каскадные меню, диалоговые окна)?
+
+Принцип обратной связи
+
+Принцип эстетической привлекательности
+
+Принцип гибкости
+
+Принцип простоты
+
+109. Что относится к анализу логической структуры проекта с помощью специальных нотаций?
+
+Использование UML-диаграмм, ER-диаграмм или блок-схем для описания логики
+
+Выбор цветовой гаммы интерфейса
+
+Настройка сетевых протоколов
+
+Сжатие аудиофайлов
+
+110. Что понимается под «оптимизацией работы элементов» с точки зрения сетевых компонентов?
+
+Увеличение разрешения всех видео до 8K
+
+Выбор подходящих кодеков (MPEG-2, MPEG-4, AAC) и настройка буферизации
+
+Отключение всех звуковых эффектов
+
+Использование только несжатых изображений
+
+111. Какова основная цель программы MS PowerPoint?
+
+Обработка растровых изображений
+
+Создание и оформление презентаций
+
+Вёрстка печатных буклетов
+
+Программирование баз данных
+
+112. Какой этап разработки презентации следует выполнять первым?
+
+Программная реализация
+
+Тестирование
+
+Планирование
+
+Сопровождение
+
+113. Сколько этапов разработки мультимедийной презентации описано в теоретической части?
+
+5
+
+7
+
+10
+
+12
+
+114. Что из перечисленного НЕ относится к функциям презентации?
+
+Привлечь внимание
+
+Заменить устное выступление полностью
+
+Продемонстрировать профессионализм
+
+Придать проекту эмоциональную окраску
+
+115. Какова рекомендуемая продолжительность показа одного слайда в минутах?
+
+10–15 секунд
+
+30 секунд – 1 минута
+
+2–5 минут
+
+10–15 минут
+
+116. Как называется набор элементов оформления (цвета, шрифты, эффекты) для единого стиля презентации?
+
+Макет
+
+Тема
+
+Шаблон
+
+Стиль
+
+117. В какой вкладке PowerPoint находится группа «Темы»?
+
+Главная
+
+Вставка
+
+Оформление слайда
+
+Анимация
+
+118. Какой минимальный набор слайдов рекомендуется для трёх основных тем презентации?
+
+3 слайда
+
+4 слайда
+
+6 слайдов
+
+8 слайдов
+
+119. Что позволяет сделать инструмент «Панель анимации»?
+
+Только добавить картинки
+
+Установить порядок, эффект, переход и звук анимации
+
+Сжать видеофайлы
+
+Создать гиперссылку
+
+120. Как в PowerPoint называется визуальное представление информации, которое можно полностью настроить (например, превратить список в схему)?
+
+Клип
+
+Рисунок SmartArt
+
+Диаграмма Excel
+
+Фигура
+
+121. Что является целью логического проектирования мультимедийных приложений?
+
+Написание программного кода
+
+Создание абстрактной модели предметной области и преобразование её в чёткую структуру
+
+Подбор цветовой гаммы интерфейса
+
+Сжатие мультимедийных файлов
+
+122. Каким звеном выступает логическое проектирование между концептуальным и физическим проектированием?
+
+Завершающим
+
+Связующим
+
+Вспомогательным
+
+Необязательным
+
+123. Какой этап логического проектирования предполагает выявление объектов реального мира, которые должны быть представлены в системе?
+
+Анализ требований и предметной области
+
+Определение основных сущностей
+
+Выделение атрибутов сущностей
+
+Визуализация схемы
+
+124. Что НЕ входит в этап «Идентификация связей между сущностями»?
+
+Определение типов отношений (один к одному, один ко многим)
+
+Определение направленности связей
+
+Написание HTMLкода страницы
+
+Определение кардинальности связей
+
+125. Какой принцип логического проектирования означает отделение существенных характеристик моделируемого объекта от несущественных?
+
+Принцип модульности
+
+Принцип абстракции
+
+Принцип единой ответственности
+
+Принцип инвариантности
+
+126. Какой принцип требует, чтобы каждый элемент модели имел одну причину для изменения?
+
+Принцип абстракции
+
+Принцип модульности
+
+Принцип единой ответственности
+
+Принцип инвариантности
+
+127. Какой шаблон проектирования описывает способ построения структуры приложения, отделяющий бизнес-логику от пользовательского интерфейса?
+
+Singleton
+
+Factory
+
+MVC (ModelViewController)
+
+Observer
+
+128. Какие инструменты используются для визуального моделирования структур данных при логическом проектировании?
+
+Текстовые редакторы
+
+Средства построения ERдиаграмм
+
+Графические растровые редакторы
+
+Компиляторы
+
+129. Какой стандарт регламентирует логическое проектирование мультимедийных приложений?
+
+ISO 9001
+
+ГОСТ Р ИСО 1491512016
+
+IEEE 802.11
+
+USB 3.0
+
+130. Какой стандарт (ГОСТ Р ИСО) регламентирует эргономику мультимедийных пользовательских интерфейсов и упоминается в контексте проектирования для конечного пользователя?
+
+ГОСТ Р ИСО 9001
+
+ГОСТ Р ИСО 14915
+
+ГОСТ Р ИСО 27001
+
+ГОСТ Р ИСО 14001
+
+131. Что означает использование «логических ударений» при визуализации информации на экране?
+
+Выделение главного объекта более ярким цветом, изменением размера или яркости
+
+Добавление громкого звука
+
+Увеличение громкости фоновой музыки
+
+Использование трёхмерной графики
+
+132. Какой принцип логического проектирования предполагает разделение системы на взаимосвязанные, но относительно независимые компоненты?
+
+Принцип абстракции
+
+Принцип модульности
+
+Принцип единой ответственности
+
+Принцип инвариантности
+
+133. Что из перечисленного относится к средствам логического проектирования?
+
+Только графические редакторы
+
+Только звуковые редакторы
+
+CASEсредства комплексного проектирования
+
+Только видеоредакторы
+
+134. Какой метод исследования позволяет понять, как пользователи структурируют информацию, с помощью группировки карточек с элементами интерфейса?
+
+Интервью
+
+Сортировка карточек
+
+Наблюдение
+
+A/Bтестирование
+
+135. Какой этап логического проектирования подготавливает абстрактное представление компонентов приложения, фокусируясь на структуре данных и бизнес-логике?
+
+Анализ требований
+
+Определение сущностей
+
+Визуализация схемы
+
+Проектирование слоёв архитектуры
+
+136. Что из перечисленного НЕ является принципом логического проектирования?
+
+Принцип абстракции
+
+Принцип модульности
+
+Принцип максимальной сложности
+
+Принцип инвариантности
+
+137. Что из перечисленного входит в этап «Анализ требований и предметной области»?
+
+Только написание кода
+
+Изучение бизнес-процессов и сбор требований
+
+Только визуализация схемы
+
+Только тестирование
+
+138. Какая структура создаётся в процессе логического проектирования?
+
+Физическая модель базы данных
+
+Абстрактная модель предметной области
+
+Готовая программа
+
+Установочный файл
+
+139. Что из перечисленного относится к качественным методам изучения пользователей?
+
+Опросы и анкетирование
+
+Веб аналитика
+
+Фокус-группы
+
+A/Bтестирование
+
+140. Что из перечисленного входит в этап «Выделение атрибутов сущностей»?
+
+Определение характеристик и свойств каждой сущности
+
+Написание кода
+
+Создание анимации
+
+Подбор музыки
+
+141. Что означает принцип инвариантности при логическом проектировании?
+
+Изменение модели при каждой операции
+
+Сохранение целостности и логических ограничений модели при любых допустимых операциях
+
+Отказ от ограничений
+
+Постоянное изменение структуры
+
+142. Что из перечисленного НЕ является этапом логического проектирования?
+
+Проектирование слоёв архитектуры
+
+Визуализация схемы
+
+Компиляция и сборка
+
+Идентификация связей между сущностями
+
+143. Что из перечисленного рекомендуется учитывать при разработке формата кадра на экране?
+
+Только яркость
+
+Смысл и отношение между объектами, которые определяют организацию зрительного поля
+
+Только размер шрифта
+
+Только цвет фона
+
+144. Что из перечисленного входит в понятие «логические компоненты проекта»?
+
+Только сущности
+
+Сущности, их атрибуты, взаимосвязи, бизнес-правила
+
+Только атрибуты
+
+Только взаимосвязи
+
+145. Что из перечисленного является риском при использовании агрессивной рекламы в приложении?
+
+Увеличение дохода
+
+Снижение удержания пользователей
+
+Рост популярности
+
+Упрощение интерфейса
+
+146. Что из перечисленного относится к аппаратным компонентам сетевых систем для реализации мультимедийных проектов?
+
+Мультимедийные фреймворки
+
+Медиасерверы
+
+Протокол H.245
+
+Платформы для видеоконференций
+
+147. Какой протокол в стандарте H.323 обеспечивает доставку аудио и видеопотоков в IPсетях в масштабе реального времени?
+
+Q.931
+
+H.245
+
+RTP
+
+RTCP
+
+148. Что из перечисленного НЕ входит в этапы проектирования и разработки мультимедийного контента?
+
+Определение цели
+
+Исследование аудитории
+
+Компиляция исходного кода
+
+Анализ результатов
+
+149. Какой показатель используется для оценки среднего дохода с одного пользователя?
+
+Churn Rate
+
+Retention Rate
+
+ARPU
+
+ROI
+
+150. Для какого типа приложений наиболее эффективны freemiumмодель и встроенные покупки?
+
+Для стриминговых сервисов
+
+Для игр
+
+Для образовательных платформ
+
+Для новостных порталов
+
+151. Что из перечисленного относится к этапу тестирования мультимедийного контента?
+
+Только проверка видео
+
+Проверка аудио, видео, пользовательского интерфейса и воспроизведения на различных устройствах
+
+Только проверка текста
+
+Только проверка гиперссылок
+
+152. Какова цель определения целевой аудитории при проектировании мультимедийных приложений?
+
+Увеличение числа сотрудников
+
+Создание продукта, соответствующего потребностям пользователей, обеспечивающего удобство использования и достижение бизнес-целей
+
+Снижение себестоимости продукта
+
+Ускорение разработки
+
+153. Какая модель монетизации предполагает оплату доступа к контенту или функциям на регулярной основе (месяц, год)?
+
+Freemiumмодель
+
+Встроенные покупки
+
+Подписная модель
+
+Краудфандинг
+
+154. Что из перечисленного относится к функциям шлюза в сетевых компонентах мультимедийного проекта?
+
+Хранение мультимедийного контента
+
+Преобразование форматов передачи, коммуникационных процедур и аудио-/видеокодеков
+
+Распределение контента по географическим точкам
+
+Декомпрессия видео на терминале
+
+155. Какой протокол в стандарте H.323 отвечает за управление мультимедийной конференцией, согласование возможностей компонентов и установление логических каналов?
+
+Q.931
+
+H.245
+
+RTP
+
+RTCP
+
+156. Какой этап разработки дистанционного учебного мультимедийного комплекса предполагает проверку текста на отсутствие грамматических ошибок и правильность работы гиперссылок?
+
+Определение целей и задач курса
+
+Подготовка и структурирование учебного материала
+
+Компоновка материалов в единый комплекс
+
+Апробация и тестирование
+
+157. Что из перечисленного относится к сервисам для совместной работы и коммуникации в сетевых мультимедийных проектах?
+
+Медиасерверы
+
+Протокол H.323
+
+Платформы для видеоконференций
+
+Кодеки
+
+158. Какой показатель (метрика) характеризует отток пользователей?
+
+Retention Rate
+
+ARPU
+
+Churn Rate
+
+Conversion Rate
+
+159. Что из перечисленного относится к количественным методам изучения пользователей?
+
+Фокус-группы
+
+Сортировка карточек
+
+Создание персон
+
+Опросы и анкетирование
+
+160. Какой метод исследования позволяет визуализировать данные о том, как пользователи нажимают и прокручивают элементы интерфейса?
+
+Сортировка карточек
+
+Отслеживание взгляда и тепловые карты
+
+Генеративные исследования
+
+Теневое копирование
+
+161. Figma — это: 
+
+a) блочный конструктор сайтов; 
+
+b) онлайн-сервис для создания прототипов, иллюстраций и векторной графики; 
+
+c) кроссплатформенный сервис для графического дизайна; 
+
+d) социальный интернет-сервис для хранения изображений. 
+
+162. Frame в Figma — это: 
+
+a) отдельный кадр в видеопотоке; 
+
+b) отдельный законченный HTML-документ; 
+
+c) рабочая область, в которую добавляются все элементы и весь дизайн;
+
+d) структура, содержащая описание объекта в виде атрибутов. 
+
+ 163. Можно ли работать в Figma совместно с другими пользователями? 
+
+a) Да, в реальном времени; 
+
+b) Нет, только в режиме офлайн; 
+
+c) Только через электронную почту; 
+
+d) Только через обмен флешками. 
+
+ 164. Какие форматы файлов можно экспортировать из Figma? 
+
+a) PNG, JPEG, SVG и PDF; 
+
+b) Только PNG; 
+
+c) Только PDF; 
+
+d) Только JPEG. 
+
+165. Какой инструмент в Figma используется для создания векторных фигур? 
+
+a) Кисть; 
+
+b) Карандаш; 
+
+c) Прямоугольник или эллипс; 
+
+d) Линейка. 
+
+ 166. Можно ли создавать прототипы в Figma? 
+
+a) Да, с помощью специального инструмента; 
+
+b) Нет, только статичные изображения; 
+
+c) Только после оплаты подписки; 
+
+d) Только после скачивания дополнительного плагина. 
+
+ 167. Как называется функция, позволяющая сохранять разные версии дизайна в Figma? 
+
+a) История изменений; 
+
+b) Версии документа; 
+
+c) Автоматическое сохранение; 
+
+d) Загрузка в облако. 
+
+ 168. Можно ли работать в Figma без подключения к интернету? 
+
+a) Да, но только в ограниченном режиме; 
+
+b) Нет, требуется постоянное подключение к сети интернет; 
+
+c) Да, без ограничений; 
+
+d) Только после оплаты дополнительного плагина для работы оффлайн. 
+
+169. Какие операционные системы поддерживаются для работы с Figma? 
+
+a)  Windows; 
+
+b) macOS; 
+
+c) Linux; 
+
+d) всё перечисленное выше. 
+
+170. Что произойдет, если перед перемещением объекта зажать клавишу Shift?
+
+Объект переместится строго по горизонтали или вертикали
+
+Объект будет перемещаться по диагонали
+
+Объект исчезнет
+
+Ничего не произойдет
+
+
+
+
+
+Ключ
+
+№
+
+ответ
+
+№
+
+ответ
+
+№
+
+ответ
+
+№
+
+ответ
+
+
+
+b
+
+
+
+a
+
+
+
+a
+
+
+
+b
+
+
+
+c
+
+
+
+b
+
+
+
+b
+
+
+
+b
+
+
+
+a
+
+
+
+b
+
+
+
+d
+
+
+
+c
+
+
+
+c
+
+
+
+b
+
+
+
+b
+
+
+
+b
+
+
+
+d
+
+
+
+b
+
+
+
+a
+
+
+
+b
+
+
+
+a
+
+
+
+c
+
+
+
+c
+
+
+
+d
+
+
+
+b
+
+
+
+b
+
+
+
+b
+
+
+
+c
+
+
+
+b
+
+
+
+b
+
+
+
+d
+
+
+
+c
+
+
+
+c
+
+
+
+b
+
+
+
+a
+
+
+
+d
+
+
+
+a
+
+
+
+b
+
+
+
+b
+
+
+
+b
+
+
+
+c
+
+
+
+a
+
+
+
+b
+
+
+
+b
+
+
+
+b
+
+
+
+a
+
+
+
+c
+
+
+
+c
+
+
+
+b
+
+
+
+c
+
+
+
+b
+
+
+
+a
+
+
+
+c
+
+
+
+c
+
+
+
+b
+
+
+
+a
+
+
+
+c
+
+
+
+a
+
+
+
+c
+
+
+
+c
+
+
+
+b
+
+
+
+a
+
+
+
+b
+
+
+
+a
+
+
+
+b
+
+
+
+b
+
+
+
+c
+
+
+
+b
+
+
+
+b
+
+
+
+b
+
+
+
+c
+
+
+
+b
+
+
+
+b
+
+
+
+c
+
+
+
+b
+
+
+
+d
+
+
+
+b
+
+
+
+b
+
+
+
+b
+
+
+
+a
+
+
+
+c
+
+
+
+b
+
+
+
+b
+
+
+
+
+
+
+
+c
+
+
+
+a
+
+
+
+b
+
+
+
+
+
+
+
+b
+
+
+
+b
+
+
+
+b
+
+
+
+
+
+
+
+b
+
+
+
+c
+
+
+
+c
+
+
+
+
+
+
+
+c
+
+
+
+b
+
+
+
+b
+
+
+
+
+
+
+
+c
+
+
+
+c
+
+
+
+c
+
+
+
+
+
+
+
+b
+
+
+
+c
+
+
+
+c
+
+
+
+
+
+
+
+a
+
+
+
+b
+
+
+
+b
+
+
+
+
+
+
+
+b
+
+
+
+b
+
+
+
+b
+
+
+
+
+
+
+
+b
+
+
+
+b
+
+
+
+b
+
+
+
+
+
+
+
+c
+
+
+
+b
+
+
+
+a
+
+
+
+
+
+
+
+c
+
+
+
+b
+
+
+
+b
+
+
+
+
+
+
+
+b
+
+
+
+b
+
+
+
+c
+
+
+
+
+
+
+
+b
+
+
+
+a
+
+
+
+b
+
+
+
+
+
+
+
+c
+
+
+
+b
+
+
+
+c
+
+
+
+
+
+
+
+b
+
+
+
+c
+
+
+
+c
+
+
+
+
+
+
+
+b
+
+
+
+c
+
+
+
+b
+
+
+
+
+
+
+
+b
+
+
+
+b
+
+
+
+b
+
+
+
+
+
+
+
+b
+
+
+
+b
+
+
+
+c
+
+
+
+
+
+
+
+b
+
+
+
+b
+
+
+
+a
+
+
+
+
+
+
+
+d
+
+
+
+c
+
+
+
+b
+
+
+
+
+
+
+
+c
+
+
+
+b
+
+
+
+c
+
+
+
+
+
+
+
+b
+
+
+
+c
+
+
+
+b
+
+
+
+
+
+
+
+d
+
+
+
+c
+
+
+
+b
+
+
+
+
+
+
+
+b
+
+
+
+b
+
+
+
+b
+
+
+
+
+
+
+
+c
+
+
+
+d
+
+
+
+b
+
+
+
+
+
+
+
+b
+
+
+
+b
+
+
+
+c
+
+
+
+
+
+
+
+d
+
+
+
+c
+
+
+
+c
+
+
+
+
+
+
+
+c
+
+
+
+d
+
+
+
+c
+
+
+
+
+
+
+
+b
+
+
+
+b
+
+
+
+b
+
+
+
+
+
+
+
+Тема 2 Проектирование мультимедийных приложений
+
+1. Что из перечисленного НЕ относится к инструментам выявления требований при разработке мультимедийных приложений? 
+
+a) Анализ сценариев использования (Use Case);
+
+b) Прототипирование (Proof of Concept);
+
+c) Машинное обучение (Machine Learning);
+
+d) Интервью с пользователями и стейкхолдерами.
+
+2. Какой метод лучше всего подходит для формализации и документирования пользовательских сценариев в мультимедийном приложении? 
+
+а) SWOT-анализ;
+
+b) Use Case (Сценарий использования);
+
+c) Метод Дельфи;
+
+d) Метод критического пути.
+
+3. Что является ключевым преимуществом использования интервьюирования при сборе требований? 
+
+а) Быстрое получение данных.
+
+b) Возможность глубоко понять контекст, цели и ограничения проекта.
+
+c) Автоматизация процессов анализа.
+
+d) Снижение затрат на разработку.
+
+4. Какой из перечисленных инструментов помогает визуализировать структуру будущего приложения ещё на этапе анализа? 
+
+а) Диаграмма потоков данных.
+
+b) ER-диаграмма.
+
+c) Дерево решений.
+
+d) Граф состояний.
+
+5. Что из перечисленного является типичной задачей на этапе выявления требований к мультимедийному приложению? 
+
+а) Написание кода.
+
+b) Определение функциональных требований (например, поддержка видео, аудио, интерактивности).
+
+c) Выбор цветовой схемы интерфейса.
+
+d) Регистрация домена приложения.
+
+6. Какой подход к сбору требований предполагает создание упрощённых макетов (прототипов) для проверки гипотез? 
+
+а) Анализ требований «сверху вниз».
+
+b) Анализ требований «снизу вверх» (Bottom-Up).
+
+c) Итеративный сбор требований.
+
+d) Сбор требований через опросы.
+
+7. Что из перечисленного не относится к методам выявления требований?
+
+a) Интервьюирование и анкетирование
+
+b) Анализ научной и технической литературы
+
+c) Совещания, посвящённые требованиям
+
+d) Создание прототипов
+
+8. Какой метод наиболее эффективен для сбора детальных требований от конечных пользователей мультимедийного продукта (например, пожилых людей)?
+
+a) Анализ документации
+
+b) Наблюдение за реальным использованием
+
+c) Анкетирование
+
+d) Мозговой штурм
+
+10. Что из перечисленного не является этапом выявления требований?
+
+a) Определение заинтересованных сторон
+
+b) Разработка прототипа
+
+c) Сбор и анализ потребностей
+
+d) Документирование выявленных требований
+
+
+
+11. Какой подход позволяет смоделировать пользовательский опыт и выявить требования к интерфейсу и навигации до написания кода?
+
+a) Анализ требований
+
+b) Прототипирование
+
+c) Интервьюирование
+
+d) Совещания
+
+12. Что из перечисленного не является методом сбора требований в контексте мультимедийных приложений?
+
+a) Мозговой штурм
+
+b) Анализ сценариев использования (use cases)
+
+c) Создание SADT-модели
+
+d) Раскадровки
+
+13. Какой архитектурный паттерн рекомендуется для разделения логики, данных и интерфейса в мультимедийном приложении? 
+
+а) Монолитное приложение
+
+b) MVC (Model-View-Controller)
+
+c) MVP (Model-View-Presenter)
+
+d) Singleton
+
+14. Что из перечисленного НЕ является этапом жизненного цикла мультимедийного приложения? 
+
+а) Сбор и анализ требований
+
+b) Проектирование интерфейса
+
+c) Компиляция кода
+
+d) Тестирование
+
+15. Какой подход к обработке медиафайлов в приложении обеспечивает потоковую передачу данных, чтобы не загружать всё в память сразу? 
+
+а) Синхронная загрузка всех ресурсов
+
+b) Буферизация потока
+
+c) Использование только локальных файлов
+
+d) Применение исключительно нативных API
+
+16. Что такое «золотой файл» в контексте разработки мультимедийных приложений? 
+
+а) Исходный медиаконтент (видео, аудио)
+
+b) Оптимизированный файл, готовый к публикации с учётом всех требований к качеству и размеру
+
+c) Файл проекта в среде разработки
+
+d) Файл с настройками проекта
+
+17. Какой подход к дизайну предполагает, что каждый объект предметной области имеет свою собственную логику работы, и ни один класс не знает деталей реализации других? 
+
+а) Процедурное программирование
+
+b) Прототипное программирование
+
+c) ООП (Объектно-ориентированное программирование)
+
+d) Структурное программирование
+
+18. Что из перечисленного НЕ относится к типичным задачам на этапе проектирования интерфейса мультимедийного приложения? 
+
+а) Определение структуры меню 
+
+b) Настройка обработки жестов 
+
+c) Реализация бизнес-логики 
+
+d) Проектирование анимаций
+
+19. Какой инструмент или технология чаще всего используется для создания интерактивных мультимедийных презентаций? 
+
+а) Microsoft Excel 
+
+b) Adobe Animate (после преобразования в HTML5) 
+
+c) Google Docs 
+
+d) Adobe Photoshop
+
+20. Что такое «дельта-кодирование» (delta encoding) при работе с аудио или видео? 
+
+а) Метод сжатия без потерь 
+
+b) Метод сжатия с потерей качества 
+
+c) Способ передачи изменений между версиями файла 
+
+d) Алгоритм шифрования данных
+
+21. Какой паттерн проектирования используется для создания объектов в мультимодальных приложениях (приложение с несколькими потоками ввода)? 
+
+а) Singleton 
+
+b) Factory Method 
+
+c) Prototype 
+
+d) Observer
+
+21. Что является ключевой задачей на начальном этапе работы с заказчиком мультимедийного проекта?
+
+а) Составление технического задания без обсуждений. 
+
+b) Выявление и фиксация первоначальных требований, оценка их реализуемости. 
+
+c) Выбор технологий разработки. 
+
+d) Планирование этапов тестирования 
+
+22. Какие из перечисленных действий не относятся к этапу выявления требований?
+
+а) Проведение интервью и опросов. 
+
+b) Анализ бизнес-целей и задач заказчика. 
+
+c) Составление детального дизайн-макета интерфейса. 
+
+d) Работа с бриф-заданиями и брифованием.
+
+23. Что из перечисленного не является типичным источником требований для мультимедийного приложения?
+
+а) Бизнес-цели и задачи заказчика. 
+
+b) Технические ограничения платформы (например, поддержка определённых форматов). 
+
+c) Предпочтения заказчика по визуальному стилю. 
+
+d) Требования к производительности и масштабируемости.
+
+24. Какой из следующих шагов не способствует точному выявлению требований?
+
+а) Чёткая постановка вопросов. 
+
+b) Избегание уточняющих вопросов, чтобы не отклониться от темы.
+
+c) Документирование всех ответов и требований. 
+
+d) Использование техник активного слушания.
+
+25. Что из перечисленного не входит в обязанности разработчика при работе с первоначальными требованиями?
+
+а) Информирование заказчика о существующих технологиях и методах реализации. 
+
+b) Оценка возможности достижения соответствия требованиям.
+
+c) Составление протокола переговоров. 
+
+d) Непосредственная реализация функционала приложения.
+
+26. Что является ключевым критерием при оценке возможности реализации пользовательского запроса в мультимедийном приложении?
+
+а) Соответствие запроса техническим возможностям платформы и требованиям к производительности. 
+
+b) Наличие в языке программирования встроенных функций для работы с медиа. 
+
+c) Возможность отображения запроса в виде графического интерфейса. 
+
+d) Скорость обработки запроса сервером.
+
+27. Какой этап проектирования следует сразу после формулировки требований к приложению?
+
+а) Разработка прототипа интерфейса. 
+
+b) Анализ осуществимости (feasibility study) запроса. 
+
+c) Проектирование базы данных. 
+
+d) Написание кода.
+
+28. Что может стать препятствием для реализации сложного мультимедийного запроса (например, одновременной обработки видео, аудио и интерактивных элементов)?
+
+а) Недостаточная мощность клиентских устройств. 
+
+b) Отсутствие поддержки мультимедиа-форматов в браузере. 
+
+c) Некорректная формулировка самого запроса. 
+
+d) Ограничения на размер передаваемых данных.
+
+29. Какую роль играет моделирование в процессе определения возможности реализации запроса?
+
+а) Позволяет сразу написать код для обработки запроса. 
+
+b) Помогает визуализировать и проверить выполнимость требований до написания кода. 
+
+c) Нужно только для документирования архитектуры, на практике не влияет на код. 
+
+d) Служит для тестирования готового приложения.
+
+30. Что такое «анализ осуществимости» в контексте проектирования мультимедийных приложений?
+
+а) Процесс написания кода для обработки запроса. 
+
+b) Оценка того, можно ли технически реализовать запрос с учётом имеющихся ресурсов и ограничений. 
+
+c) Выбор языка программирования для приложения. 
+
+d) Разработка пользовательского интерфейса.
+
+31. Что является ключевым критерием при выборе технологии реализации мультимедийного приложения?
+
+a) Простота освоения инструментария.
+
+b) Соответствие задачам проекта, требованиям к производительности и особенностям целевой аудитории.
+
+c) Наличие готовых шаблонов для всех сценариев.
+
+d) Минимальное использование ресурсов (CPU, RAM).
+
+32. Какой подход наиболее эффективен для оптимизации загрузки тяжёлого видеоконтента в веб-приложение?
+
+a) Применение потоковых форматов с адаптивной скоростью передачи (например, HLS) и отложенной загрузки элементов.
+
+b) Использование максимально возможного разрешения без учёта пропускной способности сети.
+
+c) Замена видео на статичные изображения в ключевых зонах.
+
+d) Отложенная загрузка всех видео без учёта пользовательского сценария.
+
+33. Что из перечисленного НЕ является типичной задачей при проектировании мультимедийного интерфейса?
+
+a) Балансировка между интерактивностью и простотой навигации.
+
+b) Выбор между полноэкранным и компактным режимом отображения.
+
+c) Оптимизация времени загрузки при большом объёме данных.
+
+d) Разработка системы резервного копирования для всего проекта.
+
+34. Какой метод лучше всего помогает избежать «плавающей» сложности при работе с анимацией в мультимедийном приложении?
+
+a) Использование максимально детализированных анимаций для всех элементов интерфейса.
+
+b) Применение CSS-анимаций без учёта производительности.
+
+c) Использование CSS-анимаций с оптимизацией (например, по ключевым кадрам) и минимизацией побочных эффектов.
+
+d) Отказ от анимации в пользу статичных элементов.
+
+35. Что такое «золотой путь» в проектировании мультимедийных приложений?
+
+a) Использование самых последних версий фреймворков.
+
+b) Последовательное выполнение этапов: анализ требований, проектирование, разработка, тестирование, поддержка.
+
+c) Минимизация взаимодействия с пользователем.
+
+d) Применение одного универсального шаблона для всех проектов.
+
+36. Что является ключевой целью согласования задач с заказчиком на этапе проектирования мультимедийного приложения?
+
+а) Утверждение дизайна интерфейса. 
+
+b) Фиксация требований и исключение разночтений в понимании функционала. 
+
+c) Распределение задач между разработчиками. 
+
+d) Подписание договора.
+
+37. Какой из перечисленных шагов наиболее важен для успешного согласования задач с заказчиком?
+
+а) Предоставление заказчику готового прототипа приложения. 
+
+b) Детальное обсуждение и документирование требований, включая сценарии использования, функциональные и нефункциональные характеристики. 
+
+c) Передача заказчику технического задания без возможности внесения правок. 
+
+d) Назначение встречи без предварительной подготовки вопросов.
+
+38. Что из перечисленного может стать источником разногласий при согласовании задач?
+
+а) Чёткое понимание целей проекта всеми участниками. 
+
+b) Разная трактовка требований (например, «удобство» против «высокая производительность»). 
+
+c) Наличие единого документа с требованиями. 
+
+d) Использование стандартных инструментов проектирования.
+
+39. Какой метод наиболее эффективен для визуализации и согласования сложных функциональных требований к мультимедийному приложению?
+
+а) Письменное описание требований. 
+
+b) Прототипирование (mock-up, wireframes). 
+
+c) Обсуждение требований по телефону. 
+
+d) Отправка стандартных спецификаций.
+
+40. Что является признаком успешного согласования задач?
+
+а) Заказчик полностью согласен с техническими решениями разработчиков. 
+
+b) В соглашении зафиксированы все ключевые требования и ожидания обеих сторон. 
+
+c) Разработчик самостоятельно принял решение, которое устраивает заказчика. 
+
+d) Этап согласования был формальным и не повлиял на дальнейший процесс разработки.
+
+41. Какова основная цель анкетирования на этапе проектирования мультимедийных приложений?
+
+а) Разработать дизайн интерфейса.
+
+b) Протестировать готовое приложение.
+
+c) Собрать требования и предпочтения целевой аудитории.
+
+d) Написать программный код.
+
+42. Какой тип вопросов в анкете наиболее эффективен для выявления функциональных требований пользователей?
+
+а) Открытые вопросы с развёрнутым ответом.
+
+b) Вопросы с выбором нескольких вариантов из списка.
+
+c) Вопросы на ранжирование по важности.
+
+d) Закрытые вопросы с вариантами ответов.
+
+43. Что является ключевым критерием при анализе результатов анкетирования?
+
+а) Количество респондентов.
+
+b) Время, затраченное на заполнение анкеты.
+
+c) Достоверность выборки.
+
+d) Сложность вопросов.
+
+44. Какой метод анализа данных наиболее подходит для обработки ответов на вопросы о предпочтительных форматах контента (видео, аудио, текст)?
+
+а) Корреляционный анализ.
+
+b) Частотный анализ (подсчёт количества ответов для каждого варианта).
+
+c) Дисперсионный анализ.
+
+d Факторный анализ.
+
+45. Что может исказить результаты анкетирования при работе с мультимедийными приложениями?
+
+а) Чёткие и нейтральные вопросы.
+
+b) Достаточное время на заполнение.
+
+c) Анонимность респондентов.
+
+d) Наличие скрытых альтернатив в закрытых вопросах.
+
+
+
+46. Какова главная цель интервьюирования на этапе проектирования мультимедийного приложения? 
+
+a) Выявить требования и ожидания пользователей, понять их задачи и сценарии использования. 
+
+c) Проверить технические навыки команды разработки. 
+
+d) Провести стресс-тест интерфейса приложения.
+
+Почему авторское приложение на языке программирования делается дольше, чем в авторских средствах?
+
+a) требуется значительно больше времени на качественную отладку приложения
+
+b) авторские средства не требуют тестирования
+
+c) языки не поддерживают графику
+
+48. Какой тип вопросов наиболее эффективен для получения детальной информации о пользовательских сценариях в мультимедийном приложении? 
+
+а) Закрытые вопросы с выбором одного варианта. 
+
+b) Открытые вопросы, стимулирующие развёрнутые ответы. 
+
+c) Вопросы с множественным выбором. 
+
+d) Вопросы на знание терминологии.
+
+49. Что из перечисленного НЕ является рекомендуемой практикой перед началом интервью? 
+
+а) Чётко сформулировать цель и ожидаемый результат беседы. 
+
+b) Предупредить респондента об аудио- и видеофиксации (если она планируется). 
+
+c) Определить, какие именно требования к приложению нужно прояснить у респондента.
+
+d) Подготовить подробный план с последовательностью вопросов. 
+
+50. Как следует поступать, если респондент отклоняется от темы вопроса в плане интервью? 
+
+а) Вежливо остановить собеседника и вернуть к основному вопросу. 
+
+b) Выслушать и поблагодарить за дополнительные сведения. 
+
+c) Немедленно вернуть к теме, чтобы не отклоняться от плана. 
+
+d) Попросить респондента вернуться к теме после завершения всего блока вопросов.
+
+51. Что из перечисленного является этическим принципом проведения интервью с пользователями мультимедийных приложений? 
+
+а) Требовать от респондента раскрытия всех технических деталей проекта. 
+
+b) Сохранять конфиденциальность полученной информации. 
+
+c) Публично критиковать решения респондентов, если они кажутся неоптимальными.
+
+52. Что из перечисленного НЕ относится к задачам технической документации при проектировании мультимедийных приложений? 
+
+а) Описание архитектуры системы и интерфейсов. 
+
+b) Фиксация требований к форматам медиафайлов. 
+
+c) Разработка пользовательского интерфейса для конечных пользователей. 
+
+d) Составление спецификаций на компоненты приложения.
+
+53. Какой документ обычно содержит детальное описание структуры базы данных для мультимедийного приложения? 
+
+а) Техническое задание. 
+
+b) Архитектурный дизайн-документ. 
+
+c) Руководство администратора. 
+
+d) Пользовательская инструкция.
+
+54. Что из перечисленного является ключевым элементом технического задания (ТЗ) для мультимедийного проекта? 
+
+a) Детальный сценарий использования.
+
+b) Список использованных технологий. 
+
+c) Эскизы интерфейса. 
+
+d) Список участников проекта.
+
+55. Почему важно документировать форматы медиафайлов в проекте? 
+
+а) Для ускорения компиляции кода. 
+
+b) Для упрощения процесса тестирования производительности. 
+
+c) Для обеспечения совместимости между разными платформами и версиями ПО.
+
+d) Для автоматического генерирования тестов.
+
+56. Что из перечисленного НЕ является частью пользовательской документации? 
+
+а) Руководство по установке. 
+
+b) Инструкция по регистрации. 
+
+c) Техническое задание. 
+
+d) Справочное руководство по функциям приложения.
+
+57. Какой стандарт в России регламентирует оформление программной документации, включая требования к мультимедийным приложениям?
+
+а) ГОСТ Р ИСО 14915-1-2016 «Эргономика мультимедийных пользовательских интерфейсов» 
+
+b) ГОСТ 19.101-2020 «Единая система программной документации» 
+
+c) ГОСТ 7.32-2017 «Отчёт о научно-исследовательской работе 
+
+d) ГОСТ Р 21.1101-2009 «Основные требования к проектной и рабочей документации». 
+
+58. Что из перечисленного НЕ входит в состав документации согласно ГОСТ 19.101-2020?
+
+а) спецификация;
+
+b) ведомость держателей подлинников;
+
+c) пользовательское руководство;
+
+d) методика тестирования.
+
+59. Какой стандарт регулирует требования к эргономике мультимедийных пользовательских интерфейсов?
+
+а) ГОСТ Р ИСО 9241-110-2016;
+
+b) ГОСТ Р ИСО 14915-1-2016;
+
+c) ГОСТ 2.105-95;
+
+d) ГОСТ 7.32-2017.
+
+60. Что из перечисленного НЕ является задачей стандартов оформления технической документации?
+
+а) обеспечение понятности документации для всех участников проекта;
+
+b) унификация форм и содержания документов;
+
+c) регламентация использования конкретных технологий программирования;
+
+d) упрощение сопровождения и модернизации продукта.
+
+61. Какой документ в рамках ЕСПД содержит требования к содержанию, оформлению и порядку согласования технического задания?
+
+а) ГОСТ 19.201-78;
+
+b) ГОСТ 19.101-2020;
+
+c) ГОСТ Р ИСО 9241-110-2016;
+
+d) ГОСТ Р ИСО 14915-1-2016.
+
+62. Что такое типовые решения при разработке приложений?
+
+a) Уникальные алгоритмы, написанные специально для проекта.
+
+b) Готовые технические решения, которые можно повторно использовать в разных проектах.
+
+c) Инструменты для тестирования кода.
+
+d) Методы оптимизации производительности.
+
+63. В каких случаях применение типовых решений наиболее эффективно?
+
+a) При разработке стандартных, повторяющихся задач.
+
+b) Когда проект имеет уникальные, не имеющие аналогов особенности.
+
+c) Для решения абсолютно всех задач без исключения.
+
+d) Только на этапе финального тестирования.
+
+64. Что из перечисленного НЕ является преимуществом использования типовых решений?
+
+a) Сокращение времени разработки.
+
+b) Повышение надёжности кода.
+
+c) Увеличение сложности поддержки кода.
+
+d) Снижение затрат на разработку.
+
+65. Какие виды мультимедийных приложений выделяют в зависимости от способа взаимодействия с пользователем?
+
+a) Интерактивные презентации, гипертекстовые документы, игровые приложения.
+
+b) Только веб-приложения и мобильные приложения.
+
+c) Исключительно образовательные программы.
+
+d) Только развлекательные приложения.
+
+66. Что из перечисленного НЕ относится к ключевым аспектам проектирования мультимедийных приложений?
+
+a) Интеграция различных медиаформатов (текст, графика, звук, видео).
+
+b) Использование исключительно статичных изображений.
+
+c) Обеспечение удобного и логичного пользовательского интерфейса.
+
+d) Учёт особенностей восприятия разных типов контента.
+
+67. Какие инструменты или подходы часто используются при проектировании интерфейса мультимедийных приложений?
+
+a) Вайрфреймы (схемы расположения элементов интерфейса).
+
+b) Прототипирование с помощью инструментов вроде Figma или Adobe XD.
+
+c) Создание 3D-моделей.
+
+d) Только текстовое описание без визуальных материалов.
+
+68. Что такое типовые решения в контексте разработки приложений?
+
+a) Уникальные алгоритмы, написанные специально под задачу.
+
+b) Готовые компоненты, библиотеки или фреймворки, которые решают распространённые задачи.
+
+c) Методы тестирования программного обеспечения.
+
+d) Способы визуализации данных.
+
+69. Какой из перечисленных подходов НЕ относится к использованию типовых решений?
+
+a) Применение готовых UI-компонентов.
+
+b) Внедрение фреймворка (например, React или Django).
+
+c) Разработка собственного уникального модуля с нуля для каждой задачи.
+
+d) Использование открытых библиотек (open source).
+
+70. Что из перечисленного является ключевым преимуществом применения типовых решений?
+
+a) Увеличение времени разработки.
+
+b) Снижение трудоёмкости и повышение надёжности за счёт повторного использования кода.
+
+c) Ограничение возможностей кастомизации.
+
+d) Усложнение процесса отладки.
+
+71. Что является важнейшей особенностью мультимедийных технологий?
+
+a) Использование только статичной графики.
+
+b) Интерактивность — возможность пользователя влиять на контент.
+
+c) Обязательное наличие видеоконтента.
+
+d) Применение специализированного аппаратного обеспечения.
+
+ 72. Какой принцип проектирования критически важен для мультимедийного приложения с точки зрения пользовательского опыта?
+
+a) Единообразие и предсказуемость интерфейса.
+
+b) Минимизация количества элементов управления.
+
+c) Использование максимально сложных визуальных эффектов.
+
+d) Обеспечение высокой скорости загрузки даже при слабом интернете.
+
+73. Что из перечисленного НЕ является этапом проектирования мультимедийного приложения?
+
+a) Анализ требований пользователя. 
+
+b) Разработка прототипа интерфейса. 
+
+c) Написание кода для всех возможных сценариев использования. 
+
+d) Проектирование структуры данных.
+
+74. Какой принцип помогает избежать «информационного перегруза» в мультимедийном приложении?
+
+a Использование только одного типа медиа (например, только видео).
+
+b) Применение алгоритмов сжатия данных без учёта качества.
+
+c) Структурирование контента и предоставление чётких путей навигации.
+
+d) Игнорирование принципов доступности.
+
+
+
+75. Что из перечисленного относится к типовым решениям при разработке приложений? 
+
+а) Языки программирования 
+
+b) Фреймворки и библиотеки кода 
+
+c) Операционные системы 
+
+d) Текстовые редакторы  
+
+76. Какие инструменты наиболее актуальны при проектировании мультимедийных приложений? 
+
+а) Системы управления базами данных (СУБД) 
+
+b) Графические редакторы и инструменты для работы с мультимедиа (например, для монтажа видео) 
+
+c) Компиляторы и интерпретаторы
+
+d) Табличные процессоры
+
+77. Что такое фреймворк в контексте разработки приложений? 
+
+а) Набор готовых решений для типовых задач, который определяет структуру приложения 
+
+b) Программа для просмотра веб-страниц 
+
+c) Устройство для вывода изображения на экран 
+
+d) Язык программирования  
+
+78. Какой инструмент наиболее подходит для проектирования интерфейса мультимедийного приложения? 
+
+а) Система контроля версий (например, Git) 
+
+b) Инструмент для создания прототипов 
+
+c) Утилита для тестирования 
+
+d) Программа для компиляции кода
+
+79. Что из перечисленного НЕ является типовым решением при разработке веб-приложений? 
+
+а) Использование готовых шаблонов дизайна 
+
+b) Применение открытых библиотек JavaScript 
+
+c) Разработка с нуля без использования сторонних компонентов 
+
+d) Следование принципам SOLID и другим SOLID-принципам  
+
+80. Для чего в процессе разработки мультимедийного приложения особенно полезны раскадровки? 
+
+а) Для детального проектирования интерфейса 
+
+b) Для визуализации последовательности сцен и сценариев использования 
+
+c) Для тестирования функциональности 
+
+d) Для сбора первичных пожеланий пользователей
+
+81. Что из перечисленного не является методом выявления требований? 
+
+а) Мозговой штурм 
+
+b) Анализ сценариев использования (прецедентов) 
+
+c) Создание макетов интерфейса 
+
+d) Совещания с заинтересованными сторонами
+
+82. Какой инструмент помогает смоделировать взаимодействие пользователя с мультимедийным контентом и выявить неочевидные сценарии? 
+
+а) Таблица решений 
+
+b) Диаграмма потоков данных
+
+c) Прототип интерфейса 
+
+d) Матрица приоритетов
+
+83. Почему важно выявлять требования на ранних этапах разработки мультимедийного приложения? 
+
+а) Чтобы сразу определить бюджет проекта 
+
+b) Чтобы избежать ситуации, когда функционал разрастается и выходит за рамки изначальных ожиданий заказчика 
+
+c) Чтобы сократить количество участников проекта 
+
+d) Чтобы упростить процесс тестирования
+
+84. Что из перечисленного не относится к этапам тестирования мультимедийных приложений? 
+
+а) Проверка совместимости с разными браузерами и устройствами. 
+
+b) Тестирование производительности при различной нагрузке. 
+
+c) Анализ исходного кода на предмет ошибок. 
+
+d) Проверка корректности обработки мультимедийных данных (звук, видео, графика).
+
+85. Какой вид тестирования направлен на проверку работы приложения в различных конфигурациях (разные ОС, разрешения экрана, устройства)? 
+
+а) Функциональное тестирование. 
+
+b) Конфигурационное тестирование. 
+
+c) Нагрузочное тестирование. 
+
+d) Тестирование удобства использования.
+
+86. Что такое «баг репорт» в контексте тестирования мультимедийных приложений? 
+
+а) Успешно пройденный тестовый сценарий. 
+
+b) Сообщение об ошибке, фиксирующее отклонение от ожидаемого результата. 
+
+c) Запрос на добавление новой функции. 
+
+d) Отчёт о покрытии кода тестами.
+
+87. Почему тестирование мультимедийных приложений часто сложнее, чем обычных программ? 
+
+а) Из-за большого объёма данных и разнообразия форматов. 
+
+b) Из-за простоты интерфейса пользователя. 
+
+c) Из-за отсутствия необходимости учитывать совместимость. 
+
+d) Из-за использования исключительно статичного контента.
+
+88. Какой подход к тестированию предполагает анализ внутренней структуры и кода приложения? 
+
+а) Тестирование «чёрного ящика». 
+
+b) Тестирование «белого ящика». 
+
+c) Пользовательское тестирование. 
+
+d) Статическое тестирование.
+
+89. Что из перечисленного не является типичной проблемой при тестировании мультимедийных приложений? 
+
+а) Зависания и сбои при воспроизведении медиа. 
+
+b) Несовместимость форматов файлов. 
+
+c) Ошибки в алгоритмах сортировки чисел. 
+
+d) Проблемы с навигацией и интерактивностью.
+
+90. Что такое эквивалентное разбиение в тестировании? 
+
+а) Разделение данных на группы таким образом, чтобы значения в каждой группе были одинаковыми. 
+
+b) Случайный выбор тестовых сценариев. 
+
+c) Тестирование всех возможных входных данных. 
+
+d) Повторное тестирование после внесения изменений.
+
+91. Что из перечисленного не является видом тестирования производительности? 
+
+а) Стресс-тестирование. 
+
+b) Тестирование масштабируемости. 
+
+c) Тестирование удобства использования. 
+
+d) Тестирование обработки больших объёмов данных.
+
+92. Что такое «шум» в контексте тестирования мультимедийного контента? 
+
+а) Случайные, не влияющие на восприятие данные, которые необходимо отфильтровать.
+
+b) Ошибки в логике работы приложения. 
+
+c) Проблемы с производительностью. 
+
+d) Несоответствие стандартам качества.
+
+93. Что из перечисленного не является критерием качества мультимедийного приложения? 
+
+а) Надёжность. 
+
+b) Доступность для пользователей с ограниченными возможностями. 
+
+c) Сложность разработки интерфейса.
+
+d) Переносимость на разные платформы.
+
+94. К какой группе требований относится функция регистрации пользователей и оформления заказа в приложении? 
+
+a) Нефункциональные требования 
+
+b) Функциональные требования 
+
+c) Ограничения проекта 
+
+d) Контентные требования
+
+95. К какой группе требований относятся скорость отклика, безопасность данных и удобство интерфейса? 
+
+a) Функциональные требования 
+
+b) Контентные требования 
+
+c) Нефункциональные требования 
+
+d) Платформенные требования
+
+96. Какая технология позволяет обеспечить работу веб-приложения в офлайн-режиме (без доступа к интернету)? 
+
+a) PWA (Progressive Web App) и локальное кэширование 
+
+b) Увеличение битрейта видеопотока 
+
+c) Использование только векторной графики SVG 
+
+d) Экспорт отчётов в формат CSV
+
+97. Какой формат файлов используется для подключения внешних субтитров к видеороликам? 
+
+a) .xlsx 
+
+b) .srt 
+
+c) .png 
+
+d) .svg
+
+98. Какой стандарт регламентирует эргономические принципы проектирования мультимедийных пользовательских интерфейсов? 
+
+a) ГОСТ Р ИСО 14915-1 
+
+b) ГОСТ 19.201-78 
+
+c) ГОСТ 2.301-68 
+
+d) ГОСТ 7.32-2017
+
+99. Как классифицируется замечание заказчика в таблице изменений, если без его исправления невозможно пользоваться приложением? 
+
+a) Желательно 
+
+b) Незначительно 
+
+c) Критично 
+
+u) Опционально
+
+100. Какой метод позволяет разделить функции приложения на обязательные, ожидаемые и привлекательные на основе опроса пользователей? 
+
+a) Метод граничных значений 
+
+b) Модель Кано 
+
+c) Паттерн «Одиночка» 
+
+d) Метод мозгового штурма
+
+101. Сколько респондентов рекомендуется опросить на этапе пилотного тестирования анкеты, чтобы выявить непонятные формулировки? 
+
+a) 1 человека 
+
+b) 3–5 респондентов 
+
+c) Не менее 500 человек
+
+d) Пилотный опрос не проводится
+
+102. Какой стандарт используется при оформлении технического задания на создание автоматизированной системы? 
+
+a) ГОСТ 34.602-2020 
+
+b) ГОСТ 2.301-68 
+
+c) ГОСТ Р 2.104-2023 
+
+d) ГОСТ 19.505-79
+
+103. Какой принцип разработки мультимедийных приложений означает разбиение сложной системы на независимые компоненты, которые можно разрабатывать и тестировать отдельно? 
+
+a) Синхронизация медиа 
+
+b) Модульность 
+
+c) Итеративность 
+
+d) Контрастность
+
+104. Какая диаграмма визуализирует функции системы и взаимодействие с ними различных ролей пользователей (акторов)? 
+
+a) Диаграмма вариантов использования (Use Case) 
+
+b) Круговая диаграмма расходов 
+
+c) Диаграмма Ганта 
+
+d) Схема электропитания
+
+Какой метод позволяет увидеть реальное поведение пользователей с медиаэлементами и зафиксировать когнитивные перегрузки, в том числе с использованием eye-tracking?
+
+a) Анкетирование и массовые опросы, поскольку они дают количественные оценки предпочтений аудитории по форматам контента и уровню интерактивности.
+
+b) Наблюдение и юзабилити-тесты, включая eye-tracking, так как они показывают фактическое взаимодействие с медиаэлементами и места потери ориентации.
+
+c) Анализ логов и телеметрии, потому что он полностью заменяет наблюдение и фиксирует только итоговые показатели просмотра без поведенческих деталей.
+
+d) Конкурентный анализ и бенчмаркинг, так как они позволяют напрямую наблюдать за пользователями собственного приложения в реальных условиях.
+
+Что из перечисленного относится к специфическим аспектам требований именно для мультимедийных приложений?
+
+a) Только выбор языка программирования и схемы базы данных, поскольку медиаформаты и управление воспроизведением не влияют на требования.
+
+b) Исключительно структура отчётов по НИОКР и правила оформления организационно-распорядительных документов.
+
+c) Только перечень ролей пользователей и матрица разграничения прав доступа без описания медиаконтента и условий его потребления.
+
+d) Медиаформаты и их параметры, механизмы управления медиа, навигация по контенту, эргономика восприятия и технические ограничения среды.
+
+Зачем для мультимедийного приложения используют WCAG?
+
+a) Чтобы задать правила оформления основной надписи и штампов в конструкторской документации по ЕСКД.
+
+b) Чтобы регламентировать состав технологических карт и форм производственной документации по ЕСТД.
+
+c) Чтобы обеспечить доступность веб-контента: субтитры, транскрипты, управление воспроизведением и альтернативные описания.
+
+d) Чтобы определить форматы листов А4 и А3 и правила выполнения чертёжных шрифтов в графических документах.
+
+Что визуализируют карты пользовательских путей (user journey maps)?
+
+a) Опыт пользователя на протяжении всего взаимодействия с приложением, включая эмоциональные пики и провалы.
+
+b) Только последовательность вызовов API и схему развёртывания микросервисов без эмоционального опыта пользователя.
+
+c) Только матрицу ролей и типов медиа без временной последовательности и контекста использования.
+
+d) Исключительно структуру базы данных и связи между таблицами для хранения медиафайлов.
+
+Какой пример соответствует формату job story/user story для мультимедийного приложения?
+
+a) «Видео должно храниться в формате MP4 с битрейтом не выше заданного значения и субтитрами в отдельном файле».
+
+b) «Как учащийся, я хочу замедлять воспроизведение видео до 0,75x, чтобы лучше понимать объяснение».
+
+c) «Таблица трассировки должна связывать требование с источником, приоритетом, тестом и артефактом дизайна».
+
+d) «Основная надпись должна соответствовать ГОСТ Р 2.104 и располагаться в правом нижнем углу листа».
+
+Какие инструменты чаще применяют для создания интерактивных прототипов с имитацией медиавзаимодействий?
+
+a) Jira, YouTrack и Trello, поскольку они предназначены для хранения требований и отслеживания задач.
+
+b) Google Forms и Typeform, так как они позволяют собирать ответы респондентов и строить опросы.
+
+c) Figma, Adobe XD и Axure, потому что они дают возможность собирать интерактивные макеты и проверять навигацию.
+
+d) ГОСТ 19.201-78 и ГОСТ 34.602, так как они задают структуру технического задания на программное обеспечение.
+
+Что важно отдельно прояснять на интервью при выявлении требований к мультимедийному продукту?
+
+a) Только сроки сдачи проекта и размер бюджета, поскольку содержание и взаимодействие уточняются на этапе разработки.
+
+b) Только перечень ГОСТов по оформлению документации, так как они заменяют интервью с заказчиком и пользователями.
+
+c) Только архитектурный стиль будущего приложения, поскольку контент и навигация не относятся к требованиям.
+
+d) Ожидания по контенту (видео, аудио, анимация) и по взаимодействию (навигация, управление воспроизведением).
+
+Для чего применяют матрицы медиа и ролей?
+
+a) Чтобы сопоставить роли пользователей и типы медиа и указать, какие форматы нужны каждой роли и в каком контексте.
+
+b) Чтобы заменить диаграммы состояний и описать только бизнес-процессы, не связанные с медиапотреблением.
+
+c) Чтобы зафиксировать только шрифты и интервалы в текстовом документе по ГОСТ Р 2.105-2019.
+
+d) Чтобы определить только схему CI/CD и порядок контейнеризации сервисов без учёта пользовательских ролей.
+
+Что позволяют сделать карты навигации и медиапотоков?
+
+a) Автоматически сгенерировать код интерфейса и настроить базу данных без участия проектировщика.
+
+b) Заменить оценку перцептивной нагрузки и гарантировать отсутствие когнитивных перегрузок у пользователя.
+
+c) Визуализировать перемещение пользователя между разными типами контента и проверить логическую последовательность и возврат к нужному фрагменту.
+
+d) Оформить титульный лист, содержание и лист регистрации изменений в соответствии с ЕСКД.
+
+Для чего нужны таблицы трассировки требований?
+
+a) Чтобы заменить прототипирование и сразу перейти к промышленной эксплуатации без проверки навигации.
+
+b) Чтобы связать каждое требование с источником, приоритетом, тестами и артефактами дизайна и контролировать полноту.
+
+c) Чтобы описать только эмоциональный отклик фокус-группы без связи с функциями и проверками.
+
+d) Чтобы установить единицы величин по ГОСТ 8.417 и правила оформления основной надписи.
+
+Какую роль играет ISO 14915 при формулировании требований?
+
+a) Задаёт эргономические принципы для мультимедийных пользовательских интерфейсов, включая навигацию и согласованность представления информации.
+
+b) Регламентирует только оформление технологических карт и форм производственной документации.
+
+c) Определяет структуру отчёта о НИОКР и правила оформления списка источников.
+
+d) Устанавливает правила выполнения чертёжных шрифтов и форматов листов в конструкторской документации.
+
+Что помогает сбалансировать подачу информации при оценке перцептивной нагрузки?
+
+a) Увеличение количества текста, видео и всплывающих подсказок на одном экране для полноты информирования.
+
+b) Отказ от субтитров и транскриптов, поскольку они всегда создают избыточную когнитивную нагрузку.
+
+c) Замена навигации линейным просмотром без возможности вернуться к нужному фрагменту.
+
+d) Методы когнитивной эргономики: контроль контраста, читаемости и различимости элементов при одновременном предъявлении стимулов.
+
+Для чего подходят Bubble и Adalo?
+
+a) Только для оформления строительной проектной документации и основных надписей по СПДС.
+
+b) Исключительно для обработки видео и аудио на уровне FFmpeg и GStreamer без интерфейса.
+
+c) Для веб- и мобильных приложений с логикой и базами данных, где можно собирать экраны, настраивать сценарии и подключать API.
+
+d) Только для написания чертёжных шрифтов и выполнения графических документов по ЕСКД.
+
+118. Что из перечисленного НЕ относится к средствам мультимедиа? 
+
+а) анимация, тест, видео, мультимедийные программы 
+
+b) видео, анимация, текст, звук, графика 
+
+c) звук, текст, графика, изображения
+
+119. Какой этап проектирования мультимедийного приложения включает определение структуры проекта и навигационных схем? 
+
+а) выявление функциональных требований 
+
+b) разработка концепции проекта 
+
+c) разработка структуры мультимедиа проекта
+
+120. Что является ключевым результатом концептуального проектирования графического интерфейса и мультимедиакомпонентов? 
+
+а) пользовательская документация 
+
+b) замечания пользователей по доработке системы 
+
+c) общие проектные эргономические спецификации и стандарты
+
+121. Какой принцип проектирования интерфейса подразумевает, что пользователь должен чётко понимать, где он находится в данный момент и как вернуться к предыдущему экрану? 
+
+а) принцип обратной связи 
+
+b) принцип простоты
+
+c) принцип consistency (согласованности)
+
+122. Метод, при котором группа пользователей обсуждает приложение под руководством модератора:
+
+A) Интервью
+
+B) Фокус-группа
+
+C) Анкетирование
+
+D) Анализ документов
+
+123. Какой метод позволяет выявить требования через изучение существующих аналогов?
+
+A) Бенчмаркинг
+
+B) Компиляция
+
+C) Отладка
+
+D) Рефакторинг
+
+124. Что характерно для метода «мозговой штурм»?
+
+A) Строгая последовательность вопросов
+
+B) Генерация идей без критики на первом этапе
+
+C) Индивидуальная работа без обсуждения
+
+D) Только письменные ответы
+
+125. Какой метод предполагает анализ бизнес-процессов заказчика?
+
+A) Наблюдение
+
+B) Анкетирование
+
+C) Анализ документов и процессов
+
+D) Прототипирование
+
+126. Кто обычно формулирует первоначальные требования?
+
+A) Тестировщик
+
+B) Заказчик
+
+C) Дизайнер
+
+D) Системный администратор
+
+127. Первоначальные требования могут быть:
+
+A) Неполными и уточняться в процессе
+
+B) Всегда окончательными
+
+C) Только письменными
+
+D) Только устными
+
+128. Что делать, если требования заказчика противоречивы?
+
+A)  Игнорировать
+
+B) Уточнить и согласовать с заказчиком
+
+C) Выбрать случайное
+
+D) Отказаться от проекта
+
+
+
+
+
+
+
+Ключ
+
+№
+
+ответ
+
+№
+
+ответ
+
+№
+
+ответ
+
+
+
+c
+
+
+
+b
+
+
+
+b
+
+
+
+b
+
+
+
+c
+
+
+
+a
+
+
+
+b
+
+
+
+b
+
+
+
+a
+
+
+
+b
+
+
+
+a
+
+
+
+b
+
+
+
+b
+
+
+
+c
+
+
+
+b
+
+
+
+b
+
+
+
+c
+
+
+
+d
+
+
+
+b
+
+
+
+b
+
+
+
+c
+
+
+
+b
+
+
+
+c
+
+
+
+a
+
+
+
+b
+
+
+
+b
+
+
+
+b
+
+
+
+b
+
+
+
+c
+
+
+
+c
+
+
+
+b
+
+
+
+a
+
+
+
+d
+
+
+
+c
+
+
+
+b
+
+
+
+a
+
+
+
+b
+
+
+
+a
+
+
+
+c
+
+
+
+c
+
+
+
+c
+
+
+
+b
+
+
+
+b
+
+
+
+a
+
+
+
+a
+
+
+
+b
+
+
+
+b
+
+
+
+d
+
+
+
+c
+
+
+
+a
+
+
+
+c
+
+
+
+c
+
+
+
+b
+
+
+
+a
+
+
+
+b
+
+
+
+c
+
+
+
+c
+
+
+
+c
+
+
+
+b
+
+
+
+c
+
+
+
+c
+
+
+
+b
+
+
+
+c
+
+
+
+c
+
+
+
+a
+
+
+
+b
+
+
+
+c
+
+
+
+c
+
+
+
+a
+
+
+
+b
+
+
+
+c
+
+
+
+b
+
+
+
+d
+
+
+
+b
+
+
+
+c
+
+
+
+a
+
+
+
+b
+
+
+
+b
+
+
+
+b
+
+
+
+a
+
+
+
+a
+
+
+
+a
+
+
+
+b
+
+
+
+b
+
+
+
+b
+
+
+
+c
+
+
+
+
+
+
+
+b
+
+
+
+b
+
+
+
+
+
+
+
+b
+
+
+
+c
+
+
+
+
+
+
+
+a
+
+
+
+c
+
+
+
+
+
+
+
+d
+
+
+
+b
+
+
+
+
+
+
+
+c
+
+
+
+c
+
+
+
+
+
+
+
+c
+
+
+
+b
+
+
+
+
+
+
+
+b
+
+
+
+b
+
+
+
+
+
+
+
+b
+
+
+
+a
+
+
+
+
+
+
+
+b
+
+
+
+b
+
+
+
+
+
+
+
+b
+
+
+
+c
+
+
+
+
+
+
+
+b
+
+
+
+a
+
+
+
+
+
+
+
+c
+
+
+
+c
+
+
+
+
+
+
+
+d
+
+
+
+a
+
+
+
+
+
+
+
+c
+
+
+
+c
+
+
+
+
+
+
+
+b
+
+
+
+b
+
+
+
+
+
+
+
+d
+
+
+
+c
+
+
+
+
+
+
+
+a
+
+
+
+a
+
+
+
+
+
+
+
+a
+
+
+
+b
+
+
+
+
+
+
+
+b
+
+
+
+a
+
+
+
+
+
+
+
+d
+
+
+
+c
+
+
+
+
+
+
+
+b
+
+
+
+b
+
+
+
+
+
+
+
+Преподаватель: ________________ Л.А. Пятовская
+

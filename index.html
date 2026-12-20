@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark" data-accent="violet">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ответы на зачеты — подготовка к экзаменам</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Снег на фоне -->
+    <canvas id="snow" aria-hidden="true"></canvas>
+
+    <!-- Декоративные плавающие эмодзи -->
+    <div id="floatLayer" aria-hidden="true"></div>
+
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <div class="header-titles">
+                    <div class="title-row">
+                        <span data-emoji="trophy" data-emoji-size="40"></span>
+                        <h1>Ответы на зачеты</h1>
+                    </div>
+                    <p class="subtitle">Подготовка к экзаменам · by verllasen</p>
+                </div>
+                <div class="header-actions">
+                    <button class="icon-btn" id="accent-btn" title="Акцентный цвет">
+                        <i class="ri-palette-line"></i>
+                    </button>
+                    <button class="icon-btn" id="theme-toggle" title="Сменить тему">
+                        <i class="ri-moon-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div class="hero-badge">
+                <span data-emoji="rocket" data-emoji-size="22"></span>
+                <span id="hero-count">7 предметов · более 1300 вопросов</span>
+            </div>
+            <h1>Готовься к экзаменам <span class="grad-text">играя</span></h1>
+            <p>Шпаргалка, тест-кабинет, большой тест, флеш-карточки и статистика — всё, чтобы сдать с первого раза.</p>
+        </section>
+
+        <section class="home-stats" id="home-stats">
+            <div class="stat-card">
+                <div class="stat-value" id="hs-subjects">7</div>
+                <div class="stat-label">Предметов</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="hs-questions">—</div>
+                <div class="stat-label">Вопросов</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="hs-progress">0%</div>
+                <div class="stat-label">Освоено</div>
+            </div>
+        </section>
+
+        <section class="subjects-grid" id="subjects-grid"></section>
+    </main>
+
+    <footer class="footer">
+        <p>Сделано с <span data-emoji="love" data-emoji-size="18"></span> для подготовки к экзаменам</p>
+        <p class="mt-2"><span data-emoji="star" data-emoji-size="16"></span> created by verllasen</p>
+    </footer>
+
+    <!-- Модалка выбора акцента -->
+    <div class="sheet-back hidden" id="accent-sheet">
+        <div class="sheet">
+            <h3>Акцентный цвет</h3>
+            <div class="swatches" id="swatches"></div>
+            <div class="opt-row mt-6" style="border-top:1px solid var(--border-color)">
+                <span class="lbl">Тема оформления</span>
+                <div class="seg" id="seg-theme">
+                    <button data-v="light">Светлая</button>
+                    <button data-v="dark">Тёмная</button>
+                </div>
+            </div>
+            <button class="btn btn-primary w-full mt-6" id="close-accent">
+                <i class="ri-check-line"></i> Готово
+            </button>
+        </div>
+    </div>
+
+    <div class="toast-wrap" id="toasts"></div>
+
+    <script src="emoji.js"></script>
+    <script src="snow.js"></script>
+    <script>
+        /* ============ Реестр предметов ============ */
+        const SUBJECTS = [
+            { key: 'math',    file: 'теория-вероятностей.json', title: 'Теория вероятности',            emoji: 'chance',  accent: 'violet', desc: 'Случайные события, вероятность, комбинаторика' },
+            { key: 'english', file: 'английский.json',          title: 'Зачёт по английскому',          emoji: 'uk',      accent: 'blue',   desc: 'Лексика, грамматика и деловой английский' },
+            { key: 'mdk0601', file: 'МДК 06.01.json',           title: 'Экзамен 06.01 (4 курс)',        emoji: 'media',   accent: 'violet', desc: 'Проектирование мультимедийных приложений' },
+            { key: 'mdk0103', file: '0103МДК.json',             title: '01.03 МДК',                     emoji: 'phone',   accent: 'cyan',   desc: 'Разработка мобильных приложений' },
+            { key: 'mdk0502', file: 'МДК_0502.json',            title: '05.02 МДК',                     emoji: 'palette', accent: 'pink',   desc: 'Компьютерная графика и мультимедиа' },
+            { key: 'mdk0301', file: '03.01МДК.json',            title: '03.01 МДК',                     emoji: 'book',    accent: 'amber',  desc: 'Экзаменационные тестовые задания' },
+            { key: 'mdk0501', file: '05.01МДК.json',            title: '05.01 МДК',                     emoji: 'scroll',  accent: 'green',  desc: 'Экзаменационные тестовые задания' }
+        ];
+
+        const ACCENTS = ['violet', 'cyan', 'pink', 'amber', 'green', 'blue'];
+        const ACCENT_HEX = { violet: '#7c3aed', cyan: '#0891b2', pink: '#db2777', amber: '#d97706', green: '#059669', blue: '#2563eb' };
+
+        const Store = {
+            get(k, d) { try { const v = JSON.parse(localStorage.getItem('sa.' + k)); return v === null ? d : v; } catch (e) { return d; } },
+            set(k, v) { localStorage.setItem('sa.' + k, JSON.stringify(v)); }
+        };
+
+        /* ============ Тема и акцент ============ */
+        function applyTheme(mode, toastMsg) {
+            document.documentElement.setAttribute('data-theme', mode);
+            Store.set('theme', mode);
+            const icon = document.querySelector('#theme-toggle i');
+            if (icon) icon.className = mode === 'dark' ? 'ri-sun-line' : 'ri-moon-line';
+            document.querySelectorAll('#seg-theme button').forEach(b => b.classList.toggle('on', b.dataset.v === mode));
+            if (toastMsg) toast(toastMsg);
+        }
+
+        function applyAccent(name, toastMsg) {
+            document.documentElement.setAttribute('data-accent', name);
+            Store.set('accent', name);
+            document.querySelectorAll('.swatch').forEach(s => s.classList.toggle('on', s.dataset.a === name));
+            if (toastMsg) toast(toastMsg);
+        }
+
+        window.toggleTheme = function () {
+            const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+            applyTheme(next, next === 'dark' ? 'Тёмная тема' : 'Светлая тема');
+        };
+
+        function toast(msg) {
+            const wrap = document.getElementById('toasts');
+            const el = document.createElement('div');
+            el.className = 'toast';
+            el.innerHTML = '<span data-emoji="happy" data-emoji-size="20"></span><span>' + msg + '</span>';
+            wrap.appendChild(el);
+            window.Emoji.hydrate(el);
+            setTimeout(() => { el.style.opacity = '0'; el.style.transition = 'opacity .3s'; }, 1700);
+            setTimeout(() => el.remove(), 2100);
+        }
+
+        /* ============ Рендер карточек предметов ============ */
+        function renderSubjects(counts) {
+            const grid = document.getElementById('subjects-grid');
+            grid.innerHTML = SUBJECTS.map(s => {
+                const p = Store.get('subjects.' + s.key, null) || {};
+                const learned = (p.learned || []).length;
+                const total = counts[s.key] || 0;
+                const pct = total ? Math.round((learned / total) * 100) : 0;
+                const best = p.best || 0;
+                const attempts = p.attempts || 0;
+                return `
+                <a href="app.html?subject=${s.key}" class="subject-card">
+                    <div class="subject-top">
+                        <span class="subject-emoji" data-emoji="${s.emoji}" data-emoji-size="54"></span>
+                        <span class="chip">${total ? total + ' вопросов' : '…'}</span>
+                    </div>
+                    <h2>${s.title}</h2>
+                    <p class="subject-meta">${s.desc}</p>
+                    <div class="subject-progress">
+                        <div class="flex-between row">
+                            <span class="muted tiny">Изучено ${pct}%</span>
+                            <span class="tiny">${best ? '<i class="ri-trophy-line"></i> Лучший ' + best + '%' : (attempts ? attempts + ' попыток' : 'не начато')}</span>
+                        </div>
+                        <div class="bar"><i style="width:${pct}%"></i></div>
+                    </div>
+                    <div class="subject-cta">
+                        <span>Начать подготовку</span>
+                        <i class="ri-arrow-right-line"></i>
+                    </div>
+                </a>`;
+            }).join('');
+            window.Emoji.hydrate(grid);
+        }
+
+        function updateHomeStats(counts) {
+            const total = Object.values(counts).reduce((a, b) => a + b, 0);
+            let learnedSum = 0, learnedTotal = 0;
+            SUBJECTS.forEach(s => {
+                const p = Store.get('subjects.' + s.key, null) || {};
+                learnedSum += (p.learned || []).length;
+                learnedTotal += (counts[s.key] || 0);
+            });
+            document.getElementById('hs-subjects').textContent = SUBJECTS.length;
+            document.getElementById('hs-questions').textContent = total || '—';
+            document.getElementById('hs-progress').textContent = (learnedTotal ? Math.round((learnedSum / learnedTotal) * 100) : 0) + '%';
+            if (total) document.getElementById('hero-count').textContent = SUBJECTS.length + ' предметов · ' + total + ' вопросов';
+        }
+
+        /* ============ Плавающие эмодзи ============ */
+        function spawnFloatEmoji() {
+            const layer = document.getElementById('floatLayer');
+            if (!Store.get('anim', true)) return;
+            const set = ['brain', 'star', 'rocket', 'fire', 'love', 'ghost', 'trophy', 'cool'];
+            for (let i = 0; i < 9; i++) {
+                const el = document.createElement('div');
+                el.className = 'float-emoji';
+                el.style.left = Math.random() * 96 + 'vw';
+                el.style.top = Math.random() * 88 + 'vh';
+                el.style.animationDelay = (-Math.random() * 20) + 's';
+                el.innerHTML = window.Emoji.svg(set[i % set.length], 34 + Math.round(Math.random() * 34));
+                layer.appendChild(el);
+            }
+        }
+
+        /* ============ Настройки акцента ============ */
+        function buildSwatches() {
+            const box = document.getElementById('swatches');
+            box.innerHTML = ACCENTS.map(a =>
+                `<button class="swatch" data-a="${a}" style="background:${ACCENT_HEX[a]}" title="${a}" onclick="applyAccent('${a}', 'Акцент: ${a}')"></button>`
+            ).join('');
+        }
+
+        /* ============ Инициализация ============ */
+        async function loadCounts() {
+            const counts = {};
+            await Promise.all(SUBJECTS.map(async s => {
+                try {
+                    const r = await fetch(s.file);
+                    const d = await r.json();
+                    counts[s.key] = Array.isArray(d) ? d.length : 0;
+                } catch (e) { counts[s.key] = 0; }
+            }));
+            return counts;
+        }
+
+        document.addEventListener('DOMContentLoaded', async () => {
+            // тема
+            applyTheme(Store.get('theme', 'dark'));
+            applyAccent(Store.get('accent', 'violet'));
+            buildSwatches();
+            spawnFloatEmoji();
+
+            document.getElementById('theme-toggle').addEventListener('click', window.toggleTheme);
+            document.getElementById('accent-btn').addEventListener('click', () => {
+                document.getElementById('accent-sheet').classList.remove('hidden');
+            });
+            document.getElementById('close-accent').addEventListener('click', () => {
+                document.getElementById('accent-sheet').classList.add('hidden');
+            });
+            document.getElementById('accent-sheet').addEventListener('click', e => {
+                if (e.target.id === 'accent-sheet') e.target.classList.add('hidden');
+            });
+            document.querySelectorAll('#seg-theme button').forEach(b => {
+                b.addEventListener('click', () => applyTheme(b.dataset.v, b.dataset.v === 'dark' ? 'Тёмная тема' : 'Светлая тема'));
+            });
+
+            window.Emoji.hydrate(document);
+            renderSubjects({});
+            const counts = await loadCounts();
+            renderSubjects(counts);
+            updateHomeStats(counts);
+        });
+    </script>
+</body>
+</html>
