@@ -346,6 +346,21 @@ input:focus, select:focus { border-color: var(--accent); box-shadow: 0 0 0 4px v
 .float-emoji { position: fixed; z-index: -1; opacity: .10; animation: floaty 20s ease-in-out infinite; pointer-events: none; }
 [data-theme="dark"] .float-emoji { opacity: .14; }
 
+/* ---------- парящая надпись на фоне ---------- */
+#bgTextLayer { position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
+.bg-text {
+  position: absolute;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  pointer-events: none;
+  user-select: none;
+  color: rgba(20, 18, 43, 0.055);
+  animation: floaty 32s ease-in-out infinite;
+  will-change: transform;
+}
+[data-theme="dark"] .bg-text { color: rgba(255, 255, 255, 0.07); }
+
 /* ---------- home ---------- */
 .hero { text-align: center; padding: 34px 0 8px; }
 .hero h1 { font-size: 34px; font-weight: 900; letter-spacing: -0.03em; margin-bottom: 10px; }
