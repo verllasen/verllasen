@@ -31,7 +31,7 @@
       '<div class="cookie-txt">' +
         '<i class="ri-cookie-line" style="font-size:24px;color:var(--accent)"></i>' +
         '<p>Мы используем cookie, чтобы понимать, кто заходит на сайт ' +
-        '(дата, устройство, IP). <b>Нажмите «Ок»</b>, чтобы продолжить.</p>' +
+        ' <b>Нажмите «Ок»</b>, чтобы продолжить.</p>' +
       '</div>' +
       '<div class="cookie-actions">' +
         '<button class="btn btn-primary" type="button"><i class="ri-check-line"></i> Ок</button>' +
