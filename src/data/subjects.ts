@@ -26,6 +26,14 @@ export const SUBJECTS: SubjectDef[] = [
     desc: 'Проектирование мультимедийных приложений'
   },
   {
+    key: 'mdk0602',
+    file: 'data/mdk-0602.json',
+    title: 'МДК 06.02',
+    emoji: 'lock',
+    accent: 'slate',
+    desc: 'Мультимедийные приложения: оптимизация и безопасность'
+  },
+  {
     key: 'mdk0103',
     file: 'data/mdk-0103.json',
     title: '01.03 МДК',

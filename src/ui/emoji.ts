@@ -36,7 +36,8 @@ const MAP: Record<string, string> = {
   book: '1f4da',
   scroll: '270f',
   uk: '1f5e3',
-  media: '1f3ac'
+  media: '1f3ac',
+  lock: '1f512'
 };
 
 let animationEnabled = true;
