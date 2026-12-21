@@ -121,7 +121,7 @@ body {
 .header-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 14px; flex-wrap: wrap; }
 .header-titles { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
 .title-row { display: flex; align-items: center; gap: 12px; }
-.title-row .emoji { flex-shrink: 0; }
+.title-row .neoji, .title-row [data-emoji] { flex-shrink: 0; }
 h1 { font-size: 20px; font-weight: 800; letter-spacing: -0.02em; }
 @media (min-width: 640px) { h1 { font-size: 25px; } }
 .subtitle { color: var(--text-muted); font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
@@ -346,21 +346,6 @@ input:focus, select:focus { border-color: var(--accent); box-shadow: 0 0 0 4px v
 .float-emoji { position: fixed; z-index: -1; opacity: .10; animation: floaty 20s ease-in-out infinite; pointer-events: none; }
 [data-theme="dark"] .float-emoji { opacity: .14; }
 
-/* ---------- парящая надпись на фоне ---------- */
-#bgTextLayer { position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
-.bg-text {
-  position: absolute;
-  font-weight: 900;
-  letter-spacing: -0.02em;
-  white-space: nowrap;
-  pointer-events: none;
-  user-select: none;
-  color: rgba(20, 18, 43, 0.055);
-  animation: floaty 32s ease-in-out infinite;
-  will-change: transform;
-}
-[data-theme="dark"] .bg-text { color: rgba(255, 255, 255, 0.07); }
-
 /* ---------- home ---------- */
 .hero { text-align: center; padding: 34px 0 8px; }
 .hero h1 { font-size: 34px; font-weight: 900; letter-spacing: -0.03em; margin-bottom: 10px; }
@@ -442,9 +427,16 @@ kbd { background: var(--bg-main); border: 1px solid var(--border-color); border-
 .muted.tiny { color: var(--text-muted); }
 a.icon-btn { text-decoration: none; }
 
-/* ============ эмодзи-держатели ============ */
+/* ============ эмодзи-держатели (анимированные Noto) ============ */
 [data-emoji] { display: inline-flex; align-items: center; justify-content: center; line-height: 0; }
-.emoji { display: block; }
+.neoji {
+  position: relative; display: inline-flex; align-items: center; justify-content: center;
+  line-height: 0; vertical-align: middle; flex-shrink: 0;
+}
+.neoji > img { width: 100%; height: 100%; display: block; object-fit: contain; }
+.neoji-media { position: absolute; inset: 0; }
+.neoji-media svg { width: 100% !important; height: 100% !important; display: block; }
+.neoji.neoji-play > img { visibility: hidden; }
 .result-emoji { display: flex; justify-content: center; }
 
 /* ============ карточка: шапка + инструменты ============ */
@@ -488,4 +480,28 @@ a.icon-btn { text-decoration: none; }
   .header-actions { width: 100%; justify-content: flex-end; }
   .filter-row .pill { margin-left: 0; }
   .flash-controls .btn { flex: 1 1 42%; }
+}
+
+/* ============ cookie-баннер ============ */
+.cookie-bar {
+  position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%) translateY(140%);
+  width: calc(100% - 32px); max-width: 620px; z-index: 9000;
+  display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+  padding: 16px 18px; border-radius: 18px;
+  background: var(--bg-card); border: 1px solid var(--border-color);
+  backdrop-filter: blur(var(--blur)); -webkit-backdrop-filter: blur(var(--blur));
+  box-shadow: var(--shadow-md);
+  opacity: 0; transition: transform .5s cubic-bezier(.22,.9,.3,1), opacity .4s;
+}
+.cookie-bar.on { transform: translateX(-50%) translateY(0); opacity: 1; }
+.cookie-bar .cookie-txt { display: flex; align-items: center; gap: 12px; flex: 1 1 320px; min-width: 0; }
+.cookie-bar .cookie-txt p { font-size: 13.5px; line-height: 1.5; color: var(--text-muted); }
+.cookie-bar .cookie-txt b { color: var(--text-main); font-weight: 700; }
+.cookie-bar .cookie-actions { display: flex; gap: 10px; margin-left: auto; }
+.cookie-bar .btn { white-space: nowrap; }
+.cookie-bar .cookie-close { background: none; border: 0; color: var(--text-muted); cursor: pointer; font-size: 18px; line-height: 1; padding: 4px; }
+.cookie-bar .cookie-close:hover { color: var(--text-main); }
+@media (max-width: 560px) {
+  .cookie-bar .cookie-actions { width: 100%; margin-left: 0; }
+  .cookie-bar .cookie-actions .btn { flex: 1; }
 }

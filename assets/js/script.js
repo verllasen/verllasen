@@ -4,13 +4,13 @@
 
 /* ---------- Реестр предметов ---------- */
 const SUBJECTS = {
-    math:    { file: 'теория-вероятностей.json', title: 'Теория вероятности',            emoji: 'chance',  accent: 'violet', desc: 'Случайные события и вероятность' },
-    english: { file: 'английский.json',          title: 'Зачёт по английскому',          emoji: 'uk',      accent: 'blue',   desc: 'Лексика и грамматика' },
-    mdk0601: { file: 'МДК 06.01.json',           title: 'Экзамен 06.01 (4 курс)',        emoji: 'media',   accent: 'violet', desc: 'Проектирование мультимедийных приложений' },
-    mdk0103: { file: '0103МДК.json',             title: '01.03 МДК',                     emoji: 'phone',   accent: 'cyan',   desc: 'Разработка мобильных приложений' },
-    mdk0502: { file: 'МДК_0502.json',            title: '05.02 МДК',                     emoji: 'palette', accent: 'pink',   desc: 'Компьютерная графика и мультимедиа' },
-    mdk0301: { file: '03.01МДК.json',            title: '03.01 МДК',                     emoji: 'book',    accent: 'amber',  desc: 'Экзаменационные тестовые задания' },
-    mdk0501: { file: '05.01МДК.json',            title: '05.01 МДК',                     emoji: 'scroll',  accent: 'green',  desc: 'Экзаменационные тестовые задания' }
+    math:    { file: 'data/теория-вероятностей.json', title: 'Теория вероятности',            emoji: 'chance',  accent: 'violet', desc: 'Случайные события и вероятность' },
+    english: { file: 'data/английский.json',          title: 'Зачёт по английскому',          emoji: 'uk',      accent: 'blue',   desc: 'Лексика и грамматика' },
+    mdk0601: { file: 'data/МДК 06.01.json',           title: 'Экзамен 06.01 (4 курс)',        emoji: 'media',   accent: 'violet', desc: 'Проектирование мультимедийных приложений' },
+    mdk0103: { file: 'data/0103МДК.json',             title: '01.03 МДК',                     emoji: 'phone',   accent: 'cyan',   desc: 'Разработка мобильных приложений' },
+    mdk0502: { file: 'data/МДК_0502.json',            title: '05.02 МДК',                     emoji: 'palette', accent: 'pink',   desc: 'Компьютерная графика и мультимедиа' },
+    mdk0301: { file: 'data/03.01МДК.json',            title: '03.01 МДК',                     emoji: 'book',    accent: 'amber',  desc: 'Экзаменационные тестовые задания' },
+    mdk0501: { file: 'data/05.01МДК.json',            title: '05.01 МДК',                     emoji: 'scroll',  accent: 'green',  desc: 'Экзаменационные тестовые задания' }
 };
 
 const ACCENTS = ['violet', 'cyan', 'pink', 'amber', 'green', 'blue'];

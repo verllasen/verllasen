@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow">
     <title>Панель — Ответы на зачеты</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets/css/style.css">
     <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -114,10 +114,10 @@
                 <div class="tbl-wrap">
                     <table class="vt">
                         <thead>
-                            <tr><th>Посетитель</th><th>Устройство</th><th>Страница</th><th>Откуда пришёл</th><th>Последний вход</th><th>Визитов</th></tr>
+                            <tr><th>Посетитель</th><th>IP-адрес</th><th>Устройство</th><th>Страница</th><th>Откуда пришёл</th><th>Последний вход</th><th>Визитов</th></tr>
                         </thead>
                         <tbody id="visitorsBody">
-                            <tr><td colspan="6" class="empty">Загрузка…</td></tr>
+                            <tr><td colspan="7" class="empty">Загрузка…</td></tr>
                         </tbody>
                     </table>
                 </div>
@@ -128,10 +128,10 @@
                 <div class="tbl-wrap">
                     <table class="vt">
                         <thead>
-                            <tr><th>Когда</th><th>Посетитель</th><th>Страница</th><th>Устройство</th><th>Язык / пояс</th></tr>
+                            <tr><th>Когда</th><th>Посетитель</th><th>IP-адрес</th><th>Страница</th><th>Устройство</th><th>Язык / пояс</th></tr>
                         </thead>
                         <tbody id="recentBody">
-                            <tr><td colspan="5" class="empty">Загрузка…</td></tr>
+                            <tr><td colspan="6" class="empty">Загрузка…</td></tr>
                         </tbody>
                     </table>
                 </div>
@@ -147,7 +147,7 @@
 
     <div class="toast-wrap" id="toasts"></div>
 
-    <script src="snow.js"></script>
+    <script src="assets/js/snow.js"></script>
     <script>
     /* ============================================================
        Панель владельца — вход и просмотр посетителей
@@ -240,8 +240,8 @@
 
         /* ---------- Загрузка данных ---------- */
         function load() {
-            $('visitorsBody').innerHTML = '<tr><td colspan="6" class="empty">Загрузка…</td></tr>';
-            $('recentBody').innerHTML   = '<tr><td colspan="5" class="empty">Загрузка…</td></tr>';
+            $('visitorsBody').innerHTML = '<tr><td colspan="7" class="empty">Загрузка…</td></tr>';
+            $('recentBody').innerHTML   = '<tr><td colspan="6" class="empty">Загрузка…</td></tr>';
             fetch(API, { cache: 'no-store' })
                 .then(function (r) { return r.json(); })
                 .then(function (obj) {
@@ -249,8 +249,8 @@
                     render(visits);
                 })
                 .catch(function () {
-                    $('visitorsBody').innerHTML = '<tr><td colspan="6" class="empty">Не удалось загрузить данные. Проверьте интернет и нажмите «Обновить».</td></tr>';
-                    $('recentBody').innerHTML   = '<tr><td colspan="5" class="empty">—</td></tr>';
+                    $('visitorsBody').innerHTML = '<tr><td colspan="7" class="empty">Не удалось загрузить данные. Проверьте интернет и нажмите «Обновить».</td></tr>';
+                    $('recentBody').innerHTML   = '<tr><td colspan="6" class="empty">—</td></tr>';
                 });
         }
 
@@ -283,7 +283,7 @@
 
             // Посетители
             if (!groups.length) {
-                $('visitorsBody').innerHTML = '<tr><td colspan="6" class="empty">Пока никто не заходил. Как только люди откроют сайт — появятся здесь.</td></tr>';
+                $('visitorsBody').innerHTML = '<tr><td colspan="7" class="empty">Пока никто не заходил. Как только люди откроют сайт — появятся здесь.</td></tr>';
             } else {
                 $('visitorsBody').innerHTML = groups.map(function (g) {
                     var r = g.lastRec || {};
@@ -292,6 +292,7 @@
                     var ref = r.ref ? r.ref.replace(/^https?:\/\//, '').split('/')[0] : 'напрямую';
                     return '<tr>' +
                         '<td><span class="vid-mono">' + esc(shortId) + '</span></td>' +
+                        '<td>' + esc(r.ip || '—') + '</td>' +
                         '<td>' + esc(device(r.ua)) + '</td>' +
                         '<td>' + esc(r.page || '—') + esc(r.q ? r.q.slice(0, 24) : '') + '</td>' +
                         '<td>' + esc(ref) + '</td>' +
@@ -304,13 +305,14 @@
             // Последние заходы
             var recent = visits.slice().sort(function (a, b) { return (b.t || 0) - (a.t || 0); }).slice(0, 40);
             if (!recent.length) {
-                $('recentBody').innerHTML = '<tr><td colspan="5" class="empty">Нет данных</td></tr>';
+                $('recentBody').innerHTML = '<tr><td colspan="6" class="empty">Нет данных</td></tr>';
             } else {
                 $('recentBody').innerHTML = recent.map(function (r) {
                     var tz = [r.lang, r.tz].filter(Boolean).join(' · ') || '—';
                     return '<tr>' +
                         '<td>' + esc(fmt(r.t)) + ' <span class="muted">(' + esc(ago(r.t)) + ')</span></td>' +
                         '<td><span class="vid-mono">' + esc((r.vid || '').slice(0, 12)) + '</span></td>' +
+                        '<td>' + esc(r.ip || '—') + '</td>' +
                         '<td>' + esc(r.page || '—') + esc(r.q ? r.q.slice(0, 24) : '') + '</td>' +
                         '<td>' + esc(device(r.ua)) + '</td>' +
                         '<td>' + esc(tz) + '</td>' +
