@@ -1,342 +1,96 @@
 <!DOCTYPE html>
 <html lang="ru" data-theme="dark" data-accent="violet">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="robots" content="noindex, nofollow">
-    <title>Панель — Ответы на зачеты</title>
-    <link rel="stylesheet" href="assets/css/style.css">
-    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <style>
-        .admin-wrap { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px; }
-        .admin-card {
-            width: 100%; max-width: 380px;
-            background: var(--bg-card);
-            border: 1px solid var(--border-color);
-            border-radius: var(--radius);
-            padding: 30px 26px;
-            backdrop-filter: blur(var(--blur)); -webkit-backdrop-filter: blur(var(--blur));
-            box-shadow: var(--shadow-md);
-            text-align: center;
-        }
-        .admin-logo {
-            width: 62px; height: 62px; margin: 0 auto 14px;
-            display: flex; align-items: center; justify-content: center;
-            border-radius: 18px; font-size: 30px;
-            background: var(--accent-soft); color: var(--accent);
-        }
-        .admin-card h1 { font-size: 22px; font-weight: 800; letter-spacing: -0.02em; }
-        .admin-card > p { margin: 6px 0 20px; font-size: 13.5px; }
-        .fld { display: block; text-align: left; margin-bottom: 14px; }
-        .fld span { display: block; font-size: 12.5px; font-weight: 600; color: var(--text-muted); margin-bottom: 6px; }
-        .fld input {
-            width: 100%; padding: 12px 14px; font: inherit; font-size: 15px;
-            color: var(--text-main); background: var(--bg-solid);
-            border: 1px solid var(--border-color); border-radius: var(--radius-sm);
-            outline: none; transition: border-color .2s, box-shadow .2s;
-        }
-        .fld input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
-        .login-err { color: var(--danger); font-size: 13px; font-weight: 600; margin-bottom: 12px; }
-        .back-link { display: inline-block; margin-top: 16px; font-size: 13px; color: var(--text-muted); text-decoration: none; }
-        .back-link:hover { color: var(--text-main); }
-
-        .admin-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
-        .admin-head h1 { font-size: 22px; font-weight: 800; letter-spacing: -0.02em; }
-        .admin-head .sub { font-size: 13px; color: var(--text-muted); margin-top: 3px; }
-        .panel-card {
-            background: var(--bg-card); border: 1px solid var(--border-color);
-            border-radius: var(--radius); padding: 18px 20px; margin-top: 22px;
-            backdrop-filter: blur(var(--blur)); -webkit-backdrop-filter: blur(var(--blur));
-        }
-        .panel-card h3 { font-size: 16px; font-weight: 800; margin-bottom: 14px; display: flex; align-items: center; gap: 8px; }
-        .tbl-wrap { overflow-x: auto; }
-        table.vt { width: 100%; border-collapse: collapse; font-size: 13.5px; }
-        table.vt th, table.vt td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border-color); white-space: nowrap; }
-        table.vt th { font-size: 11.5px; text-transform: uppercase; letter-spacing: .05em; color: var(--text-muted); font-weight: 700; }
-        table.vt tr:last-child td { border-bottom: 0; }
-        table.vt tbody tr:hover { background: var(--accent-soft); }
-        .vid-mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12.5px; color: var(--accent); font-weight: 700; }
-        .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--success); margin-right: 6px; vertical-align: middle; }
-        .empty { text-align: center; color: var(--text-muted); padding: 26px 10px; font-size: 14px; }
-        .admin-actions { display: flex; gap: 10px; flex-wrap: wrap; }
-        .mini-actions { display: flex; gap: 8px; flex-wrap: wrap; }
-        .notice { font-size: 12px; color: var(--text-muted); margin-top: 14px; line-height: 1.5; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Панель — Ответы на зачёты</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
 </head>
 <body>
-    <canvas id="snow" aria-hidden="true"></canvas>
+  <canvas id="snow" aria-hidden="true"></canvas>
 
-    <!-- ==================== ВХОД ==================== -->
-    <div id="loginScreen" class="admin-wrap">
-        <form class="admin-card" id="loginForm">
-            <div class="admin-logo"><i class="ri-shield-keyhole-line"></i></div>
-            <h1>Панель владельца</h1>
-            <p class="muted">Вход для просмотра посетителей сайта</p>
-            <label class="fld"><span>Логин</span><input type="text" id="loginUser" autocomplete="username" placeholder="Введите логин" required></label>
-            <label class="fld"><span>Пароль</span><input type="password" id="loginPass" autocomplete="current-password" placeholder="Введите пароль" required></label>
-            <div class="login-err hidden" id="loginErr">Неверный логин или пароль</div>
-            <button class="btn btn-primary w-full" type="submit"><i class="ri-login-box-line"></i> Войти</button>
-            <a class="back-link" href="index.html"><i class="ri-arrow-left-line"></i> Вернуться на сайт</a>
-        </form>
-    </div>
+  <div id="loginScreen" class="admin-login">
+    <form class="admin-card" id="loginForm">
+      <div class="admin-logo"><i class="ri-shield-keyhole-line"></i></div>
+      <h1>Панель владельца</h1>
+      <p>Вход для просмотра посетителей сайта</p>
+      <label class="fld"><span>Логин</span><input type="text" id="loginUser" autocomplete="username" placeholder="Введите логин" required></label>
+      <label class="fld"><span>Пароль</span><input type="password" id="loginPass" autocomplete="current-password" placeholder="Введите пароль" required></label>
+      <div class="login-err hidden" id="loginErr">Неверный логин или пароль</div>
+      <button class="btn btn-primary w-full" type="submit"><i class="ri-login-box-line"></i> Войти</button>
+      <a class="back-link" href="index.html"><i class="ri-arrow-left-line"></i> Вернуться на сайт</a>
+    </form>
+  </div>
 
-    <!-- ==================== ПАНЕЛЬ ==================== -->
-    <div id="panelScreen" class="hidden">
-        <header class="header">
-            <div class="container">
-                <div class="admin-head">
-                    <div>
-                        <h1><i class="ri-user-voice-line" style="color:var(--accent)"></i> Кто заходил на сайт</h1>
-                        <div class="sub">Ответы на зачеты · панель владельца</div>
-                    </div>
-                    <div class="admin-actions">
-                        <button class="btn btn-secondary" id="refreshBtn"><i class="ri-refresh-line"></i> Обновить</button>
-                        <button class="btn btn-secondary" id="clearBtn"><i class="ri-delete-bin-6-line"></i> Очистить</button>
-                        <button class="btn btn-secondary" id="logoutBtn"><i class="ri-logout-box-r-line"></i> Выйти</button>
-                    </div>
-                </div>
+  <div id="panelScreen" class="hidden">
+    <header class="app-header">
+      <div class="container">
+        <div class="app-header__inner">
+          <div class="admin-head">
+            <div>
+              <h1><i class="ri-user-voice-line" style="color:var(--accent)"></i> Кто заходил на сайт</h1>
+              <div class="sub">Ответы на зачёты · панель владельца</div>
             </div>
-        </header>
+          </div>
+          <div class="admin-actions">
+            <button class="btn btn-secondary btn-sm" id="refreshBtn"><i class="ri-refresh-line"></i> Обновить</button>
+            <button class="btn btn-secondary btn-sm" id="clearBtn"><i class="ri-delete-bin-6-line"></i> Очистить</button>
+            <button class="btn btn-secondary btn-sm" id="logoutBtn"><i class="ri-logout-box-r-line"></i> Выйти</button>
+          </div>
+        </div>
+      </div>
+    </header>
 
-        <main class="container">
-            <section class="stat-grid mb-6" style="margin-top:22px">
-                <div class="stat-card"><div class="stat-value" id="s-total">0</div><div class="stat-label">Всего визитов</div></div>
-                <div class="stat-card"><div class="stat-value" id="s-uniq">0</div><div class="stat-label">Посетителей</div></div>
-                <div class="stat-card"><div class="stat-value" id="s-today">0</div><div class="stat-label">За сегодня</div></div>
-                <div class="stat-card"><div class="stat-value" id="s-online">0</div><div class="stat-label">Онлайн (5 мин)</div></div>
-            </section>
+    <main class="container page">
+      <div class="stat-grid stat-grid--4">
+        <div class="stat-card"><div class="stat-value" id="s-total">0</div><div class="stat-label">Всего визитов</div></div>
+        <div class="stat-card"><div class="stat-value" id="s-uniq">0</div><div class="stat-label">Посетителей</div></div>
+        <div class="stat-card"><div class="stat-value" id="s-today">0</div><div class="stat-label">За сегодня</div></div>
+        <div class="stat-card"><div class="stat-value" id="s-online">0</div><div class="stat-label">Онлайн (5 мин)</div></div>
+      </div>
 
-            <div class="panel-card">
-                <h3><i class="ri-group-line"></i> Посетители</h3>
-                <div class="tbl-wrap">
-                    <table class="vt">
-                        <thead>
-                            <tr><th>Посетитель</th><th>IP-адрес</th><th>Устройство</th><th>Страница</th><th>Откуда пришёл</th><th>Последний вход</th><th>Визитов</th></tr>
-                        </thead>
-                        <tbody id="visitorsBody">
-                            <tr><td colspan="7" class="empty">Загрузка…</td></tr>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
+      <div class="panel-card">
+        <h3><i class="ri-group-line"></i> Посетители</h3>
+        <div class="tbl-wrap">
+          <table class="vt">
+            <thead>
+              <tr><th>Посетитель</th><th>IP-адрес</th><th>Устройство</th><th>Страница</th><th>Откуда пришёл</th><th>Последний вход</th><th>Визитов</th></tr>
+            </thead>
+            <tbody id="visitorsBody">
+              <tr><td colspan="7" class="tbl-empty">Загрузка…</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
 
-            <div class="panel-card">
-                <h3><i class="ri-history-line"></i> Последние заходы</h3>
-                <div class="tbl-wrap">
-                    <table class="vt">
-                        <thead>
-                            <tr><th>Когда</th><th>Посетитель</th><th>IP-адрес</th><th>Страница</th><th>Устройство</th><th>Язык / пояс</th></tr>
-                        </thead>
-                        <tbody id="recentBody">
-                            <tr><td colspan="6" class="empty">Загрузка…</td></tr>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
+      <div class="panel-card">
+        <h3><i class="ri-history-line"></i> Последние заходы</h3>
+        <div class="tbl-wrap">
+          <table class="vt">
+            <thead>
+              <tr><th>Когда</th><th>Посетитель</th><th>IP-адрес</th><th>Страница</th><th>Устройство</th><th>Язык / пояс</th></tr>
+            </thead>
+            <tbody id="recentBody">
+              <tr><td colspan="6" class="tbl-empty">Загрузка…</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
 
-            <p class="notice">
-                <i class="ri-information-line"></i>
-                Данные хранятся во внешнем сервисе (api.restful-api.dev) и видны только с этим логином.
-                Панель носит ознакомительный характер: на статическом сайте защита входа не является абсолютной.
-            </p>
-        </main>
-    </div>
+      <p class="notice">
+        <i class="ri-information-line"></i>
+        Данные хранятся во внешнем сервисе (api.restful-api.dev) и видны только с этим логином.
+        Панель носит ознакомительный характер: на статическом сайте защита входа не является абсолютной.
+      </p>
+    </main>
+  </div>
 
-    <div class="toast-wrap" id="toasts"></div>
+  <div class="toast-wrap" id="toasts"></div>
 
-    <script src="assets/js/snow.js"></script>
-    <script>
-    /* ============================================================
-       Панель владельца — вход и просмотр посетителей
-       ============================================================ */
-    (function () {
-        'use strict';
-
-        /* ---------- Учётные данные (можно изменить) ---------- */
-        var ADMIN_LOGIN = 'arseny';
-        var ADMIN_PASS  = 'sigma2026';
-
-        var API  = 'https://api.restful-api.dev/objects/ff808181a2289a8e01a29533d7b9593d';
-        var NAME = 'verllasen_site_visits_v1';
-        var ONLINE_MS = 5 * 60 * 1000;
-
-        var $ = function (id) { return document.getElementById(id); };
-
-        function esc(s) {
-            return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
-                return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
-            });
-        }
-
-        /* ---------- Вход ---------- */
-        function isAuthed() { try { return sessionStorage.getItem('sa.admin') === '1'; } catch (e) { return false; } }
-        function setAuthed(v) { try { v ? sessionStorage.setItem('sa.admin', '1') : sessionStorage.removeItem('sa.admin'); } catch (e) {} }
-
-        function showPanel() {
-            $('loginScreen').classList.add('hidden');
-            $('panelScreen').classList.remove('hidden');
-            load();
-        }
-        function showLogin() {
-            $('panelScreen').classList.add('hidden');
-            $('loginScreen').classList.remove('hidden');
-        }
-
-        $('loginForm').addEventListener('submit', function (e) {
-            e.preventDefault();
-            var u = $('loginUser').value.trim();
-            var p = $('loginPass').value;
-            if (u === ADMIN_LOGIN && p === ADMIN_PASS) {
-                $('loginErr').classList.add('hidden');
-                setAuthed(true);
-                showPanel();
-            } else {
-                $('loginErr').classList.remove('hidden');
-                $('loginPass').value = '';
-            }
-        });
-
-        $('logoutBtn').addEventListener('click', function () {
-            setAuthed(false);
-            $('loginUser').value = ''; $('loginPass').value = '';
-            showLogin();
-        });
-
-        /* ---------- Устройство / время ---------- */
-        function device(ua) {
-            ua = ua || '';
-            var os = 'Неизвестно';
-            if (/Windows NT 10|Windows NT 11/.test(ua)) os = 'Windows 10/11';
-            else if (/Windows NT/.test(ua)) os = 'Windows';
-            else if (/Android/.test(ua)) os = 'Android';
-            else if (/iPhone|iPad|iPod/.test(ua)) os = 'iOS';
-            else if (/Mac OS X/.test(ua)) os = 'macOS';
-            else if (/Linux/.test(ua)) os = 'Linux';
-            var br = 'Браузер';
-            if (/YaBrowser/.test(ua)) br = 'Yandex';
-            else if (/Edg\//.test(ua)) br = 'Edge';
-            else if (/OPR\/|Opera/.test(ua)) br = 'Opera';
-            else if (/Chrome\//.test(ua)) br = 'Chrome';
-            else if (/Firefox\//.test(ua)) br = 'Firefox';
-            else if (/Safari\//.test(ua)) br = 'Safari';
-            return br + ' · ' + os;
-        }
-        function fmt(t) {
-            if (!t) return '—';
-            try {
-                return new Date(t).toLocaleString('ru-RU', { day: '2-digit', month: '2-digit', year: '2-digit', hour: '2-digit', minute: '2-digit' });
-            } catch (e) { return '—'; }
-        }
-        function ago(t) {
-            var d = Date.now() - t;
-            if (d < 60000) return 'только что';
-            if (d < 3600000) return Math.round(d / 60000) + ' мин назад';
-            if (d < 86400000) return Math.round(d / 3600000) + ' ч назад';
-            return Math.round(d / 86400000) + ' дн назад';
-        }
-
-        /* ---------- Загрузка данных ---------- */
-        function load() {
-            $('visitorsBody').innerHTML = '<tr><td colspan="7" class="empty">Загрузка…</td></tr>';
-            $('recentBody').innerHTML   = '<tr><td colspan="6" class="empty">Загрузка…</td></tr>';
-            fetch(API, { cache: 'no-store' })
-                .then(function (r) { return r.json(); })
-                .then(function (obj) {
-                    var visits = (obj && obj.data && Array.isArray(obj.data.visits)) ? obj.data.visits.slice() : [];
-                    render(visits);
-                })
-                .catch(function () {
-                    $('visitorsBody').innerHTML = '<tr><td colspan="7" class="empty">Не удалось загрузить данные. Проверьте интернет и нажмите «Обновить».</td></tr>';
-                    $('recentBody').innerHTML   = '<tr><td colspan="6" class="empty">—</td></tr>';
-                });
-        }
-
-        function render(visits) {
-            visits.sort(function (a, b) { return (a.t || 0) - (b.t || 0); });
-
-            var now = Date.now();
-            var startOfDay = new Date(); startOfDay.setHours(0, 0, 0, 0);
-            var todayMs = startOfDay.getTime();
-
-            var byVid = {};
-            visits.forEach(function (v) {
-                var id = v.vid || 'anon';
-                if (!byVid[id]) byVid[id] = { vid: id, count: 0, first: v.t, last: v.t, lastRec: v };
-                var g = byVid[id];
-                g.count++;
-                if ((v.t || 0) < (g.first || 0)) g.first = v.t;
-                if ((v.t || 0) >= (g.last || 0)) { g.last = v.t; g.lastRec = v; }
-            });
-            var groups = Object.keys(byVid).map(function (k) { return byVid[k]; })
-                .sort(function (a, b) { return (b.last || 0) - (a.last || 0); });
-
-            var online = visits.filter(function (v) { return now - (v.t || 0) < ONLINE_MS; }).length;
-            var today  = visits.filter(function (v) { return (v.t || 0) >= todayMs; }).length;
-
-            $('s-total').textContent  = visits.length;
-            $('s-uniq').textContent   = groups.length;
-            $('s-today').textContent  = today;
-            $('s-online').textContent = online;
-
-            // Посетители
-            if (!groups.length) {
-                $('visitorsBody').innerHTML = '<tr><td colspan="7" class="empty">Пока никто не заходил. Как только люди откроют сайт — появятся здесь.</td></tr>';
-            } else {
-                $('visitorsBody').innerHTML = groups.map(function (g) {
-                    var r = g.lastRec || {};
-                    var isOn = (now - (g.last || 0)) < ONLINE_MS;
-                    var shortId = (g.vid || '').slice(0, 12);
-                    var ref = r.ref ? r.ref.replace(/^https?:\/\//, '').split('/')[0] : 'напрямую';
-                    return '<tr>' +
-                        '<td><span class="vid-mono">' + esc(shortId) + '</span></td>' +
-                        '<td>' + esc(r.ip || '—') + '</td>' +
-                        '<td>' + esc(device(r.ua)) + '</td>' +
-                        '<td>' + esc(r.page || '—') + esc(r.q ? r.q.slice(0, 24) : '') + '</td>' +
-                        '<td>' + esc(ref) + '</td>' +
-                        '<td>' + (isOn ? '<span class="dot"></span>' : '') + esc(fmt(g.last)) + ' <span class="muted">(' + esc(ago(g.last)) + ')</span></td>' +
-                        '<td><b>' + g.count + '</b></td>' +
-                    '</tr>';
-                }).join('');
-            }
-
-            // Последние заходы
-            var recent = visits.slice().sort(function (a, b) { return (b.t || 0) - (a.t || 0); }).slice(0, 40);
-            if (!recent.length) {
-                $('recentBody').innerHTML = '<tr><td colspan="6" class="empty">Нет данных</td></tr>';
-            } else {
-                $('recentBody').innerHTML = recent.map(function (r) {
-                    var tz = [r.lang, r.tz].filter(Boolean).join(' · ') || '—';
-                    return '<tr>' +
-                        '<td>' + esc(fmt(r.t)) + ' <span class="muted">(' + esc(ago(r.t)) + ')</span></td>' +
-                        '<td><span class="vid-mono">' + esc((r.vid || '').slice(0, 12)) + '</span></td>' +
-                        '<td>' + esc(r.ip || '—') + '</td>' +
-                        '<td>' + esc(r.page || '—') + esc(r.q ? r.q.slice(0, 24) : '') + '</td>' +
-                        '<td>' + esc(device(r.ua)) + '</td>' +
-                        '<td>' + esc(tz) + '</td>' +
-                    '</tr>';
-                }).join('');
-            }
-        }
-
-        /* ---------- Действия ---------- */
-        $('refreshBtn').addEventListener('click', load);
-        $('clearBtn').addEventListener('click', function () {
-            if (!confirm('Очистить всю историю посещений?')) return;
-            fetch(API, {
-                method: 'PUT',
-                headers: { 'Content-Type': 'application/json' },
-                cache: 'no-store',
-                body: JSON.stringify({ name: NAME, data: { visits: [] } })
-            }).then(function () { load(); })
-              .catch(function () { alert('Не удалось очистить. Проверьте интернет.'); });
-        });
-
-        /* ---------- Старт ---------- */
-        if (isAuthed()) showPanel(); else showLogin();
-    })();
-    </script>
+  <script type="module" src="/src/pages/admin.ts"></script>
 </body>
 </html>

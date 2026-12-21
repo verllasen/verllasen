@@ -1,2 +1,13 @@
 node_modules/
+dist/
 _shots/
+*.log
+.DS_Store
+
+# source materials / tooling not needed for the site build
+_src/
+.trae-html-share-packages/
+
+# legacy vanilla implementation (replaced by src/)
+/assets/
+/data/

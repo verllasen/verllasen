@@ -1,7 +1,17 @@
 {
-  "dependencies": {
-    "cheerio": "^1.2.0",
-    "mammoth": "^1.12.0",
-    "puppeteer": "^25.1.0"
+  "name": "otvety-na-zachety",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10"
   }
 }
