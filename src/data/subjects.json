@@ -38,6 +38,16 @@
     "course": "4 курс"
   },
   {
+    "key": "mdk0603exam",
+    "file": "data/mdk-0603.json",
+    "title": "Экзамен 06.03",
+    "emoji": "media",
+    "accent": "indigo",
+    "desc": "Экзаменационные тестовые задания",
+    "group": "22-37",
+    "course": "4 курс"
+  },
+  {
     "key": "mdk0103",
     "file": "data/mdk-0103.json",
     "title": "01.03 МДК",
@@ -136,10 +146,10 @@
   {
     "key": "g22-menedzhment",
     "file": "data/g22-menedzhment.json",
-    "title": "Менеджмент",
+    "title": "Менеджмент (экзамен)",
     "emoji": "briefcase",
     "accent": "blue",
-    "desc": "Основы управления и менеджмента",
+    "desc": "Экзамен: основы управления и менеджмента",
     "group": "22-37",
     "course": "4 курс"
   },
@@ -391,10 +401,11 @@
   {
     "key": "off-0603",
     "file": "data/off-0603.json",
-    "title": "МДК 06.03",
+    "title": "МДК 06.03 (зачёт)",
     "emoji": "lock",
     "accent": "slate",
-    "desc": "Офлайн-банк вопросов",
-    "group": "22-37"
+    "desc": "Зачёт: офлайн-банк вопросов",
+    "group": "22-37",
+    "course": "3 курс"
   }
 ]
