@@ -20,6 +20,7 @@ import { startVisitTracking } from '../features/visit';
 import { addXp, getXp, levelOf, levelPercent } from '../features/xp';
 import { emojiSvg, hydrateEmoji } from '../ui/emoji';
 import { startSnow } from '../ui/snow';
+import { initVideos } from '../ui/video';
 
 type Mode = 'learn' | 'single' | 'list' | 'flash' | 'stats';
 type LearnFilter = 'all' | 'bookmark' | 'new';
@@ -915,6 +916,7 @@ async function init(): Promise<void> {
 
   document.documentElement.setAttribute('data-accent', subject.accent);
   startSnow();
+  initVideos();
   startVisitTracking();
   initCookieBanner();
   hydrateEmoji(document);

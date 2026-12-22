@@ -13,9 +13,17 @@
   <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
 </head>
 <body class="has-rail">
+  <div class="bg-video" id="bgVideoWrap" aria-hidden="true">
+    <video class="bg-video__media" id="bgVideo" muted loop playsinline preload="none" data-src="background-main.mp4"></video>
+    <span class="bg-video__scrim"></span>
+  </div>
   <canvas id="snow" aria-hidden="true"></canvas>
 
   <header class="app-header rail">
+    <div class="app-header__bg" aria-hidden="true">
+      <video class="app-header__video" id="headerVideo" muted loop playsinline preload="none" data-src="animation.mp4"></video>
+      <span class="app-header__scrim"></span>
+    </div>
     <div class="container rail__inner">
       <div class="rail__head">
         <div class="brand">

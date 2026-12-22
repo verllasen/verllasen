@@ -10,6 +10,7 @@ import { startVisitTracking } from '../features/visit';
 import { initCookieBanner } from '../features/cookie';
 import { emojiSvg, hydrateEmoji } from '../ui/emoji';
 import { startSnow } from '../ui/snow';
+import { initVideos } from '../ui/video';
 
 const FLOAT_EMOJI = ['brain', 'star', 'rocket', 'fire', 'love', 'ghost', 'trophy', 'cool'];
 
@@ -178,6 +179,7 @@ function bindAccentSheet(): void {
 async function init(): Promise<void> {
   initTheme();
   startSnow();
+  initVideos();
   startVisitTracking();
   initCookieBanner();
   spawnFloatEmoji();
