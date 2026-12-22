@@ -1,18 +1,14 @@
 import '../styles/index.css';
-import { $$, byId, create, escapeHtml, on } from '../core/dom';
+import { $$, byId, escapeHtml, on } from '../core/dom';
 import { initTheme } from '../core/theme';
 import type { RawQuestion, SubjectDef } from '../core/types';
 import { shuffle } from '../core/utils';
 import { groupsOf, loadCounts, loadQuestions, loadSubjects, SUBJECTS } from '../data/subjects';
 import { getProgress } from '../features/progress';
-import { getSettings } from '../features/settings';
 import { startVisitTracking } from '../features/visit';
 import { initCookieBanner } from '../features/cookie';
-import { emojiSvg, hydrateEmoji } from '../ui/emoji';
-import { startSnow } from '../ui/snow';
+import { hydrateEmoji } from '../ui/emoji';
 import { initVideos } from '../ui/video';
-
-const FLOAT_EMOJI = ['brain', 'star', 'rocket', 'fire', 'love', 'ghost', 'trophy', 'cool'];
 
 let countsCache: Record<string, number> = {};
 let activeGroup = 'all';
@@ -43,20 +39,6 @@ function renderFilters(): void {
       renderFilters();
       renderSubjects();
     });
-  });
-}
-
-function spawnFloatEmoji(): void {
-  if (!getSettings().anim) return;
-  const layer = byId('floatLayer');
-  if (!layer) return;
-  FLOAT_EMOJI.forEach((name) => {
-    const node = create('div', 'float-emoji');
-    node.style.left = Math.random() * 94 + 'vw';
-    node.style.top = Math.random() * 86 + 'vh';
-    node.style.animationDelay = -Math.random() * 20 + 's';
-    node.innerHTML = emojiSvg(name, 32 + Math.round(Math.random() * 32));
-    layer.appendChild(node);
   });
 }
 
@@ -178,11 +160,9 @@ function bindAccentSheet(): void {
 
 async function init(): Promise<void> {
   initTheme();
-  startSnow();
   initVideos();
   startVisitTracking();
   initCookieBanner();
-  spawnFloatEmoji();
   hydrateEmoji(document);
   bindAccentSheet();
 

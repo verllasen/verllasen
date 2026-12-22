@@ -91,9 +91,6 @@
   text-overflow: ellipsis;
 }
 .mock-subject i { flex-shrink: 0; }
-.mock-float { position: absolute; z-index: 1; animation: floaty 22s ease-in-out infinite; }
-.mock-float--a { top: -22px; right: 6px; animation-delay: -4s; }
-.mock-float--b { bottom: -18px; left: -14px; animation-delay: -12s; }
 
 /* ---------- landing: stats + subjects ---------- */
 .home-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 26px; }

@@ -58,7 +58,7 @@ export function initVideos(): void {
   const bg = byId<HTMLVideoElement>('bgVideo');
   if (bgWrap && bg && !slowNetwork()) start(bg, bgWrap);
 
-  const header = byId<HTMLVideoElement>('headerVideo');
-  const headerHost = header?.closest('.app-header');
-  if (header && headerHost instanceof HTMLElement) start(header, headerHost);
+  const top = byId<HTMLVideoElement>('headerVideo');
+  const topHost = byId<HTMLElement>('topVideoWrap');
+  if (top && topHost) start(top, topHost);
 }

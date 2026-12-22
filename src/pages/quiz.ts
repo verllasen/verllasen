@@ -19,7 +19,6 @@ import { getStats, setStats } from '../features/stats';
 import { startVisitTracking } from '../features/visit';
 import { addXp, getXp, levelOf, levelPercent } from '../features/xp';
 import { emojiSvg, hydrateEmoji } from '../ui/emoji';
-import { startSnow } from '../ui/snow';
 import { initVideos } from '../ui/video';
 
 type Mode = 'learn' | 'single' | 'list' | 'flash' | 'stats';
@@ -915,7 +914,6 @@ async function init(): Promise<void> {
   progress = getProgress(subjectKey);
 
   document.documentElement.setAttribute('data-accent', subject.accent);
-  startSnow();
   initVideos();
   startVisitTracking();
   initCookieBanner();

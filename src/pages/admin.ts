@@ -4,7 +4,6 @@ import { initTheme } from '../core/theme';
 import { toast } from '../core/toast';
 import type { RawQuestion, SubjectDef, VisitRecord } from '../core/types';
 import { cloneDefaults, fetchRemoteCatalog, saveCatalog } from '../features/catalog';
-import { startSnow } from '../ui/snow';
 
 const ADMIN_LOGIN = 'arseny';
 const ADMIN_PASS = 'sigma2026';
@@ -445,7 +444,6 @@ function showLogin(): void {
 
 function init(): void {
   initTheme();
-  startSnow();
 
   on(byId('loginForm'), 'submit', (event) => {
     event.preventDefault();
