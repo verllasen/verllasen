@@ -2,7 +2,8 @@ import '../styles/index.css';
 import { byId, on, escapeHtml } from '../core/dom';
 import { initTheme } from '../core/theme';
 import { toast } from '../core/toast';
-import type { VisitRecord } from '../core/types';
+import type { RawQuestion, SubjectDef, VisitRecord } from '../core/types';
+import { cloneDefaults, fetchRemoteCatalog, saveCatalog } from '../features/catalog';
 import { startSnow } from '../ui/snow';
 
 const ADMIN_LOGIN = 'arseny';
@@ -11,6 +12,11 @@ const ADMIN_PASS = 'sigma2026';
 const API = 'https://api.restful-api.dev/objects/ff808181a2289a8e01a29533d7b9593d';
 const NAME = 'verllasen_site_visits_v1';
 const ONLINE_MS = 5 * 60 * 1000;
+
+const SESSION_MS = 30 * 60 * 1000;
+const LOCK_KEY = 'sa.adminLock';
+const MAX_TRIES = 5;
+const LOCK_MS = 5 * 60 * 1000;
 
 interface ApiPayload {
   data?: { visits?: VisitRecord[] };
@@ -26,7 +32,13 @@ interface Group {
 
 function isAuthed(): boolean {
   try {
-    return sessionStorage.getItem('sa.admin') === '1';
+    if (sessionStorage.getItem('sa.admin') !== '1') return false;
+    const at = Number(sessionStorage.getItem('sa.adminAt') ?? 0);
+    if (!at || Date.now() - at > SESSION_MS) {
+      setAuthed(false);
+      return false;
+    }
+    return true;
   } catch {
     return false;
   }
@@ -34,11 +46,71 @@ function isAuthed(): boolean {
 
 function setAuthed(value: boolean): void {
   try {
-    if (value) sessionStorage.setItem('sa.admin', '1');
-    else sessionStorage.removeItem('sa.admin');
+    if (value) {
+      sessionStorage.setItem('sa.admin', '1');
+      sessionStorage.setItem('sa.adminAt', String(Date.now()));
+    } else {
+      sessionStorage.removeItem('sa.admin');
+      sessionStorage.removeItem('sa.adminAt');
+    }
   } catch {
     /* storage unavailable */
   }
+}
+
+function touchSession(): void {
+  try {
+    if (sessionStorage.getItem('sa.admin') === '1') {
+      sessionStorage.setItem('sa.adminAt', String(Date.now()));
+    }
+  } catch {
+    /* storage unavailable */
+  }
+}
+
+function readLock(): { tries: number; until: number } {
+  try {
+    const raw = localStorage.getItem(LOCK_KEY);
+    if (raw) return JSON.parse(raw) as { tries: number; until: number };
+  } catch {
+    /* ignore */
+  }
+  return { tries: 0, until: 0 };
+}
+
+function writeLock(value: { tries: number; until: number }): void {
+  try {
+    localStorage.setItem(LOCK_KEY, JSON.stringify(value));
+  } catch {
+    /* ignore */
+  }
+}
+
+function lockRemaining(): number {
+  const lock = readLock();
+  return lock.until > Date.now() ? lock.until - Date.now() : 0;
+}
+
+function registerFailure(): number {
+  const lock = readLock();
+  const tries = lock.tries + 1;
+  if (tries >= MAX_TRIES) {
+    writeLock({ tries: 0, until: Date.now() + LOCK_MS });
+    return LOCK_MS;
+  }
+  writeLock({ tries, until: 0 });
+  return 0;
+}
+
+function clearLock(): void {
+  writeLock({ tries: 0, until: 0 });
+}
+
+function showLoginError(message: string): void {
+  const node = byId('loginErr');
+  if (!node) return;
+  node.textContent = message;
+  node.classList.remove('hidden');
 }
 
 function device(ua: string): string {
@@ -89,16 +161,7 @@ function setText(id: string, value: string | number): void {
   if (node) node.textContent = String(value);
 }
 
-function showPanel(): void {
-  byId('loginScreen')?.classList.add('hidden');
-  byId('panelScreen')?.classList.remove('hidden');
-  load();
-}
-
-function showLogin(): void {
-  byId('panelScreen')?.classList.add('hidden');
-  byId('loginScreen')?.classList.remove('hidden');
-}
+/* ---------------- посетители ---------------- */
 
 function render(visits: VisitRecord[]): void {
   visits.sort((a, b) => (a.t || 0) - (b.t || 0));
@@ -218,6 +281,168 @@ function clear(): void {
     .catch(() => toast('Не удалось очистить. Проверьте интернет.'));
 }
 
+/* ---------------- тесты ---------------- */
+
+let catalogSubjects: SubjectDef[] = [];
+let catalogSeeded = false;
+
+function setTestsStatus(text: string): void {
+  setText('testsStatus', text);
+}
+
+function questionCountLabel(subject: SubjectDef): string {
+  if (subject.questions?.length) return String(subject.questions.length);
+  return subject.file ? 'файл' : '—';
+}
+
+function renderTests(): void {
+  const body = byId('testsBody');
+  if (!body) return;
+
+  if (!catalogSubjects.length) {
+    body.innerHTML = '<tr><td colspan="5" class="tbl-empty">Список пуст. Нажмите «Добавить тест».</td></tr>';
+  } else {
+    body.innerHTML = catalogSubjects
+      .map(
+        (subject) =>
+          '<tr>' +
+          `<td><b>${escapeHtml(subject.title)}</b><div class="faint tiny">${escapeHtml(subject.key)}</div></td>` +
+          `<td>${escapeHtml(subject.group || '—')}</td>` +
+          `<td>${escapeHtml(subject.course || '—')}</td>` +
+          `<td>${escapeHtml(questionCountLabel(subject))}</td>` +
+          `<td><button class="btn-text danger" type="button" data-remove="${escapeHtml(subject.key)}"><i class="ri-delete-bin-6-line"></i> Убрать</button></td>` +
+          '</tr>'
+      )
+      .join('');
+  }
+
+  setTestsStatus(`${catalogSubjects.length} тестов · ${catalogSeeded ? 'свой список' : 'стандартный список'}`);
+}
+
+async function loadTests(): Promise<void> {
+  setTestsStatus('Загрузка…');
+  try {
+    const remote = await fetchRemoteCatalog();
+    if (remote) {
+      catalogSubjects = remote;
+      catalogSeeded = true;
+    } else {
+      catalogSubjects = cloneDefaults();
+      catalogSeeded = false;
+    }
+  } catch {
+    catalogSubjects = cloneDefaults();
+    catalogSeeded = false;
+    toast('Не удалось загрузить список — показан стандартный.');
+  }
+  renderTests();
+}
+
+async function persistTests(): Promise<void> {
+  setTestsStatus('Сохранение…');
+  try {
+    await saveCatalog(catalogSubjects);
+    catalogSeeded = true;
+    renderTests();
+    toast('Список тестов сохранён');
+  } catch {
+    setTestsStatus('Ошибка сохранения');
+    toast('Не удалось сохранить. Проверьте интернет.');
+  }
+}
+
+function showTestError(message: string): void {
+  const node = byId('tfErr');
+  if (!node) return;
+  node.textContent = message;
+  node.classList.remove('hidden');
+}
+
+function resetTestForm(): void {
+  ['tfTitle', 'tfGroup', 'tfCourse', 'tfDesc', 'tfEmoji', 'tfFile', 'tfQuestions'].forEach((id) => {
+    const node = byId<HTMLInputElement | HTMLTextAreaElement>(id);
+    if (node) node.value = '';
+  });
+  const accent = byId<HTMLSelectElement>('tfAccent');
+  if (accent) accent.value = 'violet';
+  byId('tfErr')?.classList.add('hidden');
+  byId('testForm')?.classList.add('hidden');
+}
+
+function addTest(): void {
+  const title = (byId<HTMLInputElement>('tfTitle')?.value ?? '').trim();
+  if (!title) {
+    showTestError('Введите название теста.');
+    return;
+  }
+
+  const filePath = (byId<HTMLInputElement>('tfFile')?.value ?? '').trim();
+  const raw = (byId<HTMLTextAreaElement>('tfQuestions')?.value ?? '').trim();
+
+  let questions: RawQuestion[] | undefined;
+  if (raw) {
+    try {
+      const parsed: unknown = JSON.parse(raw);
+      if (!Array.isArray(parsed)) throw new Error('not array');
+      questions = parsed as RawQuestion[];
+    } catch {
+      showTestError('Вопросы должны быть JSON-массивом. Проверьте формат.');
+      return;
+    }
+    if (!questions.length) {
+      showTestError('Массив вопросов пуст.');
+      return;
+    }
+  }
+
+  if (!questions?.length && !filePath) {
+    showTestError('Вставьте вопросы в JSON или укажите путь к файлу.');
+    return;
+  }
+
+  const key = 'u-' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+  const accentValue = byId<HTMLSelectElement>('tfAccent')?.value as SubjectDef['accent'];
+
+  catalogSubjects.push({
+    key,
+    file: filePath,
+    title,
+    emoji: (byId<HTMLInputElement>('tfEmoji')?.value ?? '').trim() || 'book',
+    accent: accentValue || 'violet',
+    desc: (byId<HTMLInputElement>('tfDesc')?.value ?? '').trim() || 'Новый тест',
+    group: (byId<HTMLInputElement>('tfGroup')?.value ?? '').trim() || undefined,
+    course: (byId<HTMLInputElement>('tfCourse')?.value ?? '').trim() || undefined,
+    questions
+  });
+
+  resetTestForm();
+  void persistTests();
+}
+
+function removeTest(key: string): void {
+  const subject = catalogSubjects.find((item) => item.key === key);
+  if (!subject) return;
+  if (!window.confirm(`Убрать тест «${subject.title}» с сайта?`)) return;
+  catalogSubjects = catalogSubjects.filter((item) => item.key !== key);
+  renderTests();
+  void persistTests();
+}
+
+/* ---------------- экраны ---------------- */
+
+function showPanel(): void {
+  byId('loginScreen')?.classList.add('hidden');
+  byId('panelScreen')?.classList.remove('hidden');
+  touchSession();
+  load();
+  void loadTests();
+}
+
+function showLogin(): void {
+  byId('panelScreen')?.classList.add('hidden');
+  byId('loginScreen')?.classList.remove('hidden');
+}
+
 function init(): void {
   initTheme();
   startSnow();
@@ -226,15 +451,29 @@ function init(): void {
     event.preventDefault();
     const user = byId<HTMLInputElement>('loginUser')?.value.trim() ?? '';
     const pass = byId<HTMLInputElement>('loginPass')?.value ?? '';
+
+    const wait = lockRemaining();
+    if (wait > 0) {
+      showLoginError(`Вход заблокирован после нескольких попыток. Подождите ${Math.ceil(wait / 60000)} мин.`);
+      return;
+    }
+
     if (user === ADMIN_LOGIN && pass === ADMIN_PASS) {
+      clearLock();
       byId('loginErr')?.classList.add('hidden');
       setAuthed(true);
       showPanel();
-    } else {
-      byId('loginErr')?.classList.remove('hidden');
-      const passInput = byId<HTMLInputElement>('loginPass');
-      if (passInput) passInput.value = '';
+      return;
     }
+
+    const blocked = registerFailure();
+    showLoginError(
+      blocked > 0
+        ? `Неверно. Вход заблокирован на ${Math.ceil(blocked / 60000)} мин.`
+        : 'Неверный логин или пароль'
+    );
+    const passInput = byId<HTMLInputElement>('loginPass');
+    if (passInput) passInput.value = '';
   });
 
   on(byId('logoutBtn'), 'click', () => {
@@ -246,8 +485,44 @@ function init(): void {
     showLogin();
   });
 
-  on(byId('refreshBtn'), 'click', () => load());
-  on(byId('clearBtn'), 'click', () => clear());
+  on(byId('refreshBtn'), 'click', () => {
+    touchSession();
+    load();
+  });
+  on(byId('clearBtn'), 'click', () => {
+    touchSession();
+    clear();
+  });
+
+  on(byId('addTestBtn'), 'click', () => {
+    touchSession();
+    byId('testForm')?.classList.remove('hidden');
+  });
+  on(byId('tfCancel'), 'click', () => resetTestForm());
+  on(byId('testForm'), 'submit', (event) => {
+    event.preventDefault();
+    touchSession();
+    addTest();
+  });
+  on(byId('seedTestsBtn'), 'click', () => {
+    touchSession();
+    if (!window.confirm('Заменить список стандартным набором из репозитория?')) return;
+    catalogSubjects = cloneDefaults();
+    renderTests();
+    void persistTests();
+  });
+  on(byId('testsBody'), 'click', (event) => {
+    const button = (event.target as HTMLElement).closest<HTMLElement>('[data-remove]');
+    if (button?.dataset.remove) {
+      touchSession();
+      removeTest(button.dataset.remove);
+    }
+  });
+
+  window.setInterval(() => {
+    const panel = byId('panelScreen');
+    if (panel && !panel.classList.contains('hidden') && !isAuthed()) showLogin();
+  }, 60000);
 
   if (isAuthed()) showPanel();
   else showLogin();

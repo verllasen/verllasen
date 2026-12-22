@@ -258,64 +258,6 @@ button { font-family: inherit; }
   html { scroll-behavior: auto; }
 }
 
-/* ---------- загрузочный экран ---------- */
-.splash {
-  position: fixed;
-  inset: 0;
-  z-index: 9999;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 20px;
-  background:
-    radial-gradient(120% 58% at 50% -14%, color-mix(in srgb, var(--accent) 20%, transparent), transparent 62%),
-    var(--bg);
-  transition: opacity 0.6s ease, visibility 0.6s ease;
-}
-.splash.is-hidden { opacity: 0; visibility: hidden; pointer-events: none; }
-.splash__mark {
-  display: grid;
-  place-items: center;
-  width: 86px;
-  height: 86px;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: 26px;
-  box-shadow: var(--shadow-3);
-  animation: splashPulse 2s ease-in-out infinite;
-}
-.splash__name {
-  font-family: var(--font-display);
-  font-size: 19px;
-  font-weight: 700;
-  letter-spacing: -0.02em;
-}
-.splash__bar {
-  width: 156px;
-  height: 4px;
-  background: var(--line);
-  border-radius: 999px;
-  overflow: hidden;
-}
-.splash__bar > i {
-  display: block;
-  width: 42%;
-  height: 100%;
-  background: var(--accent);
-  border-radius: 999px;
-  animation: splashSlide 1.2s ease-in-out infinite;
-}
-
-@keyframes splashPulse {
-  0%, 100% { transform: translateY(0) scale(1); }
-  50% { transform: translateY(-7px) scale(1.03); }
-}
-@keyframes splashSlide {
-  0% { transform: translateX(-105%); }
-  100% { transform: translateX(250%); }
-}
-
 /* ---------- телефон ---------- */
 @media (max-width: 640px) {
   :root { --radius-lg: 18px; --radius: 13px; --pad: 16px; }

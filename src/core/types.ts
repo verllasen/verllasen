@@ -16,6 +16,9 @@ export interface SubjectDef {
   emoji: string;
   accent: Accent;
   desc: string;
+  group?: string;
+  course?: string;
+  questions?: RawQuestion[];
 }
 
 export type Accent =

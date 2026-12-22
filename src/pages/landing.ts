@@ -1,22 +1,48 @@
 import '../styles/index.css';
-import { byId, create, escapeHtml, on } from '../core/dom';
+import { $$, byId, create, escapeHtml, on } from '../core/dom';
 import { initTheme } from '../core/theme';
-import type { RawQuestion } from '../core/types';
+import type { RawQuestion, SubjectDef } from '../core/types';
 import { shuffle } from '../core/utils';
-import { loadCounts, loadQuestions, SUBJECTS } from '../data/subjects';
+import { groupsOf, loadCounts, loadQuestions, loadSubjects, SUBJECTS } from '../data/subjects';
 import { getProgress } from '../features/progress';
 import { getSettings } from '../features/settings';
 import { startVisitTracking } from '../features/visit';
 import { initCookieBanner } from '../features/cookie';
 import { emojiSvg, hydrateEmoji } from '../ui/emoji';
-import { hideSplash } from '../ui/splash';
 import { startSnow } from '../ui/snow';
 
 const FLOAT_EMOJI = ['brain', 'star', 'rocket', 'fire', 'love', 'ghost', 'trophy', 'cool'];
 
+let countsCache: Record<string, number> = {};
+let activeGroup = 'all';
+let subjects: SubjectDef[] = SUBJECTS;
+
 function setText(id: string, value: string): void {
   const node = byId(id);
   if (node) node.textContent = value;
+}
+
+function renderFilters(): void {
+  const box = byId('subjectFilters');
+  if (!box) return;
+
+  const options = ['all', ...groupsOf(subjects)];
+  box.innerHTML = options
+    .map((group) => {
+      const count = group === 'all' ? subjects.length : subjects.filter((s) => s.group === group).length;
+      const label = group === 'all' ? 'Все' : group;
+      const cls = group === activeGroup ? 'filter-chip active' : 'filter-chip';
+      return `<button type="button" class="${cls}" data-group="${escapeHtml(group)}">${escapeHtml(label)} <span>${count}</span></button>`;
+    })
+    .join('');
+
+  $$<HTMLButtonElement>('button.filter-chip', box).forEach((button) => {
+    on(button, 'click', () => {
+      activeGroup = button.dataset.group ?? 'all';
+      renderFilters();
+      renderSubjects();
+    });
+  });
 }
 
 function spawnFloatEmoji(): void {
@@ -33,11 +59,14 @@ function spawnFloatEmoji(): void {
   });
 }
 
-function renderSubjects(counts: Record<string, number>): void {
+function renderSubjects(): void {
   const grid = byId('subjectsGrid');
   if (!grid) return;
 
-  grid.innerHTML = SUBJECTS.map((subject) => {
+  const counts = countsCache;
+  const list = activeGroup === 'all' ? subjects : subjects.filter((subject) => subject.group === activeGroup);
+
+  grid.innerHTML = list.map((subject) => {
     const progress = getProgress(subject.key);
     const total = counts[subject.key] ?? 0;
     const percent = total ? Math.round((progress.learned.length / total) * 100) : 0;
@@ -47,6 +76,11 @@ function renderSubjects(counts: Record<string, number>): void {
         ? `${progress.attempts} попыток`
         : 'не начато';
 
+    const tags = [
+      subject.group ? `<span class="subject-tag subject-tag--group">${escapeHtml(subject.group)}</span>` : '',
+      subject.course ? `<span class="subject-tag"><i class="ri-graduation-cap-line"></i> ${escapeHtml(subject.course)}</span>` : ''
+    ].join('');
+
     return `
       <a class="subject-card" href="app.html?subject=${subject.key}">
         <div class="subject-top">
@@ -54,6 +88,7 @@ function renderSubjects(counts: Record<string, number>): void {
           <span class="chip">${total ? total + ' вопросов' : '…'}</span>
         </div>
         <h2>${escapeHtml(subject.title)}</h2>
+        ${tags ? `<div class="subject-tags">${tags}</div>` : ''}
         <p class="subject-meta">${escapeHtml(subject.desc)}</p>
         <div class="subject-progress">
           <div class="between">
@@ -73,18 +108,19 @@ function renderSubjects(counts: Record<string, number>): void {
 }
 
 function updateHomeStats(counts: Record<string, number>): void {
+  countsCache = counts;
   const total = Object.values(counts).reduce((sum, value) => sum + value, 0);
   let learned = 0;
   let available = 0;
-  SUBJECTS.forEach((subject) => {
+  subjects.forEach((subject) => {
     learned += getProgress(subject.key).learned.length;
     available += counts[subject.key] ?? 0;
   });
 
-  setText('statSubjects', String(SUBJECTS.length));
+  setText('statSubjects', String(subjects.length));
   setText('statQuestions', total ? String(total) : '—');
   setText('statProgress', `${available ? Math.round((learned / available) * 100) : 0}%`);
-  setText('heroCount', `${SUBJECTS.length} предметов · ${total} вопросов`);
+  setText('heroCount', `${subjects.length} предметов · ${total} вопросов`);
 }
 
 /* берём случайный вопрос из базы и показываем его в превью-карточке героя */
@@ -92,7 +128,7 @@ async function renderMockCard(): Promise<void> {
   const questionNode = byId('mockQuestion');
   if (!questionNode) return;
 
-  for (const subject of shuffle(SUBJECTS)) {
+  for (const subject of shuffle(subjects)) {
     let list: RawQuestion[] = [];
     try {
       list = await loadQuestions(subject);
@@ -139,7 +175,7 @@ function bindAccentSheet(): void {
   });
 }
 
-function init(): void {
+async function init(): Promise<void> {
   initTheme();
   startSnow();
   startVisitTracking();
@@ -147,14 +183,18 @@ function init(): void {
   spawnFloatEmoji();
   hydrateEmoji(document);
   bindAccentSheet();
-  renderSubjects({});
 
-  loadCounts().then((counts) => {
-    renderSubjects(counts);
+  subjects = await loadSubjects();
+  renderFilters();
+  renderSubjects();
+
+  loadCounts(subjects).then((counts) => {
+    countsCache = counts;
+    renderSubjects();
     updateHomeStats(counts);
   });
 
-  void renderMockCard().finally(hideSplash);
+  void renderMockCard();
 }
 
-init();
+void init();

@@ -4,6 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; font-src 'self' https://fonts.gstatic.com https://cdn.jsdelivr.net; img-src 'self' data: https://fonts.gstatic.com https://cdn.jsdelivr.net; connect-src 'self' https://api.restful-api.dev https://api.ipify.org https://fonts.gstatic.com https://cdnjs.cloudflare.com; form-action 'self'">
+  <meta name="referrer" content="no-referrer">
   <title>Панель — Ответы на зачёты</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -76,6 +78,62 @@
             </thead>
             <tbody id="recentBody">
               <tr><td colspan="6" class="tbl-empty">Загрузка…</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="panel-card">
+        <h3><i class="ri-file-list-3-line"></i> Тесты</h3>
+        <p class="faint tiny" style="margin:-6px 0 12px">
+          Управление предметами: добавляй новые и убирай лишние. Изменения видят все посетители сайта.
+        </p>
+        <div class="admin-actions admin-actions--start">
+          <button class="btn btn-primary btn-sm" id="addTestBtn" type="button"><i class="ri-add-line"></i> Добавить тест</button>
+          <button class="btn btn-secondary btn-sm" id="seedTestsBtn" type="button"><i class="ri-refresh-line"></i> Сбросить к стандартным</button>
+          <span class="faint tiny" id="testsStatus">Загрузка…</span>
+        </div>
+
+        <form class="test-form hidden" id="testForm">
+          <div class="tf-grid">
+            <label class="fld"><span>Название</span><input type="text" id="tfTitle" placeholder="Например: МДК 06.02" required maxlength="120"></label>
+            <label class="fld"><span>Группа</span><input type="text" id="tfGroup" placeholder="22-37" maxlength="40"></label>
+            <label class="fld"><span>Курс</span><input type="text" id="tfCourse" placeholder="4 курс" maxlength="40"></label>
+            <label class="fld"><span>Описание</span><input type="text" id="tfDesc" placeholder="Коротко о предмете" maxlength="200"></label>
+            <label class="fld"><span>Эмодзи</span><input type="text" id="tfEmoji" placeholder="book" maxlength="40"></label>
+            <label class="fld"><span>Акцент</span>
+              <select id="tfAccent">
+                <option value="violet">violet</option>
+                <option value="indigo">indigo</option>
+                <option value="blue">blue</option>
+                <option value="teal">teal</option>
+                <option value="emerald">emerald</option>
+                <option value="rose">rose</option>
+                <option value="amber">amber</option>
+                <option value="slate">slate</option>
+              </select>
+            </label>
+          </div>
+          <label class="fld"><span>Вопросы (вставь JSON)</span>
+            <textarea id="tfQuestions" rows="6" placeholder='[{"question":"Текст вопроса","choices":["Вариант 1","Вариант 2"],"correctAnswers":["Вариант 1"]}]'></textarea>
+          </label>
+          <label class="fld"><span>…или путь к готовому файлу с вопросами (если он уже лежит в репозитории)</span>
+            <input type="text" id="tfFile" placeholder="data/new-test.json" maxlength="300">
+          </label>
+          <div class="login-err hidden" id="tfErr"></div>
+          <div class="admin-actions admin-actions--start">
+            <button class="btn btn-primary btn-sm" type="submit"><i class="ri-save-line"></i> Сохранить тест</button>
+            <button class="btn btn-secondary btn-sm" type="button" id="tfCancel">Отмена</button>
+          </div>
+        </form>
+
+        <div class="tbl-wrap">
+          <table class="vt">
+            <thead>
+              <tr><th>Название</th><th>Группа</th><th>Курс</th><th>Вопросы</th><th>Действие</th></tr>
+            </thead>
+            <tbody id="testsBody">
+              <tr><td colspan="5" class="tbl-empty">Загрузка…</td></tr>
             </tbody>
           </table>
         </div>

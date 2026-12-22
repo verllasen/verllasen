@@ -4,7 +4,7 @@ import { initTheme } from '../core/theme';
 import { toast } from '../core/toast';
 import type { Question, SubjectDef, SubjectProgress } from '../core/types';
 import { formatDate, formatTime, shuffle } from '../core/utils';
-import { SUBJECTS, loadQuestions, subjectByKey } from '../data/subjects';
+import { SUBJECTS, loadQuestions, loadSubjects, subjectByKey } from '../data/subjects';
 import { ACHIEVEMENTS, checkAchievements, earnedAchievements } from '../features/achievements';
 import { initCookieBanner } from '../features/cookie';
 import {
@@ -19,7 +19,6 @@ import { getStats, setStats } from '../features/stats';
 import { startVisitTracking } from '../features/visit';
 import { addXp, getXp, levelOf, levelPercent } from '../features/xp';
 import { emojiSvg, hydrateEmoji } from '../ui/emoji';
-import { hideSplash } from '../ui/splash';
 import { startSnow } from '../ui/snow';
 
 type Mode = 'learn' | 'single' | 'list' | 'flash' | 'stats';
@@ -901,16 +900,19 @@ function buildQuestions(raw: { question: string; choices: string[]; correctAnswe
   }));
 }
 
-function init(): void {
+async function init(): Promise<void> {
   subjectKey = param('subject') ?? 'math';
-  subject = subjectByKey(subjectKey);
-  progress = getProgress(subjectKey);
   settings = getSettings();
 
   initTheme();
   if (window.matchMedia('(prefers-color-scheme: light)').matches && !localStorage.getItem('sa.theme')) {
     document.documentElement.setAttribute('data-theme', 'light');
   }
+
+  const list = await loadSubjects();
+  subject = subjectByKey(subjectKey, list);
+  progress = getProgress(subjectKey);
+
   document.documentElement.setAttribute('data-accent', subject.accent);
   startSnow();
   startVisitTracking();
@@ -935,7 +937,6 @@ function init(): void {
       flashList = [...examData];
       flashIndex = 0;
       switchTab('learn');
-      hideSplash();
     })
     .catch(() => {
       byId('loader')?.classList.add('hidden');
@@ -944,8 +945,7 @@ function init(): void {
         error.textContent = 'Не удалось загрузить вопросы. Проверьте подключение и обновите страницу.';
         error.classList.remove('hidden');
       }
-      hideSplash();
     });
 }
 
-init();
+void init();

@@ -1,0 +1,400 @@
+[
+  {
+    "key": "math",
+    "file": "data/theory-probability.json",
+    "title": "Теория вероятности",
+    "emoji": "chance",
+    "accent": "violet",
+    "desc": "Случайные события, вероятность, комбинаторика",
+    "group": "22-37"
+  },
+  {
+    "key": "english",
+    "file": "data/english.json",
+    "title": "Зачёт по английскому",
+    "emoji": "uk",
+    "accent": "blue",
+    "desc": "Лексика, грамматика и деловой английский",
+    "group": "22-37"
+  },
+  {
+    "key": "mdk0601",
+    "file": "data/mdk-0601.json",
+    "title": "Экзамен 06.01",
+    "emoji": "media",
+    "accent": "indigo",
+    "desc": "Проектирование мультимедийных приложений",
+    "group": "22-37",
+    "course": "4 курс"
+  },
+  {
+    "key": "mdk0602",
+    "file": "data/mdk-0602.json",
+    "title": "МДК 06.02",
+    "emoji": "lock",
+    "accent": "slate",
+    "desc": "Мультимедийные приложения: оптимизация и безопасность",
+    "group": "22-37",
+    "course": "4 курс"
+  },
+  {
+    "key": "mdk0103",
+    "file": "data/mdk-0103.json",
+    "title": "01.03 МДК",
+    "emoji": "phone",
+    "accent": "teal",
+    "desc": "Разработка мобильных приложений",
+    "group": "22-37"
+  },
+  {
+    "key": "mdk0502",
+    "file": "data/mdk-0502.json",
+    "title": "05.02 МДК",
+    "emoji": "palette",
+    "accent": "rose",
+    "desc": "Компьютерная графика и мультимедиа",
+    "group": "22-37"
+  },
+  {
+    "key": "mdk0301",
+    "file": "data/mdk-0301.json",
+    "title": "03.01 МДК",
+    "emoji": "book",
+    "accent": "amber",
+    "desc": "Экзаменационные тестовые задания",
+    "group": "22-37"
+  },
+  {
+    "key": "mdk0501",
+    "file": "data/mdk-0501.json",
+    "title": "05.01 МДК",
+    "emoji": "scroll",
+    "accent": "emerald",
+    "desc": "Экзаменационные тестовые задания",
+    "group": "22-37"
+  },
+  {
+    "key": "g22-0401bd",
+    "file": "data/g22-0401bd.json",
+    "title": "04.01 Базы данных",
+    "emoji": "notebook",
+    "accent": "indigo",
+    "desc": "Базы данных и СУБД",
+    "group": "22-37",
+    "course": "4 курс"
+  },
+  {
+    "key": "g22-bzhd",
+    "file": "data/g22-bzhd.json",
+    "title": "БЖД",
+    "emoji": "shield",
+    "accent": "rose",
+    "desc": "Безопасность жизнедеятельности",
+    "group": "22-37",
+    "course": "4 курс"
+  },
+  {
+    "key": "g22-0302",
+    "file": "data/g22-0302.json",
+    "title": "МДК 03.02",
+    "emoji": "gear",
+    "accent": "slate",
+    "desc": "Профессиональный модуль 03",
+    "group": "22-37",
+    "course": "4 курс"
+  },
+  {
+    "key": "g22-0201",
+    "file": "data/g22-0201.json",
+    "title": "МДК 02.01",
+    "emoji": "book",
+    "accent": "amber",
+    "desc": "Предварительная аттестация",
+    "group": "22-37",
+    "course": "4 курс"
+  },
+  {
+    "key": "g22-0202",
+    "file": "data/g22-0202.json",
+    "title": "МДК 02.02",
+    "emoji": "scroll",
+    "accent": "teal",
+    "desc": "Профессиональный модуль 02",
+    "group": "22-37",
+    "course": "4 курс"
+  },
+  {
+    "key": "g22-mathmodel",
+    "file": "data/g22-mathmodel.json",
+    "title": "Математическое моделирование",
+    "emoji": "flask",
+    "accent": "violet",
+    "desc": "Моделирование систем и процессов",
+    "group": "22-37",
+    "course": "4 курс"
+  },
+  {
+    "key": "g22-menedzhment",
+    "file": "data/g22-menedzhment.json",
+    "title": "Менеджмент",
+    "emoji": "briefcase",
+    "accent": "blue",
+    "desc": "Основы управления и менеджмента",
+    "group": "22-37",
+    "course": "4 курс"
+  },
+  {
+    "key": "g22-poppd",
+    "file": "data/g22-poppd.json",
+    "title": "ПОПД",
+    "emoji": "scales",
+    "accent": "amber",
+    "desc": "Правовое обеспечение профессиональной деятельности",
+    "group": "22-37",
+    "course": "4 курс"
+  },
+  {
+    "key": "g22-standart",
+    "file": "data/g22-standart.json",
+    "title": "Стандартизация",
+    "emoji": "gear",
+    "accent": "indigo",
+    "desc": "Стандартизация и сертификация",
+    "group": "22-37",
+    "course": "4 курс"
+  },
+  {
+    "key": "g22-philosophy",
+    "file": "data/g22-philosophy.json",
+    "title": "Философия",
+    "emoji": "brain",
+    "accent": "violet",
+    "desc": "Основы философии",
+    "group": "22-37",
+    "course": "4 курс"
+  },
+  {
+    "key": "g23-0101",
+    "file": "data/g23-0101.json",
+    "title": "МДК 01.01",
+    "emoji": "book",
+    "accent": "blue",
+    "desc": "Профессиональный модуль 01",
+    "group": "23-24",
+    "course": "3 курс"
+  },
+  {
+    "key": "g23-0102",
+    "file": "data/g23-0102.json",
+    "title": "МДК 01.02",
+    "emoji": "scroll",
+    "accent": "blue",
+    "desc": "Профессиональный модуль 01",
+    "group": "23-24",
+    "course": "3 курс"
+  },
+  {
+    "key": "g23-0203",
+    "file": "data/g23-0203.json",
+    "title": "МДК 02.03",
+    "emoji": "gear",
+    "accent": "indigo",
+    "desc": "Профессиональный модуль 02",
+    "group": "23-24",
+    "course": "3 курс"
+  },
+  {
+    "key": "g23-0201",
+    "file": "data/g23-0201.json",
+    "title": "МДК 02.01",
+    "emoji": "book",
+    "accent": "teal",
+    "desc": "Профессиональный модуль 02",
+    "group": "23-24",
+    "course": "3 курс"
+  },
+  {
+    "key": "g23-0202",
+    "file": "data/g23-0202.json",
+    "title": "МДК 02.02",
+    "emoji": "scroll",
+    "accent": "teal",
+    "desc": "Профессиональный модуль 02",
+    "group": "23-24",
+    "course": "3 курс"
+  },
+  {
+    "key": "g23-dou",
+    "file": "data/g23-dou.json",
+    "title": "ДОУ",
+    "emoji": "notebook",
+    "accent": "amber",
+    "desc": "Документационное обеспечение управления",
+    "group": "23-24",
+    "course": "3 курс"
+  },
+  {
+    "key": "g23-menedzhment0401",
+    "file": "data/g23-menedzhment0401.json",
+    "title": "Менеджмент 04.01",
+    "emoji": "briefcase",
+    "accent": "blue",
+    "desc": "Менеджмент организации",
+    "group": "23-24",
+    "course": "3 курс"
+  },
+  {
+    "key": "g23-economika",
+    "file": "data/g23-economika.json",
+    "title": "Экономика организации",
+    "emoji": "chart",
+    "accent": "emerald",
+    "desc": "Экономика и планирование",
+    "group": "23-24",
+    "course": "3 курс"
+  },
+  {
+    "key": "g23-video",
+    "file": "data/g23-video.json",
+    "title": "Видео-тест (разделы 2)",
+    "emoji": "media",
+    "accent": "rose",
+    "desc": "Видеотест по разделам",
+    "group": "23-24",
+    "course": "3 курс"
+  },
+  {
+    "key": "g29-0101",
+    "file": "data/g29-0101.json",
+    "title": "МДК 01.01",
+    "emoji": "book",
+    "accent": "violet",
+    "desc": "Профессиональный модуль 01",
+    "group": "29-23",
+    "course": "3 курс"
+  },
+  {
+    "key": "g29-0102",
+    "file": "data/g29-0102.json",
+    "title": "МДК 01.02",
+    "emoji": "scroll",
+    "accent": "violet",
+    "desc": "Профессиональный модуль 01",
+    "group": "29-23",
+    "course": "3 курс"
+  },
+  {
+    "key": "g29-0201",
+    "file": "data/g29-0201.json",
+    "title": "МДК 02.01",
+    "emoji": "book",
+    "accent": "indigo",
+    "desc": "Профессиональный модуль 02",
+    "group": "29-23",
+    "course": "3 курс"
+  },
+  {
+    "key": "g29-0202",
+    "file": "data/g29-0202.json",
+    "title": "МДК 02.02",
+    "emoji": "scroll",
+    "accent": "indigo",
+    "desc": "Профессиональный модуль 02",
+    "group": "29-23",
+    "course": "3 курс"
+  },
+  {
+    "key": "g29-0401",
+    "file": "data/g29-0401.json",
+    "title": "МДК 04.01",
+    "emoji": "gear",
+    "accent": "slate",
+    "desc": "Профессиональный модуль 04",
+    "group": "29-23",
+    "course": "3 курс"
+  },
+  {
+    "key": "g29-0402",
+    "file": "data/g29-0402.json",
+    "title": "МДК 04.02 Реконструкция зданий",
+    "emoji": "bricks",
+    "accent": "amber",
+    "desc": "Реконструкция зданий и сооружений",
+    "group": "29-23",
+    "course": "3 курс"
+  },
+  {
+    "key": "g29-opd",
+    "file": "data/g29-opd.json",
+    "title": "ОПД",
+    "emoji": "gear",
+    "accent": "teal",
+    "desc": "Основы проектной деятельности",
+    "group": "29-23",
+    "course": "3 курс"
+  },
+  {
+    "key": "g29-philosophy",
+    "file": "data/g29-philosophy.json",
+    "title": "Философия",
+    "emoji": "brain",
+    "accent": "slate",
+    "desc": "Основы философии",
+    "group": "29-23",
+    "course": "3 курс"
+  },
+  {
+    "key": "off-philosophy",
+    "file": "data/off-philosophy.json",
+    "title": "Философия",
+    "emoji": "brain",
+    "accent": "emerald",
+    "desc": "Офлайн-банк вопросов",
+    "group": "22-37"
+  },
+  {
+    "key": "off-multimedia",
+    "file": "data/off-multimedia.json",
+    "title": "Мультимедиа",
+    "emoji": "media",
+    "accent": "rose",
+    "desc": "Мультимедийные технологии",
+    "group": "22-37"
+  },
+  {
+    "key": "off-history",
+    "file": "data/off-history.json",
+    "title": "История",
+    "emoji": "globe",
+    "accent": "amber",
+    "desc": "Офлайн-банк вопросов",
+    "group": "22-37"
+  },
+  {
+    "key": "off-cyber",
+    "file": "data/off-cyber.json",
+    "title": "Кибербезопасность",
+    "emoji": "shield",
+    "accent": "rose",
+    "desc": "Офлайн-банк вопросов",
+    "group": "22-37"
+  },
+  {
+    "key": "off-0104",
+    "file": "data/off-0104.json",
+    "title": "МДК 01.04",
+    "emoji": "gear",
+    "accent": "slate",
+    "desc": "Офлайн-банк вопросов",
+    "group": "22-37"
+  },
+  {
+    "key": "off-0603",
+    "file": "data/off-0603.json",
+    "title": "МДК 06.03",
+    "emoji": "lock",
+    "accent": "slate",
+    "desc": "Офлайн-банк вопросов",
+    "group": "22-37"
+  }
+]
