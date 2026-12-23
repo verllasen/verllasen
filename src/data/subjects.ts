@@ -1,6 +1,5 @@
 import baseSubjects from './subjects.json';
 import type { RawQuestion, SubjectDef } from '../core/types';
-import { loadCatalog } from '../features/catalog';
 
 /* Стандартный набор предметов из subjects.json — используется как запасной вариант. */
 export const SUBJECTS: SubjectDef[] = baseSubjects as unknown as SubjectDef[];
@@ -14,10 +13,9 @@ export function groupsOf(list: SubjectDef[]): string[] {
 
 export const GROUPS: string[] = groupsOf(SUBJECTS);
 
-/* Актуальный список: переопределение из общего API, иначе стандартный набор. */
+/* Используем встроенный каталог: список предметов доступен без сети. */
 export async function loadSubjects(): Promise<SubjectDef[]> {
-  const list = await loadCatalog();
-  return list.length ? list : SUBJECTS;
+  return SUBJECTS;
 }
 
 export function subjectByKey(key: string | null, list: SubjectDef[] = SUBJECTS): SubjectDef {

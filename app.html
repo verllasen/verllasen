@@ -4,24 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#09090d">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; font-src 'self' https://fonts.gstatic.com https://cdn.jsdelivr.net; img-src 'self' data: https://fonts.gstatic.com https://cdn.jsdelivr.net; connect-src 'self' https://api.restful-api.dev https://api.ipify.org https://fonts.gstatic.com https://cdnjs.cloudflare.com; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; form-action 'self'">
   <meta name="referrer" content="no-referrer">
   <title>Ответы на зачёты</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
 </head>
 <body class="has-rail">
-  <div class="bg-video" id="bgVideoWrap" aria-hidden="true">
-    <video class="bg-video__media" id="bgVideo" muted loop playsinline preload="none" data-src="background-main.mp4"></video>
-    <span class="bg-video__scrim"></span>
-  </div>
-  <div class="top-video" id="topVideoWrap" aria-hidden="true">
-    <video class="top-video__media" id="headerVideo" muted loop playsinline preload="none" data-src="animation.mp4"></video>
-    <span class="top-video__scrim"></span>
-  </div>
-
   <header class="app-header rail">
     <div class="container rail__inner">
       <div class="rail__head">
@@ -39,7 +26,6 @@
         <button class="tab-btn active" data-tab="learn"><i class="ri-book-read-line"></i><span>Шпаргалка</span></button>
         <button class="tab-btn" data-tab="test"><i class="ri-focus-2-line"></i><span>Тест-кабинет</span></button>
         <button class="tab-btn" data-tab="list"><i class="ri-file-list-3-line"></i><span>Большой тест</span></button>
-        <button class="tab-btn" data-tab="flash"><i class="ri-stack-line"></i><span>Карточки</span></button>
         <button class="tab-btn" data-tab="stats"><i class="ri-bar-chart-2-line"></i><span>Статистика</span></button>
       </nav>
 
@@ -155,7 +141,7 @@
     <div id="viewList" class="view hidden">
       <div class="test-header">
         <h2 class="section-title">Большой тест</h2>
-        <p class="faint tiny mt-2">Все вопросы на одной странице. Ответьте и нажмите «Завершить тест».</p>
+        <p class="faint tiny mt-2">Выберите ответ, чтобы сразу увидеть его и правильный вариант. Результат теста появится после завершения.</p>
         <div class="progress-info mt-6">
           <div class="progress-text">Отвечено <span id="listAnswered">0</span> из <span id="listTotal">0</span></div>
         </div>
@@ -164,29 +150,6 @@
 
       <div id="listQuestions" class="qa-list mb-6"></div>
       <button class="btn btn-success w-full" data-finish><i class="ri-check-double-line"></i> Завершить тест</button>
-    </div>
-
-    <div id="viewFlash" class="view hidden">
-      <div class="flash-wrap">
-        <div class="flash-card" id="flashCard">
-          <div class="flash-face front">
-            <div class="flash-hint">Вопрос · нажмите, чтобы перевернуть</div>
-            <div class="flash-q" id="flashQuestion">—</div>
-          </div>
-          <div class="flash-face back">
-            <div class="flash-hint">Правильный ответ</div>
-            <div class="flash-a" id="flashAnswer">—</div>
-          </div>
-        </div>
-      </div>
-      <div class="flash-counter" id="flashCounter">1 / 1</div>
-      <div class="flash-controls">
-        <button class="btn btn-secondary" data-flash="prev"><i class="ri-arrow-left-line"></i> Назад</button>
-        <button class="btn btn-secondary" data-flash="shuffle"><i class="ri-shuffle-line"></i> Перемешать</button>
-        <button class="btn btn-secondary" data-flash="dont-know"><i class="ri-emotion-unhappy-line"></i> Не знаю</button>
-        <button class="btn btn-success" data-flash="know"><i class="ri-emotion-happy-line"></i> Знаю</button>
-        <button class="btn btn-secondary" data-flash="next">Вперёд <i class="ri-arrow-right-line"></i></button>
-      </div>
     </div>
 
     <div id="viewStats" class="view hidden">

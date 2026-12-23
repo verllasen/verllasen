@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
+    "offline:build": "node tools/build-offline-html.mjs",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit"
   },

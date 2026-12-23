@@ -4,25 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#09090d">
-  <meta name="description" content="Подготовка к зачётам и экзаменам: шпаргалка, тест-кабинет, флеш-карточки и статистика.">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; font-src 'self' https://fonts.gstatic.com https://cdn.jsdelivr.net; img-src 'self' data: https://fonts.gstatic.com https://cdn.jsdelivr.net; connect-src 'self' https://api.restful-api.dev https://api.ipify.org https://fonts.gstatic.com https://cdnjs.cloudflare.com; form-action 'self'">
+  <meta name="description" content="Офлайн-подготовка к зачётам и экзаменам: шпаргалка, тесты и статистика.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; form-action 'self'">
   <meta name="referrer" content="no-referrer">
   <title>Ответы на зачёты — подготовка к экзаменам</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
 </head>
 <body>
-  <div class="bg-video" id="bgVideoWrap" aria-hidden="true">
-    <video class="bg-video__media" id="bgVideo" muted loop playsinline preload="none" data-src="background-main.mp4"></video>
-    <span class="bg-video__scrim"></span>
-  </div>
-  <div class="top-video" id="topVideoWrap" aria-hidden="true">
-    <video class="top-video__media" id="headerVideo" muted loop playsinline preload="none" data-src="animation.mp4"></video>
-    <span class="top-video__scrim"></span>
-  </div>
-
   <header class="app-header">
     <div class="container">
       <div class="app-header__inner">
@@ -50,7 +37,7 @@
       <div class="hero__copy">
         <span class="eyebrow"><i class="ri-sparkling-2-line"></i> Подготовка к зачётам</span>
         <h1>Сдай зачёт <em>с первого раза</em></h1>
-        <p class="hero__lead">Шпаргалка, тест-кабинет, большой тест, флеш-карточки и статистика — собрано в одном месте, без лишнего шума.</p>
+        <p class="hero__lead">Шпаргалка, тесты и статистика — всё работает без внешних сервисов и сохраняет прогресс на этом устройстве.</p>
         <div class="hero__actions">
           <a class="btn btn-primary" href="#subjects"><i class="ri-arrow-down-line"></i> Выбрать предмет</a>
           <span class="pill" id="heroCount">42 предмета</span>
@@ -104,14 +91,14 @@
       <div class="footer__about">
         <div class="footer__brand">
           <span class="footer__mark">
-            <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3c6/emoji.svg" alt="" width="26" height="26">
+            <span data-emoji="trophy" data-emoji-size="26" aria-hidden="true"></span>
           </span>
           <div>
             <div class="footer__title">Ответы на зачёты</div>
             <div class="footer__tag">by verllasen</div>
           </div>
         </div>
-        <p class="footer__desc">Шпаргалка, тест-кабинет, большой тест, флеш-карточки и статистика — всё, чтобы подготовиться к зачёту или экзамену и не потерять прогресс.</p>
+        <p class="footer__desc">Шпаргалка, тест-кабинет, большой тест и статистика — всё, чтобы подготовиться к зачёту или экзамену и сохранить прогресс локально.</p>
         <div class="footer__chips">
           <span class="chip"><i class="ri-book-2-line"></i> 42 предмета</span>
           <span class="chip"><i class="ri-flashlight-line"></i> XP и уровни</span>
@@ -125,7 +112,6 @@
           <a href="app.html">Шпаргалка</a>
           <a href="app.html">Тест-кабинет</a>
           <a href="app.html">Большой тест</a>
-          <a href="app.html">Карточки</a>
           <a href="app.html">Статистика</a>
         </div>
         <div class="footer__col">

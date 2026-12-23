@@ -7,7 +7,6 @@ import { formatDate, formatTime, shuffle } from '../core/utils';
 import { SUBJECTS, loadQuestions, loadSubjects, subjectByKey } from '../data/subjects';
 import { analyzeLoopholes, loopholesHtml } from '../features/loopholes';
 import { ACHIEVEMENTS, checkAchievements, earnedAchievements } from '../features/achievements';
-import { initCookieBanner } from '../features/cookie';
 import {
   accuracy,
   emptyProgress,
@@ -17,12 +16,10 @@ import {
 import { getSettings, updateSetting } from '../features/settings';
 import { sfx } from '../features/sound';
 import { getStats, setStats } from '../features/stats';
-import { startVisitTracking } from '../features/visit';
 import { addXp, getXp, levelOf, levelPercent } from '../features/xp';
 import { emojiSvg, hydrateEmoji } from '../ui/emoji';
-import { initVideos } from '../ui/video';
 
-type Mode = 'learn' | 'single' | 'list' | 'flash' | 'stats';
+type Mode = 'learn' | 'single' | 'list' | 'stats';
 type LearnFilter = 'all' | 'bookmark' | 'new';
 type TestType = 'random' | 'all-ordered' | 'bookmarks';
 type QuestionMode = 'learn' | 'test' | 'result';
@@ -37,8 +34,6 @@ let subject: SubjectDef = SUBJECTS[0];
 let progress: SubjectProgress = emptyProgress();
 let learnFilter: LearnFilter = 'all';
 let lastWrongIds: string[] = [];
-let flashList: Question[] = [];
-let flashIndex = 0;
 let timerId = 0;
 let secondsElapsed = 0;
 let settings = getSettings();
@@ -71,21 +66,25 @@ function choicesHtml(item: Question, mode: QuestionMode): string {
         className += correct ? ' correct' : ' neutral';
         icon = correct ? 'ri-checkbox-circle-fill' : icon;
       } else if (mode === 'test') {
-        className += ' selectable';
         const selected = answers.includes(choice);
         if (selected) {
           className += ' selected';
           icon = multi ? 'ri-checkbox-fill' : 'ri-radio-button-fill';
         }
-        if (item.hintShown) {
-          if (item.correctAnswers.includes(choice)) {
+        if (item.answerRevealed || item.hintShown) {
+          const correct = item.correctAnswers.includes(choice);
+          if (correct && selected) {
             className += ' correct';
             icon = 'ri-checkbox-circle-fill';
+          } else if (correct) {
+            className += ' missed';
+            icon = 'ri-error-warning-fill';
           } else if (selected) {
             className += ' incorrect';
             icon = 'ri-close-circle-fill';
           }
-          className = className.replace('selectable', '');
+        } else {
+          className += ' selectable';
         }
       } else {
         const correct = item.correctAnswers.includes(choice);
@@ -111,6 +110,18 @@ function choicesHtml(item: Question, mode: QuestionMode): string {
       return `<div class="${className}"${attr}>${number}<i class="${icon}"></i><span>${escapeHtml(choice)}</span></div>`;
     })
     .join('');
+}
+
+function answerFeedbackHtml(item: Question): string {
+  if (!item.answerRevealed && !item.hintShown) return '';
+  const answers = userAnswers[item.id] ?? [];
+  const result = isCorrect(item);
+  return `
+    <div class="answer-feedback ${result ? 'is-correct' : 'is-incorrect'}" aria-live="polite">
+      <strong>${result ? 'Верно!' : 'Ответ не совпал'}</strong>
+      <span>Ваш ответ: ${answers.length ? answers.map(escapeHtml).join('; ') : 'не выбран'}</span>
+      <span>Правильный ответ: ${item.correctAnswers.map(escapeHtml).join('; ')}</span>
+    </div>`;
 }
 
 function learnCardHtml(item: Question): string {
@@ -154,6 +165,7 @@ function openCardHtml(item: Question, mode: QuestionMode): string {
       </div>
       <div class="card-content">
         <div class="choices">${choicesHtml(item, mode)}</div>
+        ${mode === 'test' ? answerFeedbackHtml(item) : ''}
       </div>
     </div>`;
 }
@@ -402,11 +414,13 @@ function toggleChoice(questionId: string, choiceIndex: number): void {
   } else {
     userAnswers[questionId] = [choice];
   }
+  if (currentMode === 'single') item.answerRevealed = true;
   sfx('click');
 
   if (currentMode === 'single') {
     renderSingle();
   } else if (currentMode === 'list') {
+    item.answerRevealed = true;
     const card = byId('listQuestions')?.querySelector<HTMLElement>(`[data-test-card="${questionId}"]`);
     if (card) {
       card.outerHTML = openCardHtml(item, 'test');
@@ -526,29 +540,6 @@ function confetti(): void {
   }
 }
 
-/* ---------------- flashcards ---------------- */
-
-function renderFlash(): void {
-  const card = byId('flashCard');
-  card?.classList.remove('flipped');
-  const item = flashList[flashIndex];
-  if (!item) return;
-  setText('flashQuestion', item.question);
-  const answer = byId('flashAnswer');
-  if (answer) answer.innerHTML = item.correctAnswers.map((value) => `<div>${escapeHtml(value)}</div>`).join('');
-  setText('flashCounter', `${flashIndex + 1} / ${flashList.length}`);
-}
-
-function flashNext(): void {
-  flashIndex = (flashIndex + 1) % flashList.length;
-  renderFlash();
-}
-
-function flashPrev(): void {
-  flashIndex = (flashIndex - 1 + flashList.length) % flashList.length;
-  renderFlash();
-}
-
 /* ---------------- statistics ---------------- */
 
 function renderStats(): void {
@@ -629,10 +620,6 @@ function switchTab(tab: string): void {
     switchView('viewSetup');
   } else if (tab === 'list') {
     startTest('list', 'all-ordered');
-  } else if (tab === 'flash') {
-    currentMode = 'flash';
-    switchView('viewFlash');
-    renderFlash();
   } else if (tab === 'stats') {
     currentMode = 'stats';
     switchView('viewStats');
@@ -696,16 +683,6 @@ function bindSettings(): void {
 function handleKeys(event: KeyboardEvent): void {
   const tag = (event.target as HTMLElement | null)?.tagName.toLowerCase();
   if (tag === 'input' || tag === 'textarea' || tag === 'select') return;
-
-  if (currentMode === 'flash') {
-    if (event.key === 'ArrowRight') flashNext();
-    else if (event.key === 'ArrowLeft') flashPrev();
-    else if (event.key === ' ') {
-      event.preventDefault();
-      byId('flashCard')?.classList.toggle('flipped');
-    }
-    return;
-  }
 
   if (currentMode !== 'single') return;
   const item = testQuestions[currentIndex];
@@ -842,35 +819,6 @@ function bindEvents(): void {
     button.addEventListener('click', () => finishTest());
   });
 
-  on(byId('flashCard'), 'click', () => {
-    byId('flashCard')?.classList.toggle('flipped');
-    sfx('click');
-  });
-  $$<HTMLElement>('[data-flash]').forEach((button) => {
-    button.addEventListener('click', () => {
-      const action = button.dataset.flash;
-      if (action === 'next') flashNext();
-      else if (action === 'prev') flashPrev();
-      else if (action === 'shuffle') {
-        flashList = shuffle(flashList);
-        flashIndex = 0;
-        renderFlash();
-        toast('Карточки перемешаны');
-      } else if (action === 'know') {
-        const item = flashList[flashIndex];
-        if (item && !progress.learned.includes(item.id)) {
-          progress.learned.push(item.id);
-          saveProgress(subjectKey, progress);
-        }
-        addXp(3);
-        updateXp();
-        flashNext();
-      } else if (action === 'dont-know') {
-        flashNext();
-      }
-    });
-  });
-
   on(byId('retryWrong'), 'click', () => {
     const wrong = testQuestions.filter((item) => !isCorrect(item));
     if (!wrong.length) {
@@ -921,9 +869,6 @@ async function init(): Promise<void> {
   progress = getProgress(subjectKey);
 
   document.documentElement.setAttribute('data-accent', subject.accent);
-  initVideos();
-  startVisitTracking();
-  initCookieBanner();
   hydrateEmoji(document);
 
   document.title = `${subject.title} — Ответы на зачёты`;
@@ -941,8 +886,6 @@ async function init(): Promise<void> {
     .then((raw) => {
       examData = buildQuestions(raw);
       byId('loader')?.classList.add('hidden');
-      flashList = [...examData];
-      flashIndex = 0;
       renderLoopholes();
       switchTab('learn');
     })

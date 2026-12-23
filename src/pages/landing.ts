@@ -5,10 +5,7 @@ import type { RawQuestion, SubjectDef } from '../core/types';
 import { shuffle } from '../core/utils';
 import { groupsOf, loadCounts, loadQuestions, loadSubjects, SUBJECTS } from '../data/subjects';
 import { getProgress } from '../features/progress';
-import { startVisitTracking } from '../features/visit';
-import { initCookieBanner } from '../features/cookie';
 import { hydrateEmoji } from '../ui/emoji';
-import { initVideos } from '../ui/video';
 
 let countsCache: Record<string, number> = {};
 let activeGroup = 'all';
@@ -160,9 +157,6 @@ function bindAccentSheet(): void {
 
 async function init(): Promise<void> {
   initTheme();
-  initVideos();
-  startVisitTracking();
-  initCookieBanner();
   hydrateEmoji(document);
   bindAccentSheet();
 

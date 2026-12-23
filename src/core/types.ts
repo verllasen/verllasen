@@ -7,6 +7,7 @@ export interface RawQuestion {
 export interface Question extends RawQuestion {
   id: string;
   hintShown: boolean;
+  answerRevealed?: boolean;
 }
 
 export interface SubjectDef {
