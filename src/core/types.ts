@@ -58,7 +58,6 @@ export interface GlobalStats {
 export interface Settings {
   sound: boolean;
   anim: boolean;
-  shuffle: boolean;
   count: number;
 }
 

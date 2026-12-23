@@ -5,6 +5,7 @@ import { toast } from '../core/toast';
 import type { Question, SubjectDef, SubjectProgress } from '../core/types';
 import { formatDate, formatTime, shuffle } from '../core/utils';
 import { SUBJECTS, loadQuestions, loadSubjects, subjectByKey } from '../data/subjects';
+import { analyzeLoopholes, loopholesHtml } from '../features/loopholes';
 import { ACHIEVEMENTS, checkAchievements, earnedAchievements } from '../features/achievements';
 import { initCookieBanner } from '../features/cookie';
 import {
@@ -23,7 +24,7 @@ import { initVideos } from '../ui/video';
 
 type Mode = 'learn' | 'single' | 'list' | 'flash' | 'stats';
 type LearnFilter = 'all' | 'bookmark' | 'new';
-type TestType = 'random' | 'all-ordered' | 'all-random' | 'bookmarks';
+type TestType = 'random' | 'all-ordered' | 'bookmarks';
 type QuestionMode = 'learn' | 'test' | 'result';
 
 let examData: Question[] = [];
@@ -105,7 +106,7 @@ function choicesHtml(item: Question, mode: QuestionMode): string {
 
       const interactive = mode === 'test' && !item.hintShown;
       const attr = interactive ? ` data-choice="${index}"` : '';
-      const number = interactive ? `<span class="opt-num">${index + 1}</span>` : '';
+      const number = `<span class="opt-num">${index + 1}</span>`;
 
       return `<div class="${className}"${attr}>${number}<i class="${icon}"></i><span>${escapeHtml(choice)}</span></div>`;
     })
@@ -171,6 +172,12 @@ function filteredLearn(): Question[] {
       item.correctAnswers.some((answer) => answer.toLowerCase().includes(query))
     );
   });
+}
+
+function renderLoopholes(): void {
+  const panel = byId('loopholesPanel');
+  if (!panel) return;
+  panel.innerHTML = loopholesHtml(analyzeLoopholes(examData), escapeHtml);
 }
 
 function renderLearnList(): void {
@@ -301,20 +308,26 @@ function startTest(mode: 'single' | 'list', type: TestType, customPool?: Questio
   });
 
   const pool = customPool ? [...customPool] : [...examData];
+  let selected: Question[];
   if (type === 'random') {
     const size = settings.count || pool.length;
-    testQuestions = shuffle(pool).slice(0, Math.min(size, pool.length));
-  } else if (type === 'all-random') {
-    testQuestions = shuffle(pool);
+    const chosen = new Set(shuffle(pool).slice(0, Math.min(size, pool.length)).map((item) => item.id));
+    selected = pool.filter((item) => chosen.has(item.id));
   } else if (type === 'bookmarks') {
     if (!progress.bookmarks.length) {
       toast('Сначала отметьте вопросы закладками');
       return;
     }
-    testQuestions = shuffle(pool.filter((item) => progress.bookmarks.includes(item.id)));
+    selected = pool.filter((item) => progress.bookmarks.includes(item.id));
   } else {
-    testQuestions = pool;
+    selected = pool;
   }
+
+  testQuestions = selected.map((item) => ({
+    ...item,
+    choices: [...item.choices],
+    hintShown: false
+  }));
 
   if (!testQuestions.length) {
     toast('Нет вопросов для теста');
@@ -632,7 +645,6 @@ function switchTab(tab: string): void {
 function syncSettings(): void {
   byId('swSound')?.classList.toggle('on', settings.sound);
   byId('swAnim')?.classList.toggle('on', settings.anim);
-  byId('swShuffle')?.classList.toggle('on', settings.shuffle);
   $$<HTMLElement>('[data-count]').forEach((button) => {
     button.classList.toggle('on', Number(button.dataset.count) === settings.count);
   });
@@ -660,11 +672,6 @@ function bindSettings(): void {
     settings = updateSetting('anim', !settings.anim);
     syncSettings();
     toast(`Анимации: ${settings.anim ? 'вкл' : 'выкл'}`);
-  });
-  on(byId('swShuffle'), 'click', () => {
-    settings = updateSetting('shuffle', !settings.shuffle);
-    syncSettings();
-    toast(`Перемешивание ответов: ${settings.shuffle ? 'вкл' : 'выкл'}`);
   });
   $$<HTMLElement>('[data-count]').forEach((button) => {
     button.addEventListener('click', () => {
@@ -870,7 +877,7 @@ function bindEvents(): void {
       toast('Ошибок нет — отличная работа!');
       return;
     }
-    startTest('single', 'all-random', wrong);
+    startTest('single', 'all-ordered', wrong);
   });
 
   on(byId('showErrors'), 'click', () => {
@@ -894,7 +901,7 @@ function buildQuestions(raw: { question: string; choices: string[]; correctAnswe
   return raw.map((item, index) => ({
     id: `q-${index}`,
     question: item.question,
-    choices: settings.shuffle ? shuffle(item.choices) : [...item.choices],
+    choices: [...item.choices],
     correctAnswers: item.correctAnswers,
     hintShown: false
   }));
@@ -936,6 +943,7 @@ async function init(): Promise<void> {
       byId('loader')?.classList.add('hidden');
       flashList = [...examData];
       flashIndex = 0;
+      renderLoopholes();
       switchTab('learn');
     })
     .catch(() => {
