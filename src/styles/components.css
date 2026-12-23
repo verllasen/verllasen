@@ -592,14 +592,6 @@ kbd {
 [data-emoji] { display: inline-flex; align-items: center; justify-content: center; line-height: 0; }
 .neoji { position: relative; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; line-height: 0; vertical-align: middle; }
 .neoji { font-size: 0.88em; line-height: 1; }
-i[class^="ri-"], i[class*=" ri-"] { font-family: inherit; font-style: normal; }
-i[class^="ri-"]::before, i[class*=" ri-"]::before { content: "·"; }
-i.ri-arrow-right-line::before { content: "→"; }
-i.ri-arrow-left-line::before { content: "←"; }
-i.ri-arrow-down-line::before, i.ri-arrow-down-s-line::before { content: "↓"; }
-i.ri-arrow-up-line::before { content: "↑"; }
-i.ri-check-line::before, i.ri-checkbox-circle-fill::before, i.ri-check-double-line::before { content: "✓"; }
-i.ri-close-circle-fill::before { content: "×"; }
 
 /* ---------- десктоп: шапка превращается в левый сайдбар ---------- */
 @media (min-width: 1024px) {
